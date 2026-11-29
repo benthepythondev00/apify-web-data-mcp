@@ -17,6 +17,20 @@ BASE_USDC_CONTRACT = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
 
 
 class SocialBladeMcpContractTests(unittest.TestCase):
+    def test_get_creator_stats_fields_and_limit_schema(self) -> None:
+        tools = fetch_tools_list(MCP_URL)
+        tool = next(t for t in tools if t["name"] == "get_creator_stats")
+        props = tool["inputSchema"]["properties"]
+
+        fields = props["fields"]
+        self.assertEqual(fields.get("type"), "array")
+        self.assertEqual(fields.get("items"), {"type": "string"})
+
+        limit = props["limit"]
+        self.assertEqual(limit.get("type"), "integer")
+        self.assertEqual(limit.get("minimum"), 1)
+        self.assertEqual(limit.get("maximum"), 90)
+
     def test_keyless_tools_list_passes_strict_schema_validation(self) -> None:
         tools = fetch_tools_list(MCP_URL)
         names = {t["name"] for t in tools}
