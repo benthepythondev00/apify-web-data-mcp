@@ -79,6 +79,8 @@ https://mcp.apify.com/?tools=benthepythondev/zillow-scraper,benthepythondev/zill
 
 The same listings without Apify: [Listingrail](https://listingrail.com/) is a REST API over 22 portals in 13 countries (Zillow, Redfin, Rightmove, Idealista, ImmoScout24, Bayut and more) with one key and one listing format, and the same search as an MCP server at `https://listingrail.com/mcp` (send the key as `Authorization: Bearer re_...`).
 
+[![Listingrail MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/listingrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/listingrail)
+
 ### Jobs Data
 
 Remote job boards, LinkedIn jobs, company ATS pages and Upwork jobs as tools.
