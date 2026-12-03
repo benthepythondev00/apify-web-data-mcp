@@ -38,7 +38,7 @@ https://mcp.apify.com/?tools=benthepythondev/reddit-scraper,benthepythondev/redd
 Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts.
 
 ```
-https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepythondev/instagram-posts-scraper,benthepythondev/instagram-comments-scraper,benthepythondev/tiktok-profile-videos-scraper,benthepythondev/tiktok-comments-scraper,benthepythondev/youtube-transcript-scraper,benthepythondev/youtube-comments-scraper,benthepythondev/threads-public-scraper
+https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepythondev/instagram-posts-scraper,benthepythondev/instagram-comments-scraper,benthepythondev/tiktok-profile-videos-scraper,benthepythondev/tiktok-comments-scraper,benthepythondev/youtube-transcript-scraper,benthepythondev/youtube-comments-scraper,benthepythondev/threads-user-posts-scraper
 ```
 
 - [Instagram Profile Scraper - Bio Links, Follower Count, No Login](https://apify.com/benthepythondev/instagram-profile-scraper)
@@ -48,7 +48,7 @@ https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepyt
 - [TikTok Comments Scraper - Replies, Likes, No Login](https://apify.com/benthepythondev/tiktok-comments-scraper)
 - [YouTube Transcript Scraper - Text, SRT & VTT](https://apify.com/benthepythondev/youtube-transcript-scraper)
 - [YouTube Comments Scraper — Replies, Shorts & Live](https://apify.com/benthepythondev/youtube-comments-scraper)
-- [Threads Scraper - Posts, Profiles, Replies, No Login](https://apify.com/benthepythondev/threads-public-scraper)
+- [Threads User Posts Scraper - Full Post History](https://apify.com/benthepythondev/threads-user-posts-scraper)
 
 ### Local Business Leads
 
