@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -66,6 +67,22 @@ class SocialBladeListingSeoTests(unittest.TestCase):
         plan = LAUNCH_PLAN.read_text(encoding="utf-8")
         for heading in ("## Day 1", "## Day 2-3", "## Day 4-7", "## Measure"):
             self.assertIn(heading, plan)
+
+    def test_sample_output_is_the_live_compact_record(self) -> None:
+        """The sample must be the compact keys the deployed gateway returns, not the pre-2026-11-27 full record."""
+        compact = {"input", "status", "reason", "platform", "username", "display_name", "profile_url",
+                   "audience_count", "audience_gain_7d", "audience_gain_30d", "audience_spike_dates", "spike_summary"}
+        long_desc = self.listing["long_description"]
+        block = re.search(r"```json\n(.*?)\n```", long_desc, re.S)
+        self.assertIsNotNone(block, "no JSON sample block in the long description")
+        rows = json.loads(block.group(1))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(set(rows[0]), compact)
+        self.assertIn('fields: ["all"]', long_desc, "the full-record call must be documented next to the compact sample")
+
+    def test_verified_glama_connector_block_present(self) -> None:
+        self.assertIn("glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats",
+                      self.listing["long_description"])
 
 
 if __name__ == "__main__":
