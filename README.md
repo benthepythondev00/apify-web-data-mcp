@@ -193,6 +193,8 @@ https://real-estate-listings.mcpize.run/mcp
 
 Historical Reddit posts, threads and comments by UTC date window back to 2008 from public archives.
 
+[![Reddit Archive: Historical Posts & Comments MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-archive-history/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-archive-history)
+
 ```
 https://reddit-archive-history.mcpize.run/mcp
 ```
