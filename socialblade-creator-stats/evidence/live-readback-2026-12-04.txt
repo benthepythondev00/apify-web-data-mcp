@@ -1,0 +1,51 @@
+Live read-back of the socialblade-creator-stats MCPize listing, 2026-12-04
+Endpoint: https://socialblade-creator-stats.mcpize.run/mcp
+Listing:  https://mcpize.com/mcp/socialblade-creator-stats
+Server record id 800da252-caf8-4dff-ad05-5ea9848a2e7b (be.mcpize.com/rest/v1/servers, read only)
+
+1. Listing record (read back from the MCPize backend, not the rendered page)
+   status: active, listed: true, updated_at 2026-12-02T11:13:09Z
+   name: SocialBlade Creator Stats: Influencer Vetting & Creator Analytics
+   seo_title: Influencer Vetting MCP: SocialBlade Creator Analytics
+   seo_description: x402 ($0.01 USDC on Base) + Free 100/mo, present
+   description: 285 chars, x402 pay-per-call $0.01 USDC on Base + Free 100/mo + $9 Pro, present
+   tags (14): socialblade, creator analytics, influencer, influencer vetting, influencer marketing,
+     sponsorship, youtube, tiktok, instagram, twitch, x402, pay-per-call, usdc, base
+     -> the 'creator analytics' tag IS live. Only the repo copy was behind.
+   long_description: 4-question GEO FAQ (no API key, x402 cost, SocialBlade Business API/HypeAuditor
+     comparison, untracked creator / Instagram history) present.
+   The live long_description carried a Glama connector block the repo file lacked: a sync from the
+   repo would have removed it. Added to the repo file.
+
+2. Keyless tools/list: HTTP 200, 5 tools, all with a per-tool price and cap line, e.g.
+   get_creator_stats: "Plan cost: 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,000).
+     Hard cap: max 10 profiles per call.", "10-40 s"
+   get_top_creators: "Hard cap: max 100 creators per call via limit"
+   get_twitch_channels: "Hard cap: max 10 channels and 30 recent_videos per channel"
+   get_bluesky: "Hard cap: max 10 handles/terms and max 50 records per call via limit"
+   get_instagram_videos: "Hard cap: max 10 post links per call"
+
+3. Keyless tools/call get_creator_stats(profiles=["@mkbhd"]): HTTP 402
+   x402Version 1, scheme exact, network base, asset 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+   (Base USDC), maxAmountRequired "10000" ($0.01), assetTransferMethod eip3009.
+   -> keyless $0.01 USDC x402 is enabled.
+
+4. Keyed tools/call get_creator_stats(profiles=["@mkbhd"]) through the gateway: HTTP 200 in 9.1 s,
+   1 row, status ok, real data (display_name Marques Brownlee, audience_count 21500000).
+   Row keys: input, status, reason, platform, username, display_name, profile_url, audience_count,
+   audience_gain_7d, audience_gain_30d, audience_spike_dates, spike_summary.
+
+5. Drift fixed from that run
+   - The listing sample showed the pre-2026-11-27 full record (subscribers, views, videos, grade,
+     sb_rank, country, views_gain_7d, history_days, history_from) under the label "compact output".
+     The compact default no longer returns those keys. Sample replaced with the real live row above,
+     and the full-record call (fields: ["all"]) is documented next to it.
+   - Tool cap line said 4-40 s for get_creator_stats; the live tool description says 10-40 s.
+   - FAQ said "up to 10 creators or 50 records per call"; the live caps are 10 profiles/channels,
+     50 Bluesky records and 100 ranked creators. Corrected.
+   - Glama connector block (live, https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats,
+     HTTP 200) added to the repo file so a sync keeps it.
+
+6. Local checks: tests.test_listing_seo 8 passed (2 new: the sample must equal the live compact key
+   set, and the Glama block must stay), tests.test_schema_validator 10 passed,
+   tests.contract.test_socialblade_mcp 3 passed against the live gateway (tools/list schema, 402).
