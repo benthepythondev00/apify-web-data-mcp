@@ -1,6 +1,6 @@
 # Web data tools for AI agents
 
-Five tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
+Six tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
 
 ## Connect
 
@@ -93,6 +93,16 @@ https://mcp.apify.com/?tools=benthepythondev/remote-jobs-aggregator,benthepython
 - [LinkedIn Jobs Scraper - Full Descriptions, No Login](https://apify.com/benthepythondev/linkedin-jobs-scraper)
 - [ATS Jobs Aggregator - Greenhouse, Lever, Ashby & More](https://apify.com/benthepythondev/ats-jobs-aggregator)
 - [Upwork Jobs Scraper - Job Alerts & Client Details, No Login](https://apify.com/benthepythondev/upwork-jobs-scraper)
+
+### Snapchat Stories & Highlights
+
+Public Snapchat stories and highlights as JSON: media URLs, previews, timestamps, creator profile.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/snapchat-stories-scraper
+```
+
+- [Snapchat Stories Scraper - Active Stories and Highlights](https://apify.com/benthepythondev/snapchat-stories-scraper)
 
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
