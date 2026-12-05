@@ -1,6 +1,6 @@
 # Web data tools for AI agents
 
-Seven tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
+Eight tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
 
 ## Connect
 
@@ -113,6 +113,16 @@ https://mcp.apify.com/?tools=benthepythondev/instagram-audience-quality-score
 ```
 
 - [Instagram Fake Follower Check - Audience Quality Score](https://apify.com/benthepythondev/instagram-audience-quality-score)
+
+### Facebook Profiles & Pages
+
+Public Facebook profiles and Pages as JSON: bio, followers, work, links, email, phone.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/facebook-profile-scraper
+```
+
+- [Facebook Profile Scraper - Public Profiles & Pages, No Login](https://apify.com/benthepythondev/facebook-profile-scraper)
 
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
