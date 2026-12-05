@@ -144,6 +144,16 @@ https://mcp.apify.com/?tools=benthepythondev/redfin-rental-scraper
 
 - [Redfin Rental Scraper + Rent Change Monitor](https://apify.com/benthepythondev/redfin-rental-scraper)
 
+### Zumper Rental Scraper & Rent Change Monitor
+
+Zumper rentals by city or ZIP as JSON: rent, beds, baths, amenities, photos and rent changes.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/zumper-rental-scraper
+```
+
+- [Zumper Scraper: Apartments for Rent + Rent Change Monitor](https://apify.com/benthepythondev/zumper-rental-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
