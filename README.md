@@ -1,6 +1,6 @@
 # Web data tools for AI agents
 
-Eight tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
+Nine tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
 
 ## Connect
 
@@ -123,6 +123,16 @@ https://mcp.apify.com/?tools=benthepythondev/facebook-profile-scraper
 ```
 
 - [Facebook Profile Scraper - Public Profiles & Pages, No Login](https://apify.com/benthepythondev/facebook-profile-scraper)
+
+### LinkedIn Posts & Comments
+
+LinkedIn posts with their comments, reactions and author as JSON. No login.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/linkedin-posts-scraper
+```
+
+- [LinkedIn Posts Scraper - No Login, With Comments](https://apify.com/benthepythondev/linkedin-posts-scraper)
 
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
