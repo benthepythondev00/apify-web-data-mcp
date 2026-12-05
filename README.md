@@ -134,6 +134,16 @@ https://mcp.apify.com/?tools=benthepythondev/linkedin-posts-scraper
 
 - [LinkedIn Posts Scraper - No Login, With Comments](https://apify.com/benthepythondev/linkedin-posts-scraper)
 
+### Redfin Rental Scraper & Rent Change Monitor
+
+Redfin rentals by city or ZIP as JSON: rent, beds, baths, sqft, amenities, photos and rent changes.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/redfin-rental-scraper
+```
+
+- [Redfin Rental Scraper + Rent Change Monitor](https://apify.com/benthepythondev/redfin-rental-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
