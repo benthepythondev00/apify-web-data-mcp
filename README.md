@@ -1,6 +1,6 @@
 # Web data tools for AI agents
 
-Nine tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
+Tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
 
 ## Connect
 
@@ -93,6 +93,16 @@ https://mcp.apify.com/?tools=benthepythondev/remote-jobs-aggregator,benthepython
 - [LinkedIn Jobs Scraper - Full Descriptions, No Login](https://apify.com/benthepythondev/linkedin-jobs-scraper)
 - [ATS Jobs Aggregator - Greenhouse, Lever, Ashby & More](https://apify.com/benthepythondev/ats-jobs-aggregator)
 - [Upwork Jobs Scraper - Job Alerts & Client Details, No Login](https://apify.com/benthepythondev/upwork-jobs-scraper)
+
+### Kleinanzeigen Germany Marketplace Listings
+
+Kleinanzeigen.de classifieds with price, city, date and a price-versus-median flag. No login.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/kleinanzeigen-scraper
+```
+
+- [🇩🇪 Kleinanzeigen Scraper - German Marketplace Data](https://apify.com/benthepythondev/kleinanzeigen-scraper)
 
 ### Snapchat Stories & Highlights
 
