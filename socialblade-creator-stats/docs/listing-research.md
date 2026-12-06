@@ -38,4 +38,5 @@ Store: MCPize
 - "What if a creator is untracked or Instagram history is requested?": answered by "Structured status rows & platform coverage" and FAQ #4 (`ok`, `not_tracked`, `blocked`, `bad_link`; Instagram daily history returns `null` without SocialBlade login).
 
 ## Rank after live
-(day 7 and day 30 reads are appended here by the engine)
+- 2026-12-06 (Day 30 pre-update check): `socialblade` #1/1, `creator stats` #1/1, `influencer` #1/2, `creator analytics` #1/1, `x402` #9/24, `usdc` #10/24, `pay per call` not found of 3 (hyphenated `pay-per-call` only).
+- 2026-12-06 applied: added space-separated `pay per call` to `description`, `long_description`, and `tags` (keeping `name` and `seo_title` unchanged to preserve #1 ranks) and tightened Free plan quota from 100 to 20 calls/month (`quota_requests: 20`, up to 200 creator checks or 20 single checks) to fix the Free -> Pro ($9/mo) / x402 ($0.01/call) conversion leak.

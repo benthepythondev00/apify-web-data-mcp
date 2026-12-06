@@ -114,7 +114,7 @@ class RegistryServerJsonTests(unittest.TestCase):
         self.assertEqual(
             data["name"], "io.github.benthepythondev00/socialblade-creator-stats"
         )
-        self.assertEqual(data["version"], "1.0.2")
+        self.assertEqual(data["version"], "1.0.3")
         self.assertLessEqual(len(data["description"]), 100)
         self.assertIn("x402", data["description"].lower())
 
@@ -126,6 +126,7 @@ class RegistryServerJsonTests(unittest.TestCase):
         self.assertIs(auth["isSecret"], True)
         self.assertIn("x402", auth["description"].lower())
         self.assertIn("optional", auth["description"].lower())
+        self.assertIn("free (20/mo)", auth["description"].lower())
 
     def test_readme_documents_http_402_base_usdc_example(self) -> None:
         readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
