@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "apify-scrapers": {
+      "url": "https://mcp.apify.com/?tools=benthepythondev/reddit-scraper,benthepythondev/tech-stack-detector,benthepythondev/bestbuy-scraper,benthepythondev/craigslist-real-estate-scraper,benthepythondev/remote-jobs-aggregator"
+    }
+  }
+}

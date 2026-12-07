@@ -12,6 +12,10 @@ Add one of the addresses below as a remote MCP server (Streamable HTTP):
 
 The first connection opens Apify's sign-in page. A client without OAuth sends an Apify API token instead, as the header `Authorization: Bearer <token>`.
 
+### Copy-paste configs
+
+[mcp.json](config-kit/mcp.json) is a ready manifest for the five scrapers whose Store pages document MCP setup: Reddit, tech stack, Best Buy, Craigslist real estate and remote jobs. The [kit](config-kit/README.md) lists each tool's price and the client paths for Claude Code, Claude Desktop, Grok Build (formerly Cursor) and VS Code.
+
 ## What it costs
 
 The tools run on your own Apify account. Each scraper charges per result, and its page in the Apify Store lists the price per plan. Apify's free plan includes $5 of usage a month, and no scraper here needs a login or cookies for the site it reads.
