@@ -1,0 +1,40 @@
+{
+  "submit_url": "https://www.pulsemcp.com/submit",
+  "checked_at": "2026-12-08",
+  "auto_indexed_before": false,
+  "utm_params": "utm_source=pulsemcp&utm_medium=directory",
+  "submissions": [
+    {
+      "slug": "ad-library-intelligence",
+      "name": "Ad Library Intelligence MCP: Meta, Google & LinkedIn Ads",
+      "github_url": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/ad-library-intelligence",
+      "website_url": "https://mcpize.com/mcp/ad-library-intelligence?utm_source=pulsemcp&utm_medium=directory",
+      "remote_url": "https://ad-library-intelligence.mcpize.run/mcp",
+      "short_description": "8 hosted MCP tools for Meta Ad Library, Google Ads Transparency, LinkedIn Ads, and ads.txt. Compact JSON with hard item caps; 100 free calls/mo."
+    },
+    {
+      "slug": "socialblade-creator-stats",
+      "name": "SocialBlade Creator Stats MCP: YouTube, TikTok & Instagram",
+      "github_url": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/socialblade-creator-stats",
+      "website_url": "https://mcpize.com/mcp/socialblade-creator-stats?utm_source=pulsemcp&utm_medium=directory",
+      "remote_url": "https://socialblade-creator-stats.mcpize.run/mcp",
+      "short_description": "5 hosted MCP tools for YouTube, TikTok, Instagram, Twitch, and Bluesky growth history and spike dates. 100 free calls/mo or keyless x402 ($0.01 USDC)."
+    },
+    {
+      "slug": "reddit-posts-search-comments",
+      "name": "Reddit Data MCP: Comment Trees & Date-Range Search",
+      "github_url": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/reddit-posts-search-comments",
+      "website_url": "https://mcpize.com/mcp/reddit-posts-search-comments?utm_source=pulsemcp&utm_medium=directory",
+      "remote_url": "https://reddit-posts-search-comments.mcpize.run/mcp",
+      "short_description": "9 hosted MCP tools for live Reddit posts, nested comment trees, buying-intent scoring, and archives back to 2008. Compact JSON with hard caps; 50 free calls/mo."
+    },
+    {
+      "slug": "listingrail",
+      "name": "Listingrail Property Listings MCP: 24 Portals in 13 Countries",
+      "github_url": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/listingrail",
+      "website_url": "https://listingrail.com/?utm_source=pulsemcp&utm_medium=directory",
+      "remote_url": "https://listingrail.com/mcp",
+      "short_description": "3 hosted MCP tools for live sale and rental listings across 24 portals in 13 countries (Zillow, Redfin, Rightmove, Idealista). 250 free listings/mo."
+    }
+  ]
+}
