@@ -11,7 +11,7 @@ Store: PulseMCP
 
 ## Rivals
 - [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server): General web scraping and crawling MCP server; credit-based plans ($16-$83+/mo); leads with markdown scraping and crawling. Verified user complaints: runaway crawls and credit burn without policy enforcement (issue #211), missing cost and safety info in hosted tool descriptions (issue #525).
-- [Bright Data MCP](https://github.com/brightdata/brightdata-mcp): General proxy and web data MCP server; pay-as-you-go / enterprise proxy pricing; leads with unblocked web access. Verified user complaints: excessive token consumption from unfiltered responses (issue #40), intermittent 502 Bad Gateway errors with no retry guidance (issue #104).
+- [Bright Data MCP](https://github.com/brightdata/brightdata-mcp): General proxy and web data MCP server; Free 5,000 requests/mo, then $1.50/1k results ($8/GB); leads with unblocked web access. Verified user complaints: excessive token consumption from unfiltered responses (issue #40), intermittent 502 Bad Gateway errors with no retry guidance (issue #104).
 - [Apify MCP](https://github.com/apify/apify-mcp-server): Dynamic MCP gateway over the Apify Store; Apify usage + actor fees ($5/mo free tier); leads with access to thousands of actors. Verified user complaints: OpenAI invalid tool schemas where arrays omit `items` and tool names contain double-dash `--` (issue #36).
 
 ## Applied
