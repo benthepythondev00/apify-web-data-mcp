@@ -266,6 +266,14 @@ Public Meta Threads posts, replies and reposts by UTC date. No login.
 https://threads-user-posts-history.mcpize.run/mcp
 ```
 
+### [Job Search MCP: Remote Jobs (7 Boards) & German Jobs (Arbeitsagentur)](https://mcpize.com/mcp/job-search-remote-german-jobs)
+
+Country-checked remote jobs (7 boards) and German Arbeitsagentur jobs in Claude. Free 50/mo.
+
+```
+https://job-search-remote-german-jobs.mcpize.run/mcp
+```
+
 ## Questions
 
 Open an issue here, or on the page of the scraper in the Apify Store.

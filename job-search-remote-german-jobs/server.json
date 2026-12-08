@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/job-search-remote-german-jobs",
+  "title": "Job Search MCP: Remote Jobs (7 Boards) & German Jobs (Arbeitsagentur)",
+  "description": "Country-checked remote jobs (7 boards) and German Arbeitsagentur jobs in Claude. Free 50/mo.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://mcpize.com/mcp/job-search-remote-german-jobs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://job-search-remote-german-jobs.mcpize.run/mcp",
+      "headers": [
+        {
+          "description": "MCPize API key from https://mcpize.com/mcp/job-search-remote-german-jobs, for example 'Bearer <key>'",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
