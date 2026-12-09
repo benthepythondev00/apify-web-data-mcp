@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/railwatch-1688-alerts",
+  "title": "RailWatch 1688 Image Search & Price-Drop Alerts",
+  "description": "1688 Image Search factory price-drop, MOQ & restock alerts plus multi-vertical change monitors.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://alerts.listingrail.com/mcp/1688-image-search/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alerts.listingrail.com/mcp"
+    }
+  ]
+}
