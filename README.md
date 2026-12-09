@@ -178,6 +178,16 @@ https://mcp.apify.com/?tools=benthepythondev/casa-it-scraper
 
 - [Casa.it Scraper - Italy Real Estate](https://apify.com/benthepythondev/casa-it-scraper)
 
+### JD.com Shop Catalog
+
+Every product of any JD.com shop as JSON: SKUs, CNY prices and coverage rows. No login.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/jd-shop-catalog-scraper
+```
+
+- [JD.com Shop Catalog Scraper: Every Product & Watch Mode](https://apify.com/benthepythondev/jd-shop-catalog-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
