@@ -81,7 +81,7 @@ https://mcp.apify.com/?tools=benthepythondev/zillow-scraper,benthepythondev/zill
 - [Zumper Scraper: Apartments for Rent + Rent Change Monitor](https://apify.com/benthepythondev/zumper-rental-scraper)
 - [Craigslist Real Estate Scraper - FSBO Listings & Rentals](https://apify.com/benthepythondev/craigslist-real-estate-scraper)
 
-The same listings without Apify: [Listingrail](https://listingrail.com/) is a REST API over 22 portals in 13 countries (Zillow, Redfin, Rightmove, Idealista, ImmoScout24, Bayut and more) with one key and one listing format, and the same search as an MCP server at `https://listingrail.com/mcp` (send the key as `Authorization: Bearer re_...`).
+The same listings without Apify: [Listingrail](https://listingrail.com/mcp/) is a remote real estate listings MCP server at `https://listingrail.com/mcp` covering 22 portals (24 sources) in 13 countries (Zillow, Realtor.com, Redfin, Rightmove, Zoopla, Idealista, ImmoScout24, Funda, Leboncoin, Daft.ie, Bayut and more) in one JSON schema. Send the key as `Authorization: Bearer re_...` (`list_sources` is free; `search_listings` and `get_listing` cost 1 credit per returned listing, 0 credits on empty or failed reads). Tiers: Free 250 listings/month (no card), Pack $9 once (2,500), Lite $10/mo (2,500), Starter $49/mo (25,000), Growth $149/mo (90,000), Feed $499/mo (250,000 + 25 daily monitors).
 
 [![Listingrail MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/listingrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/listingrail)
 
@@ -246,8 +246,6 @@ https://real-estate-listings.mcpize.run/mcp
 
 Historical Reddit posts, threads and comments by UTC date window back to 2008 from public archives.
 
-[![Reddit Archive: Historical Posts & Comments MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-archive-history/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-archive-history)
-
 ```
 https://reddit-archive-history.mcpize.run/mcp
 ```
@@ -274,14 +272,6 @@ Public Meta Threads posts, replies and reposts by UTC date. No login.
 
 ```
 https://threads-user-posts-history.mcpize.run/mcp
-```
-
-### [Job Search MCP: Remote Jobs (7 Boards) & German Jobs (Arbeitsagentur)](https://mcpize.com/mcp/job-search-remote-german-jobs)
-
-Country-checked remote jobs (7 boards) and German Arbeitsagentur jobs in Claude. Free 50/mo.
-
-```
-https://job-search-remote-german-jobs.mcpize.run/mcp
 ```
 
 ## Questions

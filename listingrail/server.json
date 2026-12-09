@@ -1,13 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/listingrail",
-  "title": "Listingrail property listings",
-  "description": "Live sale and rental listings from 22 portals in 13 countries (Zillow, Rightmove, Idealista).",
+  "title": "Listingrail — Real Estate & Property Listings MCP Server",
+  "description": "Real estate MCP: list_sources, search_listings, get_listing across 22 property portals. 250 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
-    "source": "github"
+    "source": "github",
+    "subfolder": "listingrail"
   },
-  "websiteUrl": "https://listingrail.com",
+  "websiteUrl": "https://listingrail.com/mcp/",
   "icons": [
     {
       "src": "https://listingrail.com/favicon.svg",
@@ -24,7 +25,7 @@
       ]
     }
   ],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
@@ -32,11 +33,42 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Listingrail API key from https://listingrail.com/#key (250 free listings a month), for example 'Bearer re_...'",
+          "description": "Listingrail Bearer API key from https://listingrail.com/#key (sent as 'Bearer re_...'). Three tools: list_sources (free), search_listings (1 credit/listing), get_listing (1 credit). Plans: Free 250 listings/mo (no card); Pack $9 once (2,500); Lite $10/mo (2,500); Starter $49/mo (25,000); Growth $149/mo (90,000); Feed $499/mo (250,000 + 25 daily monitors). Empty searches and failed portal reads cost 0 credits.",
+          "placeholder": "Bearer re_...",
           "isRequired": true,
           "isSecret": true
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer re_...",
+        "freeSignupUrl": "https://listingrail.com/#key"
+      },
+      "tools": [
+        "list_sources",
+        "search_listings",
+        "get_listing"
+      ],
+      "portals": 22,
+      "sources": 24,
+      "countries": 13,
+      "pricing": {
+        "free": "250 listings/month ($0, no card)",
+        "pack": "$9 once for 2,500 listings",
+        "lite": "$10/month for 2,500 listings",
+        "starter": "$49/month for 25,000 listings",
+        "growth": "$149/month for 90,000 listings",
+        "feed": "$499/month for 250,000 listings + 25 daily monitors",
+        "failedReadCost": 0
+      },
+      "documentationUrl": "https://listingrail.com/mcp/",
+      "pricingUrl": "https://listingrail.com/pricing/",
+      "privacyPolicyUrl": "https://listingrail.com/privacy/"
+    }
+  }
 }
