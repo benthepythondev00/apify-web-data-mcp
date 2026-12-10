@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/listingrail-feeds",
   "title": "Listingrail Managed Data Feeds — Real Estate CSV, JSON & Daily Diff MCP",
-  "description": "Keyless 25-row property CSV/JSON feed samples, daily price-drop diffs, and 06:20 UTC monitors across 22 portals.",
+  "description": "Keyless 25-row property CSV/JSON feed samples, daily price-drop diffs & monitors (22 portals).",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
     "source": "github",
