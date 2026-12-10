@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/tarifaoficio",
+  "title": "TarifaOficio USA — Home Services Pricing & Bilingual Quotes MCP",
+  "description": "US home-service pricing (50 states x 10 trades, BLS/BEA) and bilingual ES/EN contractor quotes. Free.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "tarifaoficio"
+  },
+  "websiteUrl": "https://tarifa.listingrail.com/mcp",
+  "icons": [
+    {
+      "src": "https://tarifa.listingrail.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tarifa.listingrail.com/mcp"
+    }
+  ]
+}
