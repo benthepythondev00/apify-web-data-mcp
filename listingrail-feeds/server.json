@@ -1,0 +1,82 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/listingrail-feeds",
+  "title": "Listingrail Managed Data Feeds — Real Estate CSV, JSON & Daily Diff MCP",
+  "description": "Keyless 25-row property CSV/JSON feed samples, daily price-drop diffs, and 06:20 UTC monitors across 22 portals.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "listingrail-feeds"
+  },
+  "websiteUrl": "https://listingrail.com/mcp/feeds/",
+  "icons": [
+    {
+      "src": "https://listingrail.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/benthepythondev00/apify-web-data-mcp/main/listingrail/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://listingrail.com/mcp/feeds",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for the 4 keyless sample/diff tools (list_feed_samples, get_feed_sample, get_change_feed_sample, list_feed_sources). Required as 'Bearer re_...' (free key at https://listingrail.com/mcp/feeds/#key) to create and inspect recurring daily monitors (create_daily_monitor, list_monitors, get_monitor_changes).",
+          "placeholder": "Bearer re_...",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "optional-bearer",
+        "header": "Authorization",
+        "format": "Bearer re_...",
+        "freeSignupUrl": "https://listingrail.com/mcp/feeds/#key"
+      },
+      "tools": [
+        "list_feed_samples",
+        "get_feed_sample",
+        "get_change_feed_sample",
+        "list_feed_sources",
+        "create_daily_monitor",
+        "list_monitors",
+        "get_monitor_changes"
+      ],
+      "keylessTools": [
+        "list_feed_samples",
+        "get_feed_sample",
+        "get_change_feed_sample",
+        "list_feed_sources"
+      ],
+      "portals": 22,
+      "sources": 24,
+      "countries": 13,
+      "pricing": {
+        "free": "Keyless samples + 250 listings/month + 1 daily monitor ($0, no card)",
+        "starter": "$49/month ($470/yr) for 25,000 listings + 3 daily monitors",
+        "growth": "$149/month ($1,430/yr) for 90,000 listings + 10 daily monitors",
+        "feed": "$499/month ($4,790/yr) for 250,000 listings + 25 unmetered daily monitors",
+        "managed": "From $199/month (custom S3/Snowflake/BigQuery/Sheets/Webhook SLA)"
+      },
+      "documentationUrl": "https://listingrail.com/mcp/feeds/",
+      "pricingUrl": "https://listingrail.com/pricing/",
+      "privacyPolicyUrl": "https://listingrail.com/privacy/"
+    }
+  }
+}
