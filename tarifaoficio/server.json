@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/tarifaoficio",
   "title": "TarifaOficio USA — Home Services Pricing & Bilingual Quotes MCP",
-  "description": "US home-service pricing (50 states x 10 trades, BLS/BEA) and bilingual ES/EN contractor quotes. Free.",
+  "description": "US home-service pricing (50 states x 10 trades, BLS/BEA) and bilingual ES/EN quotes. Free.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
     "source": "github",
