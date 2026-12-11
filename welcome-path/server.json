@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/welcome-path",
+  "title": "Welcome Path for Whop MCP",
+  "description": "Free read-only remote MCP for Whop onboarding: checklists, stalled-member audit, tab fixes.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "welcome-path"
+  },
+  "websiteUrl": "https://whop-member-onboarding.listingrail.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whop-member-onboarding.listingrail.com/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "none"
+      },
+      "tools": [
+        "list_onboarding_templates",
+        "build_onboarding_checklist",
+        "audit_stalled_members",
+        "compare_whop_onboarding_apps",
+        "troubleshoot_private_tab"
+      ],
+      "pricing": {
+        "mcp": "Free, no API key",
+        "whopApp": "Free; Pro $9/mo"
+      },
+      "documentationUrl": "https://whop-member-onboarding.listingrail.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/call-ledger",
+  "title": "Call Ledger \u2014 Whop Crypto & Sports Picks MCP",
+  "description": "Free remote MCP: locked Whop crypto calls and sports picks graded in R and units, losses kept.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "call-ledger"
+  },
+  "websiteUrl": "https://whop-call-ledger.listingrail.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whop-call-ledger.listingrail.com/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "none"
+      },
+      "tools": [
+        "get_crypto_scorecard",
+        "list_crypto_calls",
+        "grade_crypto_call",
+        "get_sports_scorecard",
+        "list_sports_picks",
+        "calculate_pick_clv"
+      ],
+      "pricing": {
+        "mcp": "Free, no API key (demo book and public opt-in Pro ledgers)"
+      },
+      "documentationUrl": "https://whop-call-ledger.listingrail.com/mcp"
+    }
+  }
+}

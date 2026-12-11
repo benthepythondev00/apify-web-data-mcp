@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/store-spy",
+  "title": "Store Spy \u2014 Shopify Competitor Drops MCP",
+  "description": "Free remote MCP: 14-day Shopify drop calendars, markdowns and sell-outs per competitor store.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "store-spy"
+  },
+  "websiteUrl": "https://store-spy.listingrail.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://store-spy.listingrail.com/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "none"
+      },
+      "tools": [
+        "inspect_shopify_drops",
+        "list_markdowns_and_sellouts",
+        "compare_store_cadence"
+      ],
+      "pricing": {
+        "mcp": "Free, no API key",
+        "whopApp": "Free 1 store; Pro $29/mo up to 5 stores with new-drop alerts"
+      },
+      "documentationUrl": "https://store-spy.listingrail.com/mcp"
+    }
+  }
+}
