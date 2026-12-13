@@ -5,7 +5,8 @@
   "description": "YouTube, TikTok, Instagram & Twitch growth history from SocialBlade. Free/Pro keys or $0.01 x402.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
-    "source": "github"
+    "source": "github",
+    "subfolder": "socialblade-creator-stats"
   },
   "websiteUrl": "https://mcpize.com/mcp/socialblade-creator-stats",
   "icons": [
@@ -17,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
@@ -25,11 +26,69 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional when paying per call via x402 ($0.01 USDC on Base). Required for Free (100/mo), Pro ($9/mo) or Business ($29/mo) subscription keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 5 tools: get_creator_stats, get_top_creators, get_twitch_channels, get_bluesky, get_instagram_videos). Required for Free (100/mo), Pro ($9/1,000) or Business ($29/5,000) keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
+          "placeholder": "Bearer <key>",
           "isRequired": false,
           "isSecret": true
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer_or_x402",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/socialblade-creator-stats",
+        "x402": {
+          "protocol": "x402",
+          "network": "base",
+          "asset": "USDC",
+          "pricePerCallUsdc": "0.01",
+          "keyless": true
+        }
+      },
+      "tools": [
+        {
+          "name": "get_creator_stats",
+          "description": "SocialBlade grade, ranks, 15-day daily history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram and Twitch (max 10 profiles/call).",
+          "priceUsdc": "0.01",
+          "callCost": "1 MCPize call or $0.01 USDC via x402"
+        },
+        {
+          "name": "get_top_creators",
+          "description": "Top creators from SocialBlade public ranking lists worldwide, by YouTube country or by category (max 100 creators/call).",
+          "priceUsdc": "0.01",
+          "callCost": "1 MCPize call or $0.01 USDC via x402"
+        },
+        {
+          "name": "get_twitch_channels",
+          "description": "Twitch channel profiles, follower counts, live status, viewers, game and recent videos (max 10 channels/call).",
+          "priceUsdc": "0.01",
+          "callCost": "1 MCPize call or $0.01 USDC via x402"
+        },
+        {
+          "name": "get_bluesky",
+          "description": "Public Bluesky profile, posts, followers, follows or post search (max 10 handles and 50 records/call).",
+          "priceUsdc": "0.01",
+          "callCost": "1 MCPize call or $0.01 USDC via x402"
+        },
+        {
+          "name": "get_instagram_videos",
+          "description": "Direct MP4 links, likes, comments and caption for public Instagram reels and video posts (max 10 links/call).",
+          "priceUsdc": "0.01",
+          "callCost": "1 MCPize call or $0.01 USDC via x402"
+        }
+      ],
+      "pricing": {
+        "x402": "$0.01 USDC on Base per call across all 5 tools (keyless HTTP 402)",
+        "free": "100 calls/month ($0)",
+        "pro": "$9/month for 1,000 calls ($0.009/call)",
+        "business": "$29/month for 5,000 calls (~$0.006/call)"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/socialblade-creator-stats",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats"
+    }
+  }
 }

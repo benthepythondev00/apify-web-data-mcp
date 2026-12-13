@@ -1,6 +1,10 @@
 name: Publish to the MCP Registry
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '*/server.json'
   workflow_dispatch:
     inputs:
       entry:
@@ -15,12 +19,27 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Install mcp-publisher
         run: curl -sL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
       - name: Sign in with this repository's identity
         run: ./mcp-publisher login github-oidc
-      - name: Publish every entry
+      - name: Publish changed or selected entries
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_ENTRY: ${{ inputs.entry }}
         run: |
-          for entry in ${{ inputs.entry || '*' }}/server.json; do
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "push" ]; then
+            entries=$(git diff --name-only HEAD~1 HEAD -- '*/server.json' || true)
+          elif [ -n "$INPUT_ENTRY" ]; then
+            entries="${INPUT_ENTRY}/server.json"
+          else
+            entries=$(ls */server.json)
+          fi
+          for entry in $entries; do
+            [ -f "$entry" ] || continue
+            echo "Publishing $entry"
             (cd "$(dirname "$entry")" && ../mcp-publisher publish)
           done

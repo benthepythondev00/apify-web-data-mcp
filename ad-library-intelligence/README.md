@@ -1,10 +1,13 @@
-# Ad Library Intelligence MCP: Meta, Google & LinkedIn Ads
+# Ad Library Intelligence MCP: Meta, Google & LinkedIn Competitor Ads
 
-Ad Library Intelligence MCP is a hosted Streamable HTTP server with 8 tools for querying Meta Ad Library, Google Ads Transparency Center, LinkedIn Ad Library, publisher ads.txt, app-ads.txt, Framer Marketplace, Openverse media, and Substack posts. Every call costs 1 MCPize credit (Free 100 calls/month, Pro $9/1,000, Business $29/5,000) with hard item caps and no scraping setup.
+[![Ad Library Intelligence MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/ad-library-intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/ad-library-intelligence)
 
-## Connect
+Ad Library Intelligence MCP is a hosted Streamable HTTP server with 8 read-only tools for querying the Meta Ad Library (Facebook and Instagram), Google Ads Transparency Center, LinkedIn Ad Library, publisher `ads.txt`, mobile `app-ads.txt`, Framer Marketplace, Openverse media, and Substack newsletters. Every tool enforces hard per-call item caps and needs no platform login or cookies.
 
-Get an API key on [MCPize](https://mcpize.com/mcp/ad-library-intelligence?utm_source=pulsemcp&utm_medium=directory) and add this server to Claude Code, Cursor, or any Streamable HTTP MCP client:
+## Remote endpoint & authentication
+
+- **Endpoint:** `https://ad-library-intelligence.mcpize.run/mcp` (Streamable HTTP)
+- **Authentication:** MCPize Bearer API key from [mcpize.com/mcp/ad-library-intelligence](https://mcpize.com/mcp/ad-library-intelligence) (`Authorization: Bearer <key>`).
 
 ```json
 {
@@ -19,48 +22,37 @@ Get an API key on [MCPize](https://mcpize.com/mcp/ad-library-intelligence?utm_so
 }
 ```
 
-## Tools, per-call cost & hard caps
+## Tools & per-tool cost
 
-Every tool costs 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,000) and enforces a hard per-call item cap so an agent cannot burn credits or overflow its context window. Leave `include_details=false` and `include_content=false` (the defaults) for compact metadata rows.
-
-| Tool | Platforms / Data | Hard cap per call | Compact controls |
+| Tool | What it returns | Cost per call | Hard cap |
 |---|---|---|---|
-| `search_meta_ads` | Meta (Facebook & Instagram) Ad Library | Max 50 ads | `limit` |
-| `search_google_ads_transparency` | Google Ads Transparency Center | Max 10 queries, 50 ads/query | `limit`, `include_details=false` |
-| `search_linkedin_ads` | LinkedIn Ad Library | Max 10 advertisers/keywords, 50 ads | `limit`, `include_details=false` |
-| `get_ads_txt` | Publisher `ads.txt` authorized sellers | Max 10 domains, 50 records/domain | `limit` |
-| `get_app_ads_txt` | Mobile `app-ads.txt` authorized sellers | Max 10 domains, 50 records/domain | `limit` |
-| `search_framer_marketplace` | Framer templates, plugins & components | Max 10 URLs, 50 items/page | `limit` |
-| `search_openverse_media` | Openly licensed images and audio | Max 50 results | `limit` |
-| `get_substack_posts` | Substack newsletter posts | Max 10 publications, 50 posts/pub | `limit`, `include_content=false` |
+| `search_meta_ads` | Meta (Facebook & Instagram) Ad Library creatives by keyword or Page ID | 1 MCPize call | 50 ads |
+| `search_google_ads_transparency` | Google Ads Transparency Center creatives by domain, brand or advertiser ID | 1 MCPize call | 10 queries, 50 ads/query |
+| `search_linkedin_ads` | LinkedIn Ad Library creatives by advertiser or keyword | 1 MCPize call | 10 targets, 50 ads |
+| `get_ads_txt` | Publisher `ads.txt` authorized ad-system seller records | 1 MCPize call | 10 domains, 50 records/domain |
+| `get_app_ads_txt` | Mobile developer `app-ads.txt` authorized in-app ad sellers | 1 MCPize call | 10 domains, 50 records/domain |
+| `search_framer_marketplace` | Framer Marketplace templates, plugins and components | 1 MCPize call | 10 URLs, 50 items/page |
+| `search_openverse_media` | Openly licensed images and audio from Openverse | 1 MCPize call | 50 items |
+| `get_substack_posts` | Latest posts from public Substack newsletters | 1 MCPize call | 10 publications, 50 posts/pub |
 
-## Compact JSON sample (`get_ads_txt`)
+## Plans
 
-```json
-[
-  {
-    "source_url": "https://www.nytimes.com/ads.txt",
-    "domain": "www.nytimes.com",
-    "status_code": 200,
-    "line_number": 2,
-    "exchange_domain": "amazon-adsystem.com",
-    "publisher_id": "3030",
-    "relationship": "DIRECT"
-  }
-]
-```
-
-## How it compares to Firecrawl and Apify MCP
-
-Firecrawl and Apify MCP run general web scrapers that return raw HTML or broad crawl datasets where an agent can trigger runaway credit burn or dump oversized pages into its context window. Ad Library Intelligence MCP exposes 8 narrow, schema-validated JSON tools for ad libraries and publisher seller files at a fixed 1-call price with enforced caps, strict OpenAI/Claude/Cursor tool schemas, and structured retry guidance on transient upstream errors.
+| Plan | Quota & price | Effective cost per call |
+|---|---|---|
+| Free | 100 calls / month ($0) | $0 |
+| Pro | 1,000 calls / month ($9/mo) | $0.009 |
+| Business | 5,000 calls / month ($29/mo) | ~$0.006 |
 
 ## FAQ
 
-### How do I pull Meta and Google Ad Library ads in Claude or Cursor?
-Add `https://ad-library-intelligence.mcpize.run/mcp` as a Streamable HTTP server with your [MCPize key](https://mcpize.com/mcp/ad-library-intelligence?utm_source=pulsemcp&utm_medium=directory) and call `search_meta_ads` or `search_google_ads_transparency`. No browser, proxy pool, or Meta/Google ad account login is required.
+### Do I need Meta, Google, or LinkedIn developer credentials?
+No. All 8 tools read public transparency libraries and files without platform OAuth, login, or cookies.
 
-### How much does a call cost?
-Each tool call uses 1 MCPize credit on the Free tier (100 calls/month), Pro ($9/month for 1,000 calls, $0.009/call), or Business ($29/month for 5,000 calls, $0.0058/call). Every tool enforces hard query and item limits in the server handler so a single prompt cannot trigger unbounded billing.
+### How is usage billed per tool call?
+Each tool call counts as 1 MCPize call regardless of how many ads (up to 50) or domains (up to 10) it returns.
 
-### How is this different from Firecrawl or Apify MCP?
-Firecrawl and Apify MCP scrape raw web pages and require extra parsing or per-actor configuration to avoid runaway crawls and token bloat. This server returns compact, normalized JSON tailored to Meta, Google, and LinkedIn ad libraries with explicit per-call cost and hard caps in every tool description.
+## Links
+
+- MCPize listing & API keys: [mcpize.com/mcp/ad-library-intelligence](https://mcpize.com/mcp/ad-library-intelligence)
+- Official MCP Registry: `io.github.benthepythondev00/ad-library-intelligence`
+- Glama MCP Connector: [glama.ai/mcp/connectors/io.github.benthepythondev00/ad-library-intelligence](https://glama.ai/mcp/connectors/io.github.benthepythondev00/ad-library-intelligence)
