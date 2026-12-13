@@ -22,6 +22,32 @@ Business Data: Open Data, Crypto & Startups MCP is a hosted Streamable HTTP serv
 }
 ```
 
+## Runnable Streamable HTTP client
+
+Call `get_crypto_fear_greed_now` directly with an MCPize Bearer key (Free 100 calls/month, Pro $9/1,000, Business $29/5,000):
+
+```ts
+const res = await fetch("https://business-open-data-crypto.mcpize.run/mcp", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    Accept: "application/json, text/event-stream",
+    Authorization: `Bearer ${process.env.MCPIZE_API_KEY}`,
+  },
+  body: JSON.stringify({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "tools/call",
+    params: { name: "get_crypto_fear_greed_now", arguments: {} },
+  }),
+});
+console.log(await res.text());
+```
+
+## Inspect on Glama
+
+Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-web-data-mcp`)](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or the [Business Data connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto), and test calls online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools & per-tool cost
 
 Every tool below costs 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,000).

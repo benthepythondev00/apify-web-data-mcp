@@ -22,6 +22,32 @@ Ad Library Intelligence MCP is a hosted Streamable HTTP server with 8 read-only 
 }
 ```
 
+## Runnable Streamable HTTP client
+
+Call `search_google_ads_transparency` directly with an MCPize Bearer key (Free 100 calls/month, Pro $9/1,000, Business $29/5,000):
+
+```ts
+const res = await fetch("https://ad-library-intelligence.mcpize.run/mcp", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    Accept: "application/json, text/event-stream",
+    Authorization: `Bearer ${process.env.MCPIZE_API_KEY}`,
+  },
+  body: JSON.stringify({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "tools/call",
+    params: { name: "search_google_ads_transparency", arguments: { queries: ["nike.com"], region: "US", limit: 10 } },
+  }),
+});
+console.log(await res.text());
+```
+
+## Inspect on Glama
+
+Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-web-data-mcp`)](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or the [Ad Library Intelligence connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/ad-library-intelligence), and test calls online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools & per-tool cost
 
 | Tool | What it returns | Cost per call | Hard cap |

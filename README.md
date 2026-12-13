@@ -1,6 +1,8 @@
 # Web data tools for AI agents
 
-Tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store.
+[![benthepythondev00/apify-web-data-mcp MCP server](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp)
+
+Tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store. Browse the repository listing, quality score, and tools online on [Glama](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or test endpoints in [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Connect
 
@@ -187,6 +189,16 @@ https://mcp.apify.com/?tools=benthepythondev/jd-shop-catalog-scraper
 ```
 
 - [JD.com Shop Catalog Scraper: Every Product & Watch Mode](https://apify.com/benthepythondev/jd-shop-catalog-scraper)
+
+### Tech Stack Detector
+
+A website's CMS, frameworks, analytics, payments, CDN and DNS-verified email provider as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/tech-stack-detector
+```
+
+- [Tech Stack Detector - Wappalyzer & BuiltWith Alternative](https://apify.com/benthepythondev/tech-stack-detector)
 
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 

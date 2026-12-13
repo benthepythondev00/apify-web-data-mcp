@@ -23,6 +23,35 @@ SocialBlade Creator Stats MCP is a hosted Streamable HTTP server with 5 read-onl
 }
 ```
 
+## Runnable x402 pay-per-call client (`x402-fetch` + `viem`)
+
+Call `get_creator_stats` without an API key or account. The `BigInt(10_000)` cap refuses any payment above **$0.01 USDC** (6 decimals on Base):
+
+```ts
+// npm install x402-fetch viem
+import { wrapFetchWithPayment } from "x402-fetch";
+import { createWalletClient, http } from "viem";
+import { privateKeyToAccount } from "viem/accounts";
+import { base } from "viem/chains";
+
+const wallet = createWalletClient({
+  account: privateKeyToAccount(process.env.PRIVATE_KEY as `0x${string}`),
+  chain: base,
+  transport: http(),
+});
+const fetchWithPay = wrapFetchWithPayment(fetch, wallet, BigInt(10_000)); // max $0.01 USDC
+const res = await fetchWithPay("https://socialblade-creator-stats.mcpize.run/mcp", {
+  method: "POST",
+  headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+  body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "get_creator_stats", arguments: { profiles: ["@mkbhd"] } } }),
+});
+console.log(await res.text());
+```
+
+## Inspect on Glama
+
+Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-web-data-mcp`)](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or the [SocialBlade Creator Stats connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats), and test calls online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools & per-tool pricing
 
 | Tool | What it returns | Price per call | Hard cap |
