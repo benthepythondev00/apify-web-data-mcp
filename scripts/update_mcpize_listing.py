@@ -22,7 +22,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_LISTING_PATH = REPO_ROOT / "socialblade-creator-stats" / "mcpize-listing.json"
 DEFAULT_SESSION_PATH = Path("/home/paseo/.secrets/mcpize-dev-session.json")
-SEARCH_TERMS = ["socialblade", "creator stats", "influencer", "x402", "pay per call", "usdc"]
+SEARCH_TERMS = ["socialblade", "creator stats", "influencer", "creator analytics", "x402", "pay per call", "usdc"]
 
 
 def load_session(path: Path) -> dict:
@@ -78,6 +78,35 @@ def patch_listing(listing: dict, session: dict) -> dict:
     return rows[0]
 
 
+def patch_free_plan_quota(listing: dict, session: dict) -> dict:
+    server_id = listing["server_id"]
+    plan_id = listing["free_plan_id"]
+    quota = int(listing["free_quota_requests"])
+    if quota < 1:
+        raise ValueError(f"free_quota_requests must be >= 1, got {quota}")
+    url = (
+        f"https://be.mcpize.com/rest/v1/plans"
+        f"?id=eq.{urllib.parse.quote(plan_id)}&server_id=eq.{urllib.parse.quote(server_id)}"
+    )
+    req = urllib.request.Request(
+        url,
+        data=json.dumps({"quota_requests": quota}).encode("utf-8"),
+        headers={
+            "apikey": session["anon"],
+            "Authorization": f"Bearer {session['access_token']}",
+            "Content-Type": "application/json",
+            "Prefer": "return=representation",
+            "User-Agent": "mcpize-listing-sync/1.0",
+        },
+        method="PATCH",
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        rows = json.loads(resp.read().decode("utf-8"))
+    if not rows:
+        raise RuntimeError(f"PATCH returned empty response for plan_id={plan_id}")
+    return rows[0]
+
+
 def check_search_ranks(slug: str, terms: list[str] = SEARCH_TERMS) -> dict[str, dict]:
     results = {}
     for term in terms:
@@ -100,6 +129,7 @@ def main() -> int:
     parser.add_argument("--listing", type=Path, default=DEFAULT_LISTING_PATH)
     parser.add_argument("--session", type=Path, default=DEFAULT_SESSION_PATH)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--sync-plans", action="store_true")
     parser.add_argument("--check-ranks", action="store_true")
     args = parser.parse_args()
 
@@ -110,6 +140,8 @@ def main() -> int:
                 {
                     "dry_run": True,
                     "server_id": listing["server_id"],
+                    "free_plan_id": listing.get("free_plan_id"),
+                    "free_quota_requests": listing.get("free_quota_requests"),
                     "slug": listing["slug"],
                     "name": listing["name"],
                     "seo_title": listing["seo_title"],
@@ -134,6 +166,13 @@ def main() -> int:
         "long_description_len": len(updated.get("long_description") or ""),
         "tags": updated.get("tags"),
     }
+    if args.sync_plans and listing.get("free_plan_id") and listing.get("free_quota_requests"):
+        plan = patch_free_plan_quota(listing, session)
+        out["free_plan"] = {
+            "id": plan.get("id"),
+            "name": plan.get("name"),
+            "quota_requests": plan.get("quota_requests"),
+        }
     if args.check_ranks:
         out["ranks"] = check_search_ranks(listing["slug"])
     print(json.dumps(out, indent=2))

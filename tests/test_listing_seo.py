@@ -2,9 +2,13 @@ import json
 import re
 import unittest
 from pathlib import Path
+from unittest import mock
+
+from scripts.update_mcpize_listing import patch_free_plan_quota
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 LISTING_JSON = REPO_ROOT / "socialblade-creator-stats" / "mcpize-listing.json"
+SERVER_JSON = REPO_ROOT / "socialblade-creator-stats" / "server.json"
 LISTING_RESEARCH = REPO_ROOT / "socialblade-creator-stats" / "docs" / "listing-research.md"
 LAUNCH_PLAN = REPO_ROOT / "socialblade-creator-stats" / "docs" / "launch-plan.md"
 README_MD = REPO_ROOT / "README.md"
@@ -30,16 +34,75 @@ class SocialBladeListingSeoTests(unittest.TestCase):
         self.assertGreaterEqual(len(words), 45, f"Top summary too short ({len(words)} words)")
         self.assertLessEqual(len(words), 60, f"Top summary too long ({len(words)} words)")
         lower = first_para.lower()
-        for required in ("x402", "pay-per-call", "$0.01 usdc on base", "free", "$9", "$29"):
+        for required in ("x402", "pay per call", "pay-per-call", "$0.01 usdc on base", "free", "20 calls/month", "$9", "$29"):
             self.assertIn(required, lower)
 
     def test_short_description_and_tags_cover_core_and_x402_terms(self) -> None:
         desc_lower = self.listing["description"].lower()
-        for required in ("socialblade", "creator", "influencer", "x402", "pay-per-call", "$0.01 usdc on base"):
+        for required in ("socialblade", "creator", "influencer", "x402", "pay per call", "pay-per-call", "$0.01 usdc on base", "free 20/mo"):
             self.assertIn(required, desc_lower)
         tags_lower = {t.lower() for t in self.listing["tags"]}
-        for required_tag in ("socialblade", "influencer", "x402", "pay-per-call", "usdc", "base"):
+        for required_tag in ("socialblade", "influencer", "x402", "pay per call", "pay-per-call", "usdc", "base"):
             self.assertIn(required_tag, tags_lower)
+
+    def test_free_plan_quota_tightened_to_20_everywhere(self) -> None:
+        self.assertEqual(self.listing["free_plan_id"], "9962236e-9c5b-4976-b54b-642c571914cd")
+        self.assertEqual(self.listing["free_quota_requests"], 20)
+        for field in ("seo_description", "description", "long_description"):
+            text = self.listing[field]
+            for stale in ("100 calls/month", "Free 100/mo", "100 / month", "Free (100/month)"):
+                self.assertNotIn(stale, text, f"Stale 100-call Free quota found in {field}: {stale}")
+        self.assertIn("20 / month", self.listing["long_description"])
+        self.assertIn("Free (20/month)", self.listing["long_description"])
+
+        server_json = SERVER_JSON.read_text(encoding="utf-8")
+        self.assertIn("Free (20/mo)", server_json)
+        self.assertNotIn("Free (100/mo)", server_json)
+
+        readme = README_MD.read_text(encoding="utf-8")
+        sb_section = readme.split("### [SocialBlade Creator Stats]", 1)[1].split("### [Ad Library Intelligence]", 1)[0]
+        self.assertIn("20 calls/month", sb_section)
+        self.assertIn("Free (20/month)", sb_section)
+        for stale in ("100 calls/month", "Free (100/month)", "Free 100/mo"):
+            self.assertNotIn(stale, sb_section, f"Stale Free quota in README SocialBlade section: {stale}")
+
+    def test_patch_free_plan_quota_request_payload(self) -> None:
+        captured = {}
+
+        class FakeResp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, exc_type, exc, tb):
+                return False
+
+            def read(self):
+                return json.dumps([{"id": self_id, "name": "Free", "quota_requests": 20}]).encode("utf-8")
+
+        self_id = self.listing["free_plan_id"]
+
+        def fake_urlopen(req, timeout=20):
+            captured["url"] = req.full_url
+            captured["method"] = req.get_method()
+            captured["body"] = json.loads(req.data.decode("utf-8"))
+            return FakeResp()
+
+        with mock.patch("scripts.update_mcpize_listing.urllib.request.urlopen", side_effect=fake_urlopen):
+            res = patch_free_plan_quota(
+                self.listing,
+                {"anon": "anon-key", "access_token": "tok"},
+            )
+        self.assertEqual(res["quota_requests"], 20)
+        self.assertEqual(captured["method"], "PATCH")
+        self.assertIn(f"id=eq.{self_id}", captured["url"])
+        self.assertIn(f"server_id=eq.{self.listing['server_id']}", captured["url"])
+        self.assertEqual(captured["body"], {"quota_requests": 20})
+
+        with self.assertRaises(ValueError):
+            patch_free_plan_quota(
+                {**self.listing, "free_quota_requests": 0},
+                {"anon": "anon-key", "access_token": "tok"},
+            )
 
     def test_four_geo_faq_questions_present_in_listing_and_readme(self) -> None:
         expected_questions = [

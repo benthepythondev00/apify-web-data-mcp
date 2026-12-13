@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
@@ -25,7 +25,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional when paying per call via x402 ($0.01 USDC on Base). Required for Free (100/mo), Pro ($9/mo) or Business ($29/mo) subscription keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base). Required for Free (20/mo), Pro ($9/mo) or Business ($29/mo) subscription keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
           "isRequired": false,
           "isSecret": true
         }
