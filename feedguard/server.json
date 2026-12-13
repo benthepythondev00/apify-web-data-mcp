@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/feedguard",
+  "title": "Feedguard — Shopify Supplier File Checker MCP Server",
+  "description": "Check supplier CSV/TSV files before Shopify import: mapping, bad SKUs, decimal commas, stock drops.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "feedguard"
+  },
+  "websiteUrl": "https://feedguard.listingrail.com/mcp/",
+  "icons": [
+    {
+      "src": "https://feedguard.listingrail.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://feedguard.listingrail.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "none"
+      },
+      "tools": [
+        "check_supplier_csv",
+        "get_sample_report",
+        "propose_mapping",
+        "get_pricing_and_limits"
+      ],
+      "pricing": {
+        "free": "Free, no account and no API key (40 checks/hour per IP)"
+      },
+      "documentationUrl": "https://feedguard.listingrail.com/mcp/",
+      "privacyPolicyUrl": "https://feedguard.listingrail.com/privacy"
+    }
+  }
+}
