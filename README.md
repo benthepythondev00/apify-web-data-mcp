@@ -150,6 +150,16 @@ https://mcp.apify.com/?tools=benthepythondev/linkedin-posts-scraper
 
 - [LinkedIn Posts Scraper - No Login, With Comments](https://apify.com/benthepythondev/linkedin-posts-scraper)
 
+### Yelp Business & Reviews
+
+Yelp businesses, ratings, contacts and up to 100 reviews each as JSON. Pay per result.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/yelp-intelligence-scraper
+```
+
+- [Yelp Business & Reviews Scraper](https://apify.com/benthepythondev/yelp-intelligence-scraper)
+
 ### Redfin Rental Scraper & Rent Change Monitor
 
 Redfin rentals by city or ZIP as JSON: rent, beds, baths, sqft, amenities, photos and rent changes.
