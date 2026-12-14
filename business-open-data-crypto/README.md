@@ -2,12 +2,13 @@
 
 [![Business Data MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto)
 
-Business Data: Open Data, Crypto & Startups MCP is a hosted Streamable HTTP server with 19 read-only tools covering live crypto tickers, Crypto Fear & Greed Index, Bitcoin network and chain statistics, Bank of Canada FX series, government open-data portals (ArcGIS Hub, Australia, Argentina, Austin, Buffalo, Berlin, Brussels), and startup directories (BetaList, BetaPage). No external API keys or logins required.
+Business Data: Open Data, Crypto & Startups MCP is a hosted Streamable HTTP server with 19 read-only tools covering live crypto tickers, Crypto Fear & Greed Index, Bitcoin network and chain statistics, Bank of Canada FX series, government open-data portals (ArcGIS Hub, Australia, Argentina, Austin, Buffalo, Berlin, Brussels), and startup directories (BetaList, BetaPage). No external API keys or logins required. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 100 calls/month, Pro $9/1,000, Business $29/5,000).
 
 ## Remote endpoint & authentication
 
 - **Endpoint:** `https://business-open-data-crypto.mcpize.run/mcp` (Streamable HTTP)
-- **Authentication:** MCPize Bearer API key from [mcpize.com/mcp/business-open-data-crypto](https://mcpize.com/mcp/business-open-data-crypto) (`Authorization: Bearer <key>`).
+- **Keyless x402:** Call without an `Authorization` header to receive an HTTP 402 challenge priced at **$0.01 USDC on Base** per call across all 19 tools.
+- **Subscription key:** Get a key at [mcpize.com/mcp/business-open-data-crypto](https://mcpize.com/mcp/business-open-data-crypto) and send `Authorization: Bearer <key>`.
 
 ```json
 {
@@ -44,13 +45,38 @@ const res = await fetch("https://business-open-data-crypto.mcpize.run/mcp", {
 console.log(await res.text());
 ```
 
+## Runnable x402 pay-per-call client (`x402-fetch` + `viem`)
+
+Call `get_crypto_fear_greed_now` without an API key or account. The `BigInt(10_000)` cap refuses any payment above **$0.01 USDC** (6 decimals on Base):
+
+```ts
+// npm install x402-fetch viem
+import { wrapFetchWithPayment } from "x402-fetch";
+import { createWalletClient, http } from "viem";
+import { privateKeyToAccount } from "viem/accounts";
+import { base } from "viem/chains";
+
+const wallet = createWalletClient({
+  account: privateKeyToAccount(process.env.PRIVATE_KEY as `0x${string}`),
+  chain: base,
+  transport: http(),
+});
+const fetchWithPay = wrapFetchWithPayment(fetch, wallet, BigInt(10_000)); // max $0.01 USDC
+const res = await fetchWithPay("https://business-open-data-crypto.mcpize.run/mcp", {
+  method: "POST",
+  headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+  body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "get_crypto_fear_greed_now", arguments: {} } }),
+});
+console.log(await res.text());
+```
+
 ## Inspect on Glama
 
 Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-web-data-mcp`)](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or the [Business Data connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto), and test calls online with [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Tools & per-tool cost
 
-Every tool below costs 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,000).
+Every tool below costs **$0.01 USDC on Base via x402** or 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,000).
 
 | Tool | Category | What it returns |
 |---|---|---|
@@ -78,6 +104,7 @@ Every tool below costs 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,
 
 | Plan | Quota & price | Effective cost per call |
 |---|---|---|
+| x402 pay-per-call | No account or API key; HTTP 402 | $0.01 USDC on Base |
 | Free | 100 calls / month ($0) | $0 |
 | Pro | 1,000 calls / month ($9/mo) | $0.009 |
 | Business | 5,000 calls / month ($29/mo) | ~$0.006 |
@@ -85,10 +112,13 @@ Every tool below costs 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,
 ## FAQ
 
 ### Do I need exchange or government portal API keys?
-No. All 19 tools read public APIs and open-data catalogues behind a single MCPize Bearer key.
+No. All 19 tools read public APIs and open-data catalogues behind a single MCPize Bearer key or $0.01 USDC x402 payment.
 
 ### How many calls does a tool invocation use?
-Every tool call counts as 1 MCPize call regardless of how many rows or datasets are returned.
+Every tool call counts as 1 x402 payment ($0.01 USDC on Base) or 1 MCPize subscription call regardless of how many rows or datasets are returned.
+
+### Can an agent call Business Data without creating an account?
+Yes. Calling `https://business-open-data-crypto.mcpize.run/mcp` without an `Authorization` header returns an HTTP 402 x402 payment challenge for $0.01 USDC on Base.
 
 ## Links
 
