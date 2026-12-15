@@ -2,7 +2,7 @@
 
 [![benthepythondev00/apify-web-data-mcp MCP server](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp)
 
-Tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store. Browse the repository listing, quality score, and tools online on [Glama](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or test endpoints in [MCP Inspector](https://glama.ai/mcp/inspector).
+Tool sets for Claude, Cursor, VS Code and any other MCP client. Each one is an address of [Apify's hosted MCP server](https://docs.apify.com/integrations/mcp) that loads a fixed list of scrapers, so the agent gets a handful of tools for one job instead of the whole Apify Store. The exact tool names, input arguments and return fields for every set are in [docs/mcp-reference.md](docs/mcp-reference.md). Browse the repository listing, quality score, and tools online on [Glama](https://glama.ai/mcp/servers/benthepythondev00/apify-web-data-mcp) or test endpoints in [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Connect
 
@@ -190,15 +190,15 @@ https://mcp.apify.com/?tools=benthepythondev/casa-it-scraper
 
 - [Casa.it Scraper - Italy Real Estate](https://apify.com/benthepythondev/casa-it-scraper)
 
-### JD.com Shop Catalog
+### Similarweb Traffic & GenAI Monitor
 
-Every product of any JD.com shop as JSON: SKUs, CNY prices and coverage rows. No login.
+Bulk Similarweb traffic per domain: visits, rank, engagement, traffic sources with GenAI share, top countries and keywords, plus a change-only monitor mode.
 
 ```
-https://mcp.apify.com/?tools=benthepythondev/jd-shop-catalog-scraper
+https://mcp.apify.com/?tools=benthepythondev/similarweb-traffic-monitor
 ```
 
-- [JD.com Shop Catalog Scraper: Every Product & Watch Mode](https://apify.com/benthepythondev/jd-shop-catalog-scraper)
+- [Similarweb Traffic & GenAI Monitor - Visits, Rank, Changes](https://apify.com/benthepythondev/similarweb-traffic-monitor)
 
 ### Tech Stack Detector
 
@@ -214,7 +214,7 @@ Besides the scrapers, Apify's server adds four helpers to every set: read a run,
 
 ## Hosted servers
 
-Eight hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 100 calls a month, then paid tiers for higher volume. Get a key on the server's page and send it as `Authorization: Bearer <key>`.
+Ten hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 100 calls a month, then paid tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
@@ -226,7 +226,7 @@ https://socialblade-creator-stats.mcpize.run/mcp
 
 ### [Ad Library Intelligence](https://mcpize.com/mcp/ad-library-intelligence)
 
-Competitor ads from Meta Ads, Google Ads Transparency and LinkedIn Ad Library plus ads.txt.
+Meta, Google & LinkedIn competitor ads plus ads.txt. 8 tools, $0.01 x402 or Free 100/mo.
 
 ```
 https://ad-library-intelligence.mcpize.run/mcp
@@ -234,7 +234,7 @@ https://ad-library-intelligence.mcpize.run/mcp
 
 ### [Business Data: Open Data, Crypto & Startups](https://mcpize.com/mcp/business-open-data-crypto)
 
-Government open-data search, crypto prices, Fear & Greed, Bitcoin stats, FX rates, startups.
+Crypto prices, Bitcoin stats, FX, gov open data & startups. 19 tools, $0.01 x402 or Free 100/mo.
 
 ```
 https://business-open-data-crypto.mcpize.run/mcp

@@ -1,0 +1,30 @@
+# Apify Web Data MCP
+
+> Remote Model Context Protocol tool sets for public web data, served by Apify's hosted MCP server at https://mcp.apify.com. One tool per Apify Actor plus four run helpers; runs bill per result or per run to the user's own Apify account.
+
+## Docs
+
+- [Tool set reference](https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/docs/mcp-reference.md): exact tool names, input arguments, return fields, tool set endpoints and call flow for every Apify tool set.
+- [README](https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/README.md): connect instructions, copy-paste configs, hosted MCPize servers and links to every Actor.
+- [Config kit](https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/config-kit/README.md): ready mcp.json manifest, client config paths and per-tool prices for five core scrapers.
+- [Context7 config](https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/context7.json): Context7 indexing rules for this repository.
+
+## Connect
+
+- Endpoint pattern: `https://mcp.apify.com/?tools=benthepythondev/<actor-name>` (join several Actors with commas).
+- Auth: Apify OAuth on first connection, or `Authorization: Bearer <apify-token>`.
+- Call `tools/list` for exact schemas. Actor tools are named `benthepythondev--<actor-slug>`.
+- An Actor tool returns run metadata and dataset IDs; fetch rows with `get-dataset-items`.
+
+## Tool sets
+
+- Reddit: https://mcp.apify.com/?tools=benthepythondev/reddit-scraper,benthepythondev/reddit-search-scraper,benthepythondev/reddit-comments-scraper,benthepythondev/reddit-archive-scraper
+- Social Media (Instagram, TikTok, YouTube, Threads): https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepythondev/instagram-posts-scraper,benthepythondev/instagram-comments-scraper,benthepythondev/tiktok-profile-videos-scraper,benthepythondev/tiktok-comments-scraper,benthepythondev/youtube-transcript-scraper,benthepythondev/youtube-comments-scraper,benthepythondev/threads-user-posts-scraper
+- Local Business Leads: https://mcp.apify.com/?tools=benthepythondev/google-maps-business-scraper,benthepythondev/google-maps-email-scraper,benthepythondev/website-contact-extractor,benthepythondev/tech-stack-detector
+- Real Estate: https://mcp.apify.com/?tools=benthepythondev/zillow-scraper,benthepythondev/zillow-detail-scraper,benthepythondev/zillow-rentals-scraper,benthepythondev/zumper-rental-scraper,benthepythondev/craigslist-real-estate-scraper
+- Jobs: https://mcp.apify.com/?tools=benthepythondev/remote-jobs-aggregator,benthepythondev/linkedin-jobs-scraper,benthepythondev/ats-jobs-aggregator,benthepythondev/upwork-jobs-scraper
+
+## Publisher
+
+- [benthepythondev on Apify](https://apify.com/benthepythondev)
+- [Apify MCP server documentation](https://docs.apify.com/integrations/mcp)
