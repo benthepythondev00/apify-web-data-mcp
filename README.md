@@ -270,6 +270,16 @@ https://mcp.apify.com/?tools=benthepythondev/anilist-anime-scraper
 
 - [Anime & Manga Scraper for AniList: Scores, Genres, Studios](https://apify.com/benthepythondev/anilist-anime-scraper)
 
+### Federal Register Intelligence: US Rules & Notices
+
+US federal rules, proposed rules, notices and comment deadlines as JSON from the official API.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/federal-register-intelligence
+```
+
+- [🏛️ Federal Register Intelligence - Track US Rules](https://apify.com/benthepythondev/federal-register-intelligence)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
