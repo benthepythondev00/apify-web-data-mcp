@@ -210,6 +210,16 @@ https://mcp.apify.com/?tools=benthepythondev/tech-stack-detector
 
 - [Tech Stack Detector - Wappalyzer & BuiltWith Alternative](https://apify.com/benthepythondev/tech-stack-detector)
 
+### NASA Space Intelligence: APOD & Asteroids
+
+NASA APOD images and near-Earth asteroid data as JSON, ranked by a 0-100 discovery score.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/nasa-space-intelligence
+```
+
+- [🛰️ NASA Space Intelligence - APOD & Asteroids Data](https://apify.com/benthepythondev/nasa-space-intelligence)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
