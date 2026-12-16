@@ -260,6 +260,16 @@ https://mcp.apify.com/?tools=benthepythondev/gelbe-seiten-scraper
 
 - [📒 Gelbe Seiten Scraper - German B2B Leads](https://apify.com/benthepythondev/gelbe-seiten-scraper)
 
+### Anime & Manga Scraper for AniList: Scores, Genres, Studios
+
+Search AniList anime and manga by title, season or genre: scores, genres, studios, dates.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/anilist-anime-scraper
+```
+
+- [Anime & Manga Scraper for AniList: Scores, Genres, Studios](https://apify.com/benthepythondev/anilist-anime-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
