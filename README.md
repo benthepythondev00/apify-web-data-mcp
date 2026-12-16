@@ -250,6 +250,16 @@ https://mcp.apify.com/?tools=benthepythondev/immowelt-scraper
 
 - [Immowelt Scraper - German Real Estate Listings](https://apify.com/benthepythondev/immowelt-scraper)
 
+### Gelbe Seiten Scraper: German Yellow Pages B2B Leads
+
+German Gelbe Seiten business listings as JSON: name, address, phone, email, fax and website.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/gelbe-seiten-scraper
+```
+
+- [📒 Gelbe Seiten Scraper - German B2B Leads](https://apify.com/benthepythondev/gelbe-seiten-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
