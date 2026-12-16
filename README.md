@@ -220,6 +220,16 @@ https://mcp.apify.com/?tools=benthepythondev/nasa-space-intelligence
 
 - [🛰️ NASA Space Intelligence - APOD & Asteroids Data](https://apify.com/benthepythondev/nasa-space-intelligence)
 
+### EPA ECHO Facilities: Compliance & Inspections
+
+US EPA ECHO facilities with compliance, inspections, penalties and locations as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/epa-echo-facilities-scraper
+```
+
+- [EPA ECHO Facilities Scraper - Compliance and Inspection Data](https://apify.com/benthepythondev/epa-echo-facilities-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
