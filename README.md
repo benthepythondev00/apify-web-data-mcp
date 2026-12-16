@@ -230,6 +230,16 @@ https://mcp.apify.com/?tools=benthepythondev/epa-echo-facilities-scraper
 
 - [EPA ECHO Facilities Scraper - Compliance and Inspection Data](https://apify.com/benthepythondev/epa-echo-facilities-scraper)
 
+### YC Jobs: Y Combinator Startup Hiring Data
+
+Y Combinator startup jobs as JSON: title, company, YC batch, salary, equity, visa and apply link.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/yc-jobs-scraper
+```
+
+- [YC Jobs Scraper - Startup Hiring Data](https://apify.com/benthepythondev/yc-jobs-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
