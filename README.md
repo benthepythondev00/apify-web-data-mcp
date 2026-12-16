@@ -280,6 +280,16 @@ https://mcp.apify.com/?tools=benthepythondev/federal-register-intelligence
 
 - [🏛️ Federal Register Intelligence - Track US Rules](https://apify.com/benthepythondev/federal-register-intelligence)
 
+### Reactome Pathways Scraper: Stable IDs, Species, Compartments
+
+Search Reactome pathways: stable IDs, names, species, disease flags and compartments as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/reactome-pathways-scraper
+```
+
+- [Reactome Pathways Scraper](https://apify.com/benthepythondev/reactome-pathways-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
