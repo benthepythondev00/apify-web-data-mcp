@@ -24,6 +24,10 @@
 - Real Estate: https://mcp.apify.com/?tools=benthepythondev/zillow-scraper,benthepythondev/zillow-detail-scraper,benthepythondev/zillow-rentals-scraper,benthepythondev/zumper-rental-scraper,benthepythondev/craigslist-real-estate-scraper
 - Jobs: https://mcp.apify.com/?tools=benthepythondev/remote-jobs-aggregator,benthepythondev/linkedin-jobs-scraper,benthepythondev/ats-jobs-aggregator,benthepythondev/upwork-jobs-scraper
 
+## Hosted MCPize servers
+
+- SocialBlade Creator Stats: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP, 19 read-only tools). SocialBlade grade, ranks, ~15 days of daily history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram and Twitch; get_creator_stats is hard capped at 10 profiles per call. $0.01 USDC on Base per call via x402 (no account or API key), or Free 50 calls/month, Pro $9/1,111 calls, Business $29/3,580 calls. Docs: https://mcpize.com/mcp/socialblade-creator-stats
+
 ## Publisher
 
 - [benthepythondev on Apify](https://apify.com/benthepythondev)

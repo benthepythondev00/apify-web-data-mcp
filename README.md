@@ -388,7 +388,7 @@ Ten hosted servers run on our side behind [MCPize](https://mcpize.com), which ha
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
-SocialBlade stats: get_creator_stats, get_top_creators; mcpize.com/mcp/socialblade-creator-stats
+SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok, Instagram and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates across 19 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
 
 ```
 https://socialblade-creator-stats.mcpize.run/mcp
