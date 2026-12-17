@@ -360,6 +360,16 @@ https://mcp.apify.com/?tools=benthepythondev/usgs-water-data-scraper
 
 - [USGS Water Data Scraper - Live Site Readings](https://apify.com/benthepythondev/usgs-water-data-scraper)
 
+### Paleobiology Database Scraper: Fossil Occurrences
+
+Search Paleobiology Database fossil occurrences: IDs, names, rank code, ages, country, coordinates.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/paleobiology-database-scraper
+```
+
+- [Paleobiology Database Scraper - Fossil Data](https://apify.com/benthepythondev/paleobiology-database-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
