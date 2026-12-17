@@ -350,6 +350,16 @@ https://mcp.apify.com/?tools=benthepythondev/cdnjs-libraries-scraper
 
 - [cdnjs Scraper - JavaScript & CSS CDN Library Metadata](https://apify.com/benthepythondev/cdnjs-libraries-scraper)
 
+### USGS Water Data Scraper: Live Site Readings
+
+Live USGS NWIS readings by site and parameter: value, unit, time, qualifiers, station, coordinates.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/usgs-water-data-scraper
+```
+
+- [USGS Water Data Scraper - Live Site Readings](https://apify.com/benthepythondev/usgs-water-data-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
