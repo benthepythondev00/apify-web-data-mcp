@@ -330,6 +330,16 @@ https://mcp.apify.com/?tools=benthepythondev/google-maps-reviews-scraper
 
 - [Google Maps Reviews Scraper - Ratings, Text & Dates](https://apify.com/benthepythondev/google-maps-reviews-scraper)
 
+### Sunrise Sunset Times Scraper: Solar Schedule Data
+
+Sunrise, sunset, solar noon, civil twilight, day length for any coordinate, from sunrise-sunset.org.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/sunrise-sunset-times-scraper
+```
+
+- [Sunrise Sunset Times Scraper - Solar Schedule Data](https://apify.com/benthepythondev/sunrise-sunset-times-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
