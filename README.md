@@ -310,6 +310,16 @@ https://mcp.apify.com/?tools=benthepythondev/swiss-open-data-scraper
 
 - [Swiss Open Data Scraper - Federal Dataset Catalog](https://apify.com/benthepythondev/swiss-open-data-scraper)
 
+### Remotive Remote Jobs Intelligence: AI-Scored Job Listings
+
+Remote jobs from Remotive with salary ranges, filters and an opportunity score (0-100).
+
+```
+https://mcp.apify.com/?tools=benthepythondev/remotive-jobs-intelligence
+```
+
+- [💼 Remotive Remote Jobs Intelligence - AI-Scored](https://apify.com/benthepythondev/remotive-jobs-intelligence)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
