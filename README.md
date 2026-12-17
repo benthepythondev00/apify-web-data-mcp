@@ -320,6 +320,16 @@ https://mcp.apify.com/?tools=benthepythondev/remotive-jobs-intelligence
 
 - [💼 Remotive Remote Jobs Intelligence - AI-Scored](https://apify.com/benthepythondev/remotive-jobs-intelligence)
 
+### Google Maps Reviews Scraper: Ratings, Text & Dates
+
+The 3-5 Google Maps reviews visible without login, per place: rating, text, date and owner reply.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/google-maps-reviews-scraper
+```
+
+- [Google Maps Reviews Scraper - Ratings, Text & Dates](https://apify.com/benthepythondev/google-maps-reviews-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
