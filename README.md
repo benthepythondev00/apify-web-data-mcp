@@ -370,6 +370,16 @@ https://mcp.apify.com/?tools=benthepythondev/paleobiology-database-scraper
 
 - [Paleobiology Database Scraper - Fossil Data](https://apify.com/benthepythondev/paleobiology-database-scraper)
 
+### 7Timer Weather Forecast API: Worldwide by Coordinates
+
+7Timer forecast by coordinates: temperature, weather, cloud cover, rain, humidity and wind as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/7timer-civil-scraper
+```
+
+- [7Timer Weather Forecast API: Worldwide by Coordinates](https://apify.com/benthepythondev/7timer-civil-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
