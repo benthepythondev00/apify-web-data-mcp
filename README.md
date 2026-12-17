@@ -426,6 +426,18 @@ Public Meta Threads posts, replies and reposts by UTC date. No login.
 https://threads-user-posts-history.mcpize.run/mcp
 ```
 
+## Other hosted servers
+
+### [RailWatch Change Monitors](https://alerts.listingrail.com/mcp/)
+
+Hosted Streamable HTTP change-monitor MCP server at `https://alerts.listingrail.com/mcp`: real estate rent drops, Best Buy Open-Box price drops, job postings and 1688 price/MOQ changes as field-level diffs, delivered by email, Slack, Discord, Telegram or a signed webhook. Public discovery, sample diffs, pricing and free email watches need no API key; OAuth 2.1 is optional for account management. Free 3 watches, Starter $9/mo, Pro $29/mo, Agency $99/mo.
+
+```
+https://alerts.listingrail.com/mcp
+```
+
+Registry: `io.github.benthepythondev00/railwatch-change-monitors` · Glama: https://glama.ai/mcp/connectors/io.github.benthepythondev00/railwatch-change-monitors
+
 ## Questions
 
 Open an issue here, or on the page of the scraper in the Apify Store.
