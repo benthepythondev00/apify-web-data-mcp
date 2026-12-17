@@ -300,6 +300,16 @@ https://mcp.apify.com/?tools=benthepythondev/kalshi-markets-scraper
 
 - [Kalshi Markets Scraper - Prediction Market Data](https://apify.com/benthepythondev/kalshi-markets-scraper)
 
+### Swiss Open Data Scraper: Federal Dataset Catalog
+
+Search Swiss open datasets on opendata.swiss: titles, publishers, dates, licenses and resources.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/swiss-open-data-scraper
+```
+
+- [Swiss Open Data Scraper - Federal Dataset Catalog](https://apify.com/benthepythondev/swiss-open-data-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
