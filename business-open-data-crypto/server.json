@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "remotes": [
     {
       "type": "streamable-http",
@@ -52,117 +52,79 @@
       "tools": [
         {
           "name": "get_crypto_fear_greed_now",
-          "description": "Current Crypto Fear & Greed Index (0-100) and classification from Alternative.me.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Current Crypto Fear & Greed Index (0-100) and classification from Alternative.me."
         },
         {
           "name": "get_crypto_fear_greed_history",
-          "description": "Daily Crypto Fear & Greed Index history for the last 1-50 days.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Daily Crypto Fear & Greed Index history for the last 1-50 days."
         },
         {
           "name": "get_binance_ticker",
-          "description": "Binance 24-hour spot ticker (last, bid, ask, open, high, low, volume) for a symbol.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Binance 24-hour spot ticker (last, bid, ask, open, high, low, volume) for a symbol."
         },
         {
           "name": "get_bitstamp_ticker",
-          "description": "Bitstamp market pair ticker (OHLC, volume, VWAP, bid, ask).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Bitstamp market pair ticker (OHLC, volume, VWAP, bid, ask)."
         },
         {
           "name": "get_bitcoin_network_stats",
-          "description": "Bitcoin network stats from Blockchain.com (price, hash rate, difficulty, tx count).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Bitcoin network stats from Blockchain.com (price, hash rate, difficulty, tx count)."
         },
         {
           "name": "get_blockchair_bitcoin_stats",
-          "description": "Bitcoin chain statistics from Blockchair (blocks, transactions, outputs, circulation).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Bitcoin chain statistics from Blockchair (blocks, transactions, outputs, circulation)."
         },
         {
           "name": "get_bitcoin_chain_tip",
-          "description": "Bitcoin main chain tip from BlockCypher (height, latest block hash, peer count).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Bitcoin main chain tip from BlockCypher (height, latest block hash, peer count)."
         },
         {
           "name": "get_latest_bitcoin_blocks",
-          "description": "Latest Bitcoin blocks from Blockstream (up to 10 blocks/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Latest Bitcoin blocks from Blockstream (up to 10 blocks/call)."
         },
         {
           "name": "get_bank_of_canada_series",
-          "description": "Latest Bank of Canada Valet FX and macroeconomic series observations.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Latest Bank of Canada Valet FX and macroeconomic series observations."
         },
         {
           "name": "search_arcgis_hub_datasets",
-          "description": "Search ArcGIS Hub open GIS datasets across cities, counties and agencies.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Search ArcGIS Hub open GIS datasets across cities, counties and agencies."
         },
         {
           "name": "search_australia_open_data",
-          "description": "Search data.gov.au Australian government datasets by keyword.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Search data.gov.au Australian government datasets by keyword."
         },
         {
           "name": "list_australia_data_gov_packages",
-          "description": "List dataset packages and resource formats from data.gov.au.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List dataset packages and resource formats from data.gov.au."
         },
         {
           "name": "list_argentina_datasets",
-          "description": "List dataset packages from datos.gob.ar (Argentina national open data).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List dataset packages from datos.gob.ar (Argentina national open data)."
         },
         {
           "name": "list_austin_datasets",
-          "description": "List datasets from the City of Austin (Texas) open-data portal.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List datasets from the City of Austin (Texas) open-data portal."
         },
         {
           "name": "list_buffalo_datasets",
-          "description": "List datasets from the City of Buffalo (New York) open-data portal.",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List datasets from the City of Buffalo (New York) open-data portal."
         },
         {
           "name": "list_berlin_datasets",
-          "description": "List dataset packages from daten.berlin.de (Berlin open data).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List dataset packages from daten.berlin.de (Berlin open data)."
         },
         {
           "name": "list_brussels_datasets",
-          "description": "List datasets from opendata.brussels.be (City of Brussels open data).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List datasets from opendata.brussels.be (City of Brussels open data)."
         },
         {
           "name": "list_betalist_startups",
-          "description": "List new startups from BetaList with name, link and summary (up to 3 pages).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List new startups from BetaList with name, link and summary (up to 3 pages)."
         },
         {
           "name": "list_betapage_products",
-          "description": "List new products from BetaPage / PitchWall with link and summary (up to 3 pages).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List new products from BetaPage / PitchWall with link and summary (up to 3 pages)."
         }
       ],
       "pricing": {

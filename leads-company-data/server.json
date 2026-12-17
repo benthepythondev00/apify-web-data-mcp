@@ -2,13 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/leads-company-data",
   "title": "Leads & Company Data",
-  "description": "Google Maps places with phone and website, tech stacks, directories and geocoding.",
+  "description": "20 lead tools: Google Maps CSV, tech stack, LinkedIn companies, geocoding. 50 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
-    "source": "github"
+    "source": "github",
+    "subfolder": "leads-company-data"
   },
   "websiteUrl": "https://mcpize.com/mcp/leads-company-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,11 +17,111 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "MCPize API key from https://mcpize.com/mcp/leads-company-data, for example 'Bearer <key>'",
+          "description": "MCPize API key from https://mcpize.com/mcp/leads-company-data, sent as 'Bearer <key>'. 20 tools. Plans: Free 50 calls/month ($0), Pro $9/2,000 calls, Business $29/6,444 calls.",
+          "placeholder": "Bearer <key>",
           "isRequired": true,
           "isSecret": true
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/leads-company-data"
+      },
+      "tools": [
+        {
+          "name": "check_mx_records",
+          "description": "Look up MX (mail exchanger) records of domains to see who hosts their email."
+        },
+        {
+          "name": "detect_tech_stack",
+          "description": "Find each website's email provider and SaaS tools, plus its tech stack."
+        },
+        {
+          "name": "generate_random_users",
+          "description": "Generate fake but realistic user profiles for test data and demos."
+        },
+        {
+          "name": "geocode_place",
+          "description": "Geocode a full street address or place name with OpenStreetMap data via Photon."
+        },
+        {
+          "name": "get_linkedin_companies",
+          "description": "Read public LinkedIn company pages: size, industry, locations and latest posts."
+        },
+        {
+          "name": "list_country_capitals",
+          "description": "List countries with their capital cities and ISO codes."
+        },
+        {
+          "name": "list_public_holidays",
+          "description": "List US public holidays for 2026 from Nager.Date."
+        },
+        {
+          "name": "lookup_uk_postcodes",
+          "description": "Look up UK postcodes with coordinates and administrative areas."
+        },
+        {
+          "name": "predict_name_gender",
+          "description": "Estimate the gender of a first name from Genderize.io's statistics."
+        },
+        {
+          "name": "predict_name_nationality",
+          "description": "Estimate the likely countries of origin of a first name."
+        },
+        {
+          "name": "search_atlassian_marketplace_apps",
+          "description": "Search Atlassian Marketplace apps by keyword."
+        },
+        {
+          "name": "search_dribbble_designers",
+          "description": "List public Dribbble designer profiles for hiring or outreach."
+        },
+        {
+          "name": "search_gelbe_seiten",
+          "description": "Find German businesses in Gelbe Seiten by trade and city."
+        },
+        {
+          "name": "search_geonames_places",
+          "description": "Search the GeoNames gazetteer for places by name."
+        },
+        {
+          "name": "search_google_maps_places",
+          "description": "Find businesses on Google Maps with phone, website and a lead score."
+        },
+        {
+          "name": "search_localch_businesses",
+          "description": "Find Swiss businesses in the local.ch directory by business type and city."
+        },
+        {
+          "name": "search_nonprofits",
+          "description": "Search US nonprofit organisations by name or keyword using ProPublica's Nonprofit Explorer data."
+        },
+        {
+          "name": "search_npi_providers",
+          "description": "Find US healthcare providers in the NPI Registry by city and specialty."
+        },
+        {
+          "name": "search_product_recalls",
+          "description": "Search US Consumer Product Safety Commission product recalls."
+        },
+        {
+          "name": "search_universities",
+          "description": "Search universities worldwide by name or keyword with websites and email domains."
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 2,000 calls",
+        "business": "$29/month for 6,444 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/leads-company-data",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/leads-company-data"
+    }
+  }
 }

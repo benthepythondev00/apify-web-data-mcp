@@ -2,13 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/jobs-data-intelligence",
   "title": "Jobs Data Intelligence",
-  "description": "Live remote, ATS and startup job listings from 18 boards including Greenhouse, Ashby and Wellfound.",
+  "description": "20 job tools: Greenhouse, Ashby, Workday, Wellfound, relocation. 50 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
-    "source": "github"
+    "source": "github",
+    "subfolder": "jobs-data-intelligence"
   },
   "websiteUrl": "https://mcpize.com/mcp/jobs-data-intelligence",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,11 +17,111 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "MCPize API key from https://mcpize.com/mcp/jobs-data-intelligence, for example 'Bearer <key>'",
+          "description": "MCPize API key from https://mcpize.com/mcp/jobs-data-intelligence, sent as 'Bearer <key>'. 20 tools. Plans: Free 50 calls/month ($0), Pro $9/582 calls, Business $29/1,877 calls.",
+          "placeholder": "Bearer <key>",
           "isRequired": true,
           "isSecret": true
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/jobs-data-intelligence"
+      },
+      "tools": [
+        {
+          "name": "get_arbeitnow_jobs",
+          "description": "Get the newest jobs from Arbeitnow, Germany and Europe, with visa sponsorship."
+        },
+        {
+          "name": "get_ashby_jobs",
+          "description": "Get open jobs from companies' Ashby job boards."
+        },
+        {
+          "name": "get_breezyhr_jobs",
+          "description": "Get open jobs from companies' Breezy HR career portals."
+        },
+        {
+          "name": "get_cutshort_jobs",
+          "description": "Read Cutshort job listings for tech roles in India."
+        },
+        {
+          "name": "get_greenhouse_jobs",
+          "description": "Get open jobs from companies' Greenhouse career boards with remote eligibility."
+        },
+        {
+          "name": "get_icims_jobs",
+          "description": "Get open jobs from iCIMS / Jibe company career sites."
+        },
+        {
+          "name": "get_weworkremotely_jobs",
+          "description": "Get the newest remote jobs from We Work Remotely categories."
+        },
+        {
+          "name": "get_workday_jobs",
+          "description": "Search jobs on Workday career sites of large employers."
+        },
+        {
+          "name": "search_apec_jobs",
+          "description": "Search executive and manager jobs on APEC, France, with salaries and contract types."
+        },
+        {
+          "name": "search_ats_jobs",
+          "description": "Search company career pages across Greenhouse, Lever, Ashby, SmartRecruiters and more."
+        },
+        {
+          "name": "search_builtin_jobs",
+          "description": "Search US tech and startup jobs on BuiltIn."
+        },
+        {
+          "name": "search_cryptojobslist_jobs",
+          "description": "Search crypto, blockchain and web3 jobs on CryptoJobsList."
+        },
+        {
+          "name": "search_eures_jobs",
+          "description": "Search jobs on EURES, the European Commission's job mobility portal."
+        },
+        {
+          "name": "search_foundit_jobs",
+          "description": "Search jobs on Foundit, an India-focused job board."
+        },
+        {
+          "name": "search_himalayas_jobs",
+          "description": "Search remote jobs on Himalayas."
+        },
+        {
+          "name": "search_reed_jobs",
+          "description": "Search UK jobs on Reed.co.uk."
+        },
+        {
+          "name": "search_relocate_me_jobs",
+          "description": "Search jobs that offer visa sponsorship or relocation on Relocate.me."
+        },
+        {
+          "name": "search_remote_jobs",
+          "description": "Search seven remote job boards in one call: Arbeitnow, Jobicy, Himalayas, RemoteOK and more."
+        },
+        {
+          "name": "search_wellfound_jobs",
+          "description": "Search startup jobs on Wellfound with salary, equity and remote regions."
+        },
+        {
+          "name": "search_yc_jobs",
+          "description": "Search jobs at Y Combinator startups on Work at a Startup."
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 582 calls",
+        "business": "$29/month for 1,877 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/jobs-data-intelligence",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/jobs-data-intelligence"
+    }
+  }
 }

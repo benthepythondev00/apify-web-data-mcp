@@ -2,13 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/real-estate-listings",
   "title": "Real Estate Listings",
-  "description": "Live sale and rental listings from Zillow, Realtor, Zumper, Craigslist and EU property portals.",
+  "description": "17 real estate tools: Zillow, Realtor, Zumper, Airbnb, EU portals. 50 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
-    "source": "github"
+    "source": "github",
+    "subfolder": "real-estate-listings"
   },
   "websiteUrl": "https://mcpize.com/mcp/real-estate-listings",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,11 +17,100 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "MCPize API key from https://mcpize.com/mcp/real-estate-listings, for example 'Bearer <key>'",
+          "description": "MCPize API key from https://mcpize.com/mcp/real-estate-listings, sent as 'Bearer <key>'. 17 tools. Plans: Free 50 calls/month ($0), Pay-as-you-go $0.01/call, Pro $9/1,111 calls, Business $29/3,580 calls.",
+          "placeholder": "Bearer <key>",
           "isRequired": true,
           "isSecret": true
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/real-estate-listings"
+      },
+      "tools": [
+        {
+          "name": "search_airbnb",
+          "description": "Airbnb stays for a place and dates, with nightly and total prices."
+        },
+        {
+          "name": "search_apartments_com",
+          "description": "Rental properties from Apartments.com with rents, floor plans and available units."
+        },
+        {
+          "name": "search_boligsiden",
+          "description": "Homes from Boligsiden, Denmark, for sale or rent."
+        },
+        {
+          "name": "search_craigslist_housing",
+          "description": "Housing posts from Craigslist US and Canada, with rent/price benchmarks and scam flag."
+        },
+        {
+          "name": "search_hotpads_rentals",
+          "description": "Rental listings from HotPads, US."
+        },
+        {
+          "name": "search_immobilienscout24",
+          "description": "Listings from ImmoScout24, Germany's largest property portal."
+        },
+        {
+          "name": "search_immowelt",
+          "description": "Listings from Immowelt.de, Germany, for sale or rent."
+        },
+        {
+          "name": "search_imovirtual",
+          "description": "Listings from Imovirtual, Portugal."
+        },
+        {
+          "name": "search_kijiji",
+          "description": "Listings from Kijiji.ca, Canada, with rent/price fields."
+        },
+        {
+          "name": "search_otodom",
+          "description": "Listings from Otodom, Poland's largest property portal."
+        },
+        {
+          "name": "search_padmapper_rentals",
+          "description": "Rental listings from PadMapper, US and Canada."
+        },
+        {
+          "name": "search_propertyfinder",
+          "description": "Listings from Property Finder, the UAE's largest property portal."
+        },
+        {
+          "name": "search_realtor_com",
+          "description": "Homes from Realtor.com (US): for sale, for rent, sold, pending or off market."
+        },
+        {
+          "name": "search_zillow_homes",
+          "description": "Homes for sale or recently sold on Zillow, US."
+        },
+        {
+          "name": "search_zillow_rentals",
+          "description": "Homes and apartments for rent on Zillow, US."
+        },
+        {
+          "name": "search_zonaprop",
+          "description": "Listings from Zonaprop, Argentina's largest property portal."
+        },
+        {
+          "name": "search_zumper_rentals",
+          "description": "Rental listings from Zumper, US and Canada."
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0)",
+        "payg": "$0.01 per call (no monthly commitment)",
+        "pro": "$9/month for 1,111 calls",
+        "business": "$29/month for 3,580 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/real-estate-listings",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/real-estate-listings"
+    }
+  }
 }

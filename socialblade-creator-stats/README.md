@@ -2,12 +2,12 @@
 
 [![SocialBlade Creator Stats MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats)
 
-SocialBlade Creator Stats MCP is a hosted Streamable HTTP server with 5 read-only tools for YouTube, TikTok, Instagram, Twitch, and Bluesky creator analytics, growth history, and suspicious spike detection. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 100 calls/month, Pro $9/1,000, Business $29/5,000).
+SocialBlade Creator Stats MCP is a hosted Streamable HTTP server with 19 read-only tools for creator analytics and content research across SocialBlade (YouTube, TikTok, Instagram, Twitch), Twitch, Bluesky, Instagram, Snapchat, X, Pinterest, dev.to, Europeana, the Met, NASA and PeerTube. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 50 calls/month, Pro $9/1,111, Business $29/3,580).
 
 ## Remote endpoint & authentication
 
 - **Endpoint:** `https://socialblade-creator-stats.mcpize.run/mcp` (Streamable HTTP)
-- **Keyless x402:** Call without an `Authorization` header to receive an HTTP 402 challenge priced at **$0.01 USDC on Base** per call across all 5 tools.
+- **Keyless x402:** Call without an `Authorization` header to receive an HTTP 402 challenge priced at **$0.01 USDC on Base** per call across all 19 tools.
 - **Subscription key:** Get a key at [mcpize.com/mcp/socialblade-creator-stats](https://mcpize.com/mcp/socialblade-creator-stats) and send `Authorization: Bearer <key>`.
 
 ```json
@@ -61,15 +61,29 @@ Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-
 | `get_twitch_channels` | Twitch channel profiles, live status, viewers, game, partner/affiliate and recent videos | $0.01 USDC (x402) or 1 MCPize call | 10 channels, 30 videos/ch |
 | `get_bluesky` | Public Bluesky profile, posts, followers, follows or post search | $0.01 USDC (x402) or 1 MCPize call | 10 handles, 50 records |
 | `get_instagram_videos` | Direct MP4 links, likes, comments and caption for public Instagram reels & video posts | $0.01 USDC (x402) or 1 MCPize call | 10 post links |
+| `get_snapchat_profile` | Public Snapchat creator profiles with subscriber count, bio, category, snapcode and highlight counts | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
+| `get_snapchat_stories` | Active public Snapchat stories and curated highlights with media URLs and publish time | $0.01 USDC (x402) or 1 MCPize call | 10 profiles, 50 snaps |
+| `get_x_profile` | X (Twitter) profiles without login, followers, bio, verification and latest posts | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
+| `get_x_post` | X posts by link or id with text, counts, media, hashtags and author | $0.01 USDC (x402) or 1 MCPize call | 10 posts |
+| `search_pinterest` | Ranked Pinterest keyword search results with images, destination links, saves and creator followers | $0.01 USDC (x402) or 1 MCPize call | 10 queries, 50 pins |
+| `get_pinterest_pins` | Pinterest pins from boards, profiles, pin links or searches, with optional comment and share counts | $0.01 USDC (x402) or 1 MCPize call | 10 targets, 50 pins |
+| `get_pinterest_profile` | Public Pinterest profiles with followers, pins, boards, bio and verification | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
+| `get_devto_latest_articles` | Newest dev.to articles with author, title, tags, URL and publish time | $0.01 USDC (x402) or 1 MCPize call | 50 articles |
+| `get_devto_top_articles` | Popular dev.to articles of the last 7 days with tag list and cover image | $0.01 USDC (x402) or 1 MCPize call | 50 articles |
+| `get_devto_top_articles_by_org` | Popular dev.to articles of the last 7 days with organization name and slug | $0.01 USDC (x402) or 1 MCPize call | 50 articles |
+| `search_europeana` | Europeana cultural heritage search records with title, type, country, year, rights and provider | $0.01 USDC (x402) or 1 MCPize call | 50 records |
+| `list_metmuseum_departments` | Metropolitan Museum of Art departments and department ids | $0.01 USDC (x402) or 1 MCPize call | 50 departments |
+| `search_nasa_images` | NASA Image and Video Library items with title, description, NASA id, media type and asset links | $0.01 USDC (x402) or 1 MCPize call | 50 items |
+| `search_peertube_videos` | PeerTube federated video search with channel, account, duration, views and engagement | $0.01 USDC (x402) or 1 MCPize call | 50 videos |
 
 ## Plans
 
 | Plan | Quota & price | Effective cost per call |
 |---|---|---|
 | x402 pay-per-call | No account or API key; HTTP 402 | $0.01 USDC on Base |
-| Free | 100 calls / month ($0) | $0 |
-| Pro | 1,000 calls / month ($9/mo) | $0.009 |
-| Business | 5,000 calls / month ($29/mo) | ~$0.006 |
+| Free | 50 calls / month ($0) | $0 |
+| Pro | 1,111 calls / month ($9/mo) | $0.0081 |
+| Business | 3,580 calls / month ($29/mo) | $0.0081 |
 
 ## FAQ
 

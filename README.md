@@ -324,11 +324,11 @@ Besides the scrapers, Apify's server adds four helpers to every set: read a run,
 
 ## Hosted servers
 
-Ten hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 100 calls a month, then paid tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Ten hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 50 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
-YouTube, TikTok, Instagram and Twitch growth history and 7/30/90-day gains from SocialBlade.
+SocialBlade stats: get_creator_stats, get_top_creators; mcpize.com/mcp/socialblade-creator-stats
 
 ```
 https://socialblade-creator-stats.mcpize.run/mcp
@@ -360,7 +360,7 @@ https://reddit-posts-search-comments.mcpize.run/mcp
 
 ### [Jobs Data Intelligence](https://mcpize.com/mcp/jobs-data-intelligence)
 
-Live remote, ATS and startup job listings from 18 boards including Greenhouse, Ashby and Wellfound.
+20 job tools: Greenhouse, Ashby, Workday, Wellfound, relocation. 50 free/mo.
 
 ```
 https://jobs-data-intelligence.mcpize.run/mcp
@@ -368,7 +368,7 @@ https://jobs-data-intelligence.mcpize.run/mcp
 
 ### [Real Estate Listings](https://mcpize.com/mcp/real-estate-listings)
 
-Live sale and rental listings from Zillow, Realtor, Zumper, Craigslist and EU property portals.
+17 real estate tools: Zillow, Realtor, Zumper, Airbnb, EU portals. 50 free/mo.
 
 ```
 https://real-estate-listings.mcpize.run/mcp
@@ -384,7 +384,7 @@ https://reddit-archive-history.mcpize.run/mcp
 
 ### [Reviews & Travel Data](https://mcpize.com/mcp/reviews-and-travel-data)
 
-Google Play, App Store and Tripadvisor reviews, flight fares, airport status, METAR and transit.
+16 tools: App Store, Google Play, Tripadvisor reviews, flights, METAR. 50 free/mo.
 
 ```
 https://reviews-and-travel-data.mcpize.run/mcp
@@ -392,7 +392,7 @@ https://reviews-and-travel-data.mcpize.run/mcp
 
 ### [Leads & Company Data](https://mcpize.com/mcp/leads-company-data)
 
-Google Maps places with phone and website, tech stacks, directories and geocoding.
+20 lead tools: Google Maps CSV, tech stack, LinkedIn companies, geocoding. 50 free/mo.
 
 ```
 https://leads-company-data.mcpize.run/mcp

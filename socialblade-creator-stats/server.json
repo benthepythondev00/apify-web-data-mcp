@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/socialblade-creator-stats",
   "title": "SocialBlade Creator Stats",
-  "description": "YouTube, TikTok, Instagram & Twitch growth history from SocialBlade. Free/Pro keys or $0.01 x402.",
+  "description": "SocialBlade stats: get_creator_stats, get_top_creators; mcpize.com/mcp/socialblade-creator-stats",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
     "source": "github",
@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "remotes": [
     {
       "type": "streamable-http",
@@ -26,7 +26,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 5 tools: get_creator_stats, get_top_creators, get_twitch_channels, get_bluesky, get_instagram_videos). Required for Free (100/mo), Pro ($9/1,000) or Business ($29/5,000) keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 19 tools: get_creator_stats, get_top_creators, get_twitch_channels, get_bluesky, get_instagram_videos, get_snapchat_profile, get_snapchat_stories, get_x_profile, get_x_post, search_pinterest, get_pinterest_pins, get_pinterest_profile, get_devto_latest_articles, get_devto_top_articles, get_devto_top_articles_by_org, search_europeana, list_metmuseum_departments, search_nasa_images, search_peertube_videos). Required for Free (50/mo), Pro ($9/1,111) or Business ($29/3,580) keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
           "placeholder": "Bearer <key>",
           "isRequired": false,
           "isSecret": true
@@ -52,40 +52,86 @@
       "tools": [
         {
           "name": "get_creator_stats",
-          "description": "SocialBlade grade, ranks, 15-day daily history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram and Twitch (max 10 profiles/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "SocialBlade grade, ranks, 15-day daily history, 7/30/90-day gains and spike dates for YouTube."
         },
         {
           "name": "get_top_creators",
-          "description": "Top creators from SocialBlade public ranking lists worldwide, by YouTube country or by category (max 100 creators/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Top creators from SocialBlade public ranking lists worldwide, by YouTube country or by category."
         },
         {
           "name": "get_twitch_channels",
-          "description": "Twitch channel profiles, follower counts, live status, viewers, game and recent videos (max 10 channels/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Twitch channel profiles, follower counts, live status, viewers, game and recent videos (max 10."
         },
         {
           "name": "get_bluesky",
-          "description": "Public Bluesky profile, posts, followers, follows or post search (max 10 handles and 50 records/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Public Bluesky profile, posts, followers, follows or post search (max 10 handles and 50."
         },
         {
           "name": "get_instagram_videos",
-          "description": "Direct MP4 links, likes, comments and caption for public Instagram reels and video posts (max 10 links/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Direct MP4 links, likes, comments and caption for public Instagram reels and video posts (max."
+        },
+        {
+          "name": "get_snapchat_profile",
+          "description": "Public Snapchat creator profiles with subscriber count, bio, website, category, snapcode and."
+        },
+        {
+          "name": "get_snapchat_stories",
+          "description": "Active public Snapchat stories and curated highlights with media URLs, publish time and creator."
+        },
+        {
+          "name": "get_x_profile",
+          "description": "X (Twitter) profiles without login: followers, bio, verification and the latest posts a visitor."
+        },
+        {
+          "name": "get_x_post",
+          "description": "X (Twitter) posts by link or id with text, counts, media, hashtags and author (max 10."
+        },
+        {
+          "name": "search_pinterest",
+          "description": "Ranked Pinterest keyword search results with images, destination links, saves and creator."
+        },
+        {
+          "name": "get_pinterest_pins",
+          "description": "Pinterest pins from boards, profiles, pin links or searches, with optional comment and share."
+        },
+        {
+          "name": "get_pinterest_profile",
+          "description": "Public Pinterest profiles with followers, following, pins, boards, bio and verification (max 10."
+        },
+        {
+          "name": "get_devto_latest_articles",
+          "description": "Newest dev.to articles with author, title, tags, URL and publish time (max 50/call)."
+        },
+        {
+          "name": "get_devto_top_articles",
+          "description": "Popular dev.to articles of the last 7 days with tag list and cover image (max 50/call)."
+        },
+        {
+          "name": "get_devto_top_articles_by_org",
+          "description": "Popular dev.to articles of the last 7 days with author organization name and slug (max 50/call)."
+        },
+        {
+          "name": "search_europeana",
+          "description": "Europeana cultural heritage search records with title, type, country, year, rights and provider."
+        },
+        {
+          "name": "list_metmuseum_departments",
+          "description": "Metropolitan Museum of Art departments and department ids (up to 50/call, 19 exist)."
+        },
+        {
+          "name": "search_nasa_images",
+          "description": "NASA Image and Video Library items with title, description, NASA id, media type and asset links."
+        },
+        {
+          "name": "search_peertube_videos",
+          "description": "PeerTube federated video search on peertube.tv with channel, account, duration, views and."
         }
       ],
       "pricing": {
-        "x402": "$0.01 USDC on Base per call across all 5 tools (keyless HTTP 402)",
-        "free": "100 calls/month ($0)",
-        "pro": "$9/month for 1,000 calls ($0.009/call)",
-        "business": "$29/month for 5,000 calls (~$0.006/call)"
+        "x402": "$0.01 USDC on Base per call across all 19 tools (keyless HTTP 402)",
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 1,111 calls ($0.0081/call)",
+        "business": "$29/month for 3,580 calls ($0.0081/call)"
       },
       "documentationUrl": "https://mcpize.com/mcp/socialblade-creator-stats",
       "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats"

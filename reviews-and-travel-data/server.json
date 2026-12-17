@@ -2,13 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/reviews-and-travel-data",
   "title": "Reviews & Travel Data",
-  "description": "Google Play, App Store and Tripadvisor reviews, flight fares, airport status, METAR and transit.",
+  "description": "16 tools: App Store, Google Play, Tripadvisor reviews, flights, METAR. 50 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
-    "source": "github"
+    "source": "github",
+    "subfolder": "reviews-and-travel-data"
   },
   "websiteUrl": "https://mcpize.com/mcp/reviews-and-travel-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,11 +17,95 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "MCPize API key from https://mcpize.com/mcp/reviews-and-travel-data, for example 'Bearer <key>'",
+          "description": "MCPize API key from https://mcpize.com/mcp/reviews-and-travel-data, sent as 'Bearer <key>'. 16 tools. Plans: Free 50 calls/month ($0), Pro $9/1,000 calls, Business $29/5,000 calls.",
+          "placeholder": "Bearer <key>",
           "isRequired": true,
           "isSecret": true
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/reviews-and-travel-data"
+      },
+      "tools": [
+        {
+          "name": "get_airport_status",
+          "description": "Get live US airport delays and closures from the FAA."
+        },
+        {
+          "name": "get_app_store_reviews",
+          "description": "Get Apple App Store reviews of iPhone, iPad and macOS apps."
+        },
+        {
+          "name": "get_citybikes_stations",
+          "description": "Get live bike-share station availability from a CityBikes network."
+        },
+        {
+          "name": "get_cta_alerts",
+          "description": "Get current Chicago CTA train and bus service alerts."
+        },
+        {
+          "name": "get_google_play_reviews",
+          "description": "Get Google Play Store reviews of Android apps, with the developer's replies."
+        },
+        {
+          "name": "get_metar_weather",
+          "description": "Get current and recent METAR airport weather reports."
+        },
+        {
+          "name": "get_recent_earthquakes",
+          "description": "Get the latest worldwide earthquakes from EMSC."
+        },
+        {
+          "name": "get_sunrise_sunset",
+          "description": "Get sunrise, sunset, solar noon and day length for a location."
+        },
+        {
+          "name": "get_tfl_status",
+          "description": "Get live London TfL line status: delays, closures and good service."
+        },
+        {
+          "name": "get_tripadvisor_reviews",
+          "description": "Get Tripadvisor reviews of hotels, restaurants, attractions and airlines."
+        },
+        {
+          "name": "search_airports",
+          "description": "Look up airports worldwide from OurAirports by name, city or code."
+        },
+        {
+          "name": "search_gbfs_bike_sharing",
+          "description": "Find bike-share and scooter systems worldwide from the GBFS catalog."
+        },
+        {
+          "name": "search_google_flights",
+          "description": "Search Google Flights fares between airports, one way or round trip."
+        },
+        {
+          "name": "search_ryanair_fares",
+          "description": "Find the cheapest Ryanair fares from an airport or to destinations."
+        },
+        {
+          "name": "search_swiss_transport",
+          "description": "Find Swiss public transport stations and stops by name."
+        },
+        {
+          "name": "search_wizzair_fares",
+          "description": "Find the cheapest Wizz Air fares between airports."
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 1,000 calls",
+        "business": "$29/month for 5,000 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/reviews-and-travel-data",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/reviews-and-travel-data"
+    }
+  }
 }

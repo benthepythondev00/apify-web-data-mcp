@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "remotes": [
     {
       "type": "streamable-http",
@@ -52,51 +52,35 @@
       "tools": [
         {
           "name": "search_meta_ads",
-          "description": "Search Meta (Facebook & Instagram) Ad Library by keyword or Page ID with copy, links, media and dates (max 50 ads/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Search Meta (Facebook & Instagram) Ad Library by keyword or Page ID with copy, links, media and."
         },
         {
           "name": "search_google_ads_transparency",
-          "description": "List competitor ads from Google Ads Transparency Center by domain, brand or advertiser ID (max 10 queries, 50 ads/query).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List competitor ads from Google Ads Transparency Center by domain, brand or advertiser ID (max."
         },
         {
           "name": "search_linkedin_ads",
-          "description": "Search LinkedIn Ad Library by advertiser or keyword with headline, copy, media and optional impressions (max 10 targets, 50 ads).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Search LinkedIn Ad Library by advertiser or keyword with headline, copy, media and optional."
         },
         {
           "name": "get_ads_txt",
-          "description": "Read publisher ads.txt authorized ad-system seller records (max 10 domains, 50 records/domain).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Read publisher ads.txt authorized ad-system seller records (max 10 domains, 50 records/domain)."
         },
         {
           "name": "get_app_ads_txt",
-          "description": "Read mobile developer app-ads.txt authorized in-app ad sellers (max 10 domains, 50 records/domain).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Read mobile developer app-ads.txt authorized in-app ad sellers (max 10 domains, 50."
         },
         {
           "name": "search_framer_marketplace",
-          "description": "List templates, plugins and components from the Framer Marketplace (max 10 URLs, 50 items/page).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "List templates, plugins and components from the Framer Marketplace (max 10 URLs, 50 items/page)."
         },
         {
           "name": "search_openverse_media",
-          "description": "Search Openverse for openly licensed images and audio for creatives (max 50 items/call).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Search Openverse for openly licensed images and audio for creatives (max 50 items/call)."
         },
         {
           "name": "get_substack_posts",
-          "description": "Fetch latest posts from public Substack newsletters (max 10 publications, 50 posts/pub).",
-          "priceUsdc": "0.01",
-          "callCost": "1 MCPize call or $0.01 USDC via x402"
+          "description": "Fetch latest posts from public Substack newsletters (max 10 publications, 50 posts/pub)."
         }
       ],
       "pricing": {
