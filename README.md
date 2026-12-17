@@ -340,6 +340,16 @@ https://mcp.apify.com/?tools=benthepythondev/sunrise-sunset-times-scraper
 
 - [Sunrise Sunset Times Scraper - Solar Schedule Data](https://apify.com/benthepythondev/sunrise-sunset-times-scraper)
 
+### cdnjs Scraper: JavaScript & CSS CDN Library Metadata
+
+Query cdnjs for JavaScript and CSS library versions, licenses, CDN URLs and GitHub repos.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/cdnjs-libraries-scraper
+```
+
+- [cdnjs Scraper - JavaScript & CSS CDN Library Metadata](https://apify.com/benthepythondev/cdnjs-libraries-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
