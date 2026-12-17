@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/railwatch-change-monitors",
+  "title": "RailWatch Change Monitors: Rent Drops, Price Drops & Job Alerts",
+  "description": "Change monitor MCP: real estate rent drops, price drops, job postings & alerts.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "railwatch-change-monitors"
+  },
+  "websiteUrl": "https://alerts.listingrail.com/mcp/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alerts.listingrail.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "oauth2-optional",
+        "protectedResourceMetadata": "https://alerts.listingrail.com/.well-known/oauth-protected-resource",
+        "authorizationServerMetadata": "https://alerts.listingrail.com/.well-known/oauth-authorization-server",
+        "registrationEndpoint": "https://alerts.listingrail.com/oauth/register",
+        "notes": "Public discovery, search/fetch, sample diffs, pricing and email-based free watch creation need no API key; OAuth 2.1 (PKCE S256 + DCR) unlocks account monitor management."
+      },
+      "tools": [
+        "search",
+        "fetch",
+        "get_1688_sample_alerts",
+        "list_monitor_verticals",
+        "get_vertical_details",
+        "get_pricing_plans",
+        "create_free_monitor",
+        "list_my_monitors",
+        "get_recent_alerts",
+        "pause_my_monitor"
+      ],
+      "pricing": {
+        "free": "$0/mo: 3 watches, 6-hour checks, Email alerts",
+        "starter": "$9/mo ($86/yr): 10 watches, 15-minute checks, Email, Slack, Discord and Telegram",
+        "pro": "$29/mo ($278/yr): 35 watches, 5-minute checks, all channels plus signed JSON webhooks",
+        "agency": "$99/mo ($950/yr): 150 watches, 5-minute checks, white-label alerts and API"
+      },
+      "documentationUrl": "https://alerts.listingrail.com/mcp/",
+      "privacyPolicyUrl": "https://alerts.listingrail.com/privacy",
+      "termsOfServiceUrl": "https://alerts.listingrail.com/terms"
+    }
+  }
+}
