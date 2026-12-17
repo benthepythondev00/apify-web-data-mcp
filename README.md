@@ -20,7 +20,7 @@ The first connection opens Apify's sign-in page. A client without OAuth sends an
 
 ## What it costs
 
-The tools run on your own Apify account. Each scraper charges per result, and its page in the Apify Store lists the price per plan. Apify's free plan includes $5 of usage a month, and no scraper here needs a login or cookies for the site it reads.
+The tools run on your own Apify account. Each scraper charges per result, and its page in the Apify Store lists the price per plan. The Social Media Data tools below show their live Free-plan per-result price and Gold+ discount, and every call also charges a $0.00005 run start. Apify's free plan includes $5 of usage a month, and no scraper here needs a login or cookies for the site it reads.
 
 New to Apify? [Create an account](https://apify.com/?fpr=qolupv). I may earn a commission at no extra cost to you.
 
@@ -41,20 +41,20 @@ https://mcp.apify.com/?tools=benthepythondev/reddit-scraper,benthepythondev/redd
 
 ### Social Media Data
 
-Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts.
+Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts. Live Apify Store prices per saved result (Free plan, Gold+ in brackets); every call charges a $0.00005 run start.
 
 ```
 https://mcp.apify.com/?tools=benthepythondev/instagram-profile-scraper,benthepythondev/instagram-posts-scraper,benthepythondev/instagram-comments-scraper,benthepythondev/tiktok-profile-videos-scraper,benthepythondev/tiktok-comments-scraper,benthepythondev/youtube-transcript-scraper,benthepythondev/youtube-comments-scraper,benthepythondev/threads-user-posts-scraper
 ```
 
-- [Instagram Profile Scraper - Bio Links, Follower Count, No Login](https://apify.com/benthepythondev/instagram-profile-scraper)
-- [Instagram Posts Scraper - Captions, Likes, Media, No Login](https://apify.com/benthepythondev/instagram-posts-scraper)
-- [Instagram Comments Scraper - Posts & Reels, No Login](https://apify.com/benthepythondev/instagram-comments-scraper)
-- [TikTok Profile & User Videos Scraper - All Videos, No Login](https://apify.com/benthepythondev/tiktok-profile-videos-scraper)
-- [TikTok Comments Scraper - Replies, Likes, No Login](https://apify.com/benthepythondev/tiktok-comments-scraper)
-- [YouTube Transcript Scraper - Text, SRT & VTT](https://apify.com/benthepythondev/youtube-transcript-scraper)
-- [YouTube Comments Scraper — Replies, Shorts & Live](https://apify.com/benthepythondev/youtube-comments-scraper)
-- [Threads User Posts Scraper - Full Post History](https://apify.com/benthepythondev/threads-user-posts-scraper)
+- [Instagram Profile Scraper - Bio Links, Follower Count, No Login](https://apify.com/benthepythondev/instagram-profile-scraper) — $0.002 per profile ($0.0017 Gold+)
+- [Instagram Posts Scraper - Captions, Likes, Media, No Login](https://apify.com/benthepythondev/instagram-posts-scraper) — $0.0015 per post ($0.0012 Gold+)
+- [Instagram Comments Scraper - Posts & Reels, No Login](https://apify.com/benthepythondev/instagram-comments-scraper) — $0.001 per comment ($0.00085 Gold+)
+- [TikTok Profile & User Videos Scraper - All Videos, No Login](https://apify.com/benthepythondev/tiktok-profile-videos-scraper) — $0.0015 per video ($0.001275 Gold+)
+- [TikTok Comments Scraper - Replies, Likes, No Login](https://apify.com/benthepythondev/tiktok-comments-scraper) — $0.00025 per result ($0.0002 Gold+)
+- [YouTube Transcript Scraper - Text, SRT & VTT](https://apify.com/benthepythondev/youtube-transcript-scraper) — $0.003 per result ($0.0024 Gold+)
+- [YouTube Comments Scraper — Replies, Shorts & Live](https://apify.com/benthepythondev/youtube-comments-scraper) — $0.001 per comment ($0.00085 Gold+)
+- [Threads User Posts Scraper - Full Post History](https://apify.com/benthepythondev/threads-user-posts-scraper) — $0.003 per post ($0.00255 Gold+)
 
 ### Local Business Leads
 
