@@ -407,6 +407,16 @@ https://mcp.apify.com/?tools=benthepythondev/datacite-doi-scraper
 
 - [DataCite DOI Scraper - Research Metadata Search](https://apify.com/benthepythondev/datacite-doi-scraper)
 
+### n8n Integrations Scraper: Automation App Directory
+
+Public n8n.io integration cards as JSON: app name, item URL, summary and source page URLs.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/n8n-integrations-scraper
+```
+
+- [n8n Integrations Scraper - Automation App Data](https://apify.com/benthepythondev/n8n-integrations-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
