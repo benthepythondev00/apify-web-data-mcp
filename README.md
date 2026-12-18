@@ -517,6 +517,16 @@ https://mcp.apify.com/?tools=benthepythondev/cta-transit-alerts-scraper
 
 - [CTA Transit Alerts Scraper](https://apify.com/benthepythondev/cta-transit-alerts-scraper)
 
+### Blockstream Blocks Scraper: Bitcoin Block Data
+
+Latest Bitcoin blocks from Blockstream: height, hash, tx count, size, weight and difficulty as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/blockstream-blocks-scraper
+```
+
+- [Blockstream Blocks Scraper](https://apify.com/benthepythondev/blockstream-blocks-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
