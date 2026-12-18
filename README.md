@@ -527,6 +527,16 @@ https://mcp.apify.com/?tools=benthepythondev/blockstream-blocks-scraper
 
 - [Blockstream Blocks Scraper](https://apify.com/benthepythondev/blockstream-blocks-scraper)
 
+### Reclame Aqui Scraper: Brazil Complaints & Company Reputation
+
+Reclame Aqui complaints & company reputation as JSON: status, scores, CNPJ, replies.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/reclame-aqui-complaints-scraper
+```
+
+- [Reclame Aqui Scraper - Complaints & Reputation, No Login](https://apify.com/benthepythondev/reclame-aqui-complaints-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
