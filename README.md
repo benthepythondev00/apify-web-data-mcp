@@ -39,6 +39,16 @@ https://mcp.apify.com/?tools=benthepythondev/reddit-scraper,benthepythondev/redd
 - [Reddit Comments Scraper - Threads & Replies to CSV, No Login](https://apify.com/benthepythondev/reddit-comments-scraper)
 - [Reddit Archive Scraper — Historical Posts and Comments by Date](https://apify.com/benthepythondev/reddit-archive-scraper)
 
+### Public Holidays Scraper: Any Country & Year
+
+Public holidays for any country and year: dates, local and English names, type and regions as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/public-holidays-scraper
+```
+
+- [Public Holidays Scraper - Any Country & Year](https://apify.com/benthepythondev/public-holidays-scraper)
+
 ### Social Media Data
 
 Instagram, TikTok, YouTube and Threads profiles, posts, comments and transcripts. Live Apify Store prices per saved result (Free plan, Gold+ in brackets); every call charges a $0.00005 run start.
