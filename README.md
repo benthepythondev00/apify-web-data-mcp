@@ -26,6 +26,16 @@ New to Apify? [Create an account](https://apify.com/?fpr=qolupv). I may earn a c
 
 ## The tool sets
 
+### UniProt Proteins Scraper - Protein Metadata
+
+Search UniProtKB proteins: accession, gene names, organism, length, weight, keywords and links.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/uniprot-proteins-scraper
+```
+
+- [UniProt Proteins Scraper - Protein Metadata](https://apify.com/benthepythondev/uniprot-proteins-scraper)
+
 ### Reddit Data
 
 Reddit posts, comments, keyword search and historical archives as tools.
