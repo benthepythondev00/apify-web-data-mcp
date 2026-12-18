@@ -487,6 +487,16 @@ https://mcp.apify.com/?tools=benthepythondev/chicago-open-data-catalog-scraper
 
 - [Chicago Open Data Catalog Scraper - Public Datasets](https://apify.com/benthepythondev/chicago-open-data-catalog-scraper)
 
+### OBIS Marine Occurrences Scraper: Species Records
+
+OBIS marine species occurrences: taxonomy, coordinates, depth, dates, dataset and IDs.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/obis-marine-occurrences-scraper
+```
+
+- [OBIS Marine Occurrences Scraper - Species Records](https://apify.com/benthepythondev/obis-marine-occurrences-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
