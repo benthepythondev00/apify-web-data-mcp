@@ -337,6 +337,16 @@ https://mcp.apify.com/?tools=benthepythondev/swiss-open-data-scraper
 
 - [Swiss Open Data Scraper - Federal Dataset Catalog](https://apify.com/benthepythondev/swiss-open-data-scraper)
 
+### SF Open Data Scraper: San Francisco Dataset Catalog
+
+Search San Francisco Open Data datasets: IDs, categories, update dates, download counts, links.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/sf-open-data-scraper
+```
+
+- [SF Open Data Scraper](https://apify.com/benthepythondev/sf-open-data-scraper)
+
 ### Remotive Remote Jobs Intelligence: AI-Scored Job Listings
 
 Remote jobs from Remotive with salary ranges, filters and an opportunity score (0-100).
