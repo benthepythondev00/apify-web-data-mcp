@@ -437,6 +437,16 @@ https://mcp.apify.com/?tools=benthepythondev/dnd5e-spells-scraper
 
 - [D&D 5e Spells Scraper - Rules Reference Data](https://apify.com/benthepythondev/dnd5e-spells-scraper)
 
+### GBIF Species Scraper: Biodiversity Taxonomy Data
+
+Search GBIF species by name: taxon key, scientific name, rank, status and kingdom to genus as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/gbif-species-scraper
+```
+
+- [GBIF Species Scraper - Biodiversity Taxonomy Data](https://apify.com/benthepythondev/gbif-species-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
