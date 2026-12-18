@@ -497,6 +497,16 @@ https://mcp.apify.com/?tools=benthepythondev/obis-marine-occurrences-scraper
 
 - [OBIS Marine Occurrences Scraper - Species Records](https://apify.com/benthepythondev/obis-marine-occurrences-scraper)
 
+### Goodreads Reviews Scraper: Book Ratings and Text
+
+Goodreads book reviews as JSON: star rating, full text, reviewer stats, shelves, tags.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/goodreads-reviews-scraper
+```
+
+- [Goodreads Reviews Scraper - Book Ratings and Text](https://apify.com/benthepythondev/goodreads-reviews-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
