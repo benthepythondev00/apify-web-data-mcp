@@ -427,6 +427,16 @@ https://mcp.apify.com/?tools=benthepythondev/rubygems-packages-scraper
 
 - [RubyGems Packages Scraper - Ruby Package Metadata](https://apify.com/benthepythondev/rubygems-packages-scraper)
 
+### D&D 5e Spells Scraper: Spell Index & API Links
+
+Search D&D 5e spells by name: canonical indexes, names, API paths and source links as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/dnd5e-spells-scraper
+```
+
+- [D&D 5e Spells Scraper - Rules Reference Data](https://apify.com/benthepythondev/dnd5e-spells-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
