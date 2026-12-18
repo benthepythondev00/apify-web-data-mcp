@@ -547,6 +547,16 @@ https://mcp.apify.com/?tools=benthepythondev/reclame-aqui-complaints-scraper
 
 - [Reclame Aqui Scraper - Complaints & Reputation, No Login](https://apify.com/benthepythondev/reclame-aqui-complaints-scraper)
 
+### TrustMate Reviews Scraper: Company Reviews & Replies
+
+TrustMate company reviews as JSON: grade, text, author, translation, verified and replies.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/trustmate-reviews-scraper
+```
+
+- [TrustMate Reviews Scraper - Company Feedback](https://apify.com/benthepythondev/trustmate-reviews-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
