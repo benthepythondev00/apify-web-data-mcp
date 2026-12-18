@@ -507,6 +507,16 @@ https://mcp.apify.com/?tools=benthepythondev/goodreads-reviews-scraper
 
 - [Goodreads Reviews Scraper - Book Ratings and Text](https://apify.com/benthepythondev/goodreads-reviews-scraper)
 
+### CTA Transit Alerts Scraper: Chicago Bus & Train Alerts
+
+CTA bus and train alerts as JSON: alert id, headline, impact, severity score, description, link.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/cta-transit-alerts-scraper
+```
+
+- [CTA Transit Alerts Scraper](https://apify.com/benthepythondev/cta-transit-alerts-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
