@@ -207,6 +207,16 @@ https://mcp.apify.com/?tools=benthepythondev/zumper-rental-scraper
 
 - [Zumper Scraper: Apartments for Rent + Rent Change Monitor](https://apify.com/benthepythondev/zumper-rental-scraper)
 
+### PadMapper Rental Scraper & Rent Change Monitor
+
+PadMapper rentals in US and Canada cities as JSON: rent, beds, baths, amenities, photos, changes.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/padmapper-rental-scraper
+```
+
+- [PadMapper Rental Scraper + Rent Change Monitor](https://apify.com/benthepythondev/padmapper-rental-scraper)
+
 ### Casa.it Italy Real Estate Listings
 
 Casa.it listings for sale or rent: price, rooms, surface, address, agency phone.
