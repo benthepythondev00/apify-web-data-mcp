@@ -467,6 +467,16 @@ https://mcp.apify.com/?tools=benthepythondev/dublin-open-data-scraper
 
 - [Dublin Open Data Scraper](https://apify.com/benthepythondev/dublin-open-data-scraper)
 
+### Pinterest Scraper: Boards, Profiles, Search & Pin Details
+
+Pinterest pins as JSON: boards, profiles, search, pin links, image, video, saves, creator and board.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/pinterest-board-scraper
+```
+
+- [Pinterest Scraper - Boards, Profiles, Search & Pin Details](https://apify.com/benthepythondev/pinterest-board-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
