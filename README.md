@@ -380,6 +380,16 @@ https://mcp.apify.com/?tools=benthepythondev/7timer-civil-scraper
 
 - [7Timer Weather Forecast API: Worldwide by Coordinates](https://apify.com/benthepythondev/7timer-civil-scraper)
 
+### DataCite DOI Scraper: Research Metadata Search
+
+DataCite DOI records: title, creators, publisher, year, type, subjects, abstract, dates, DOI link.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/datacite-doi-scraper
+```
+
+- [DataCite DOI Scraper - Research Metadata Search](https://apify.com/benthepythondev/datacite-doi-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
