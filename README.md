@@ -477,6 +477,16 @@ https://mcp.apify.com/?tools=benthepythondev/pinterest-board-scraper
 
 - [Pinterest Scraper - Boards, Profiles, Search & Pin Details](https://apify.com/benthepythondev/pinterest-board-scraper)
 
+### Chicago Open Data Catalog Scraper: Public Datasets
+
+Search Chicago's public data catalog: dataset names, categories, tags, page views, dates and links.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/chicago-open-data-catalog-scraper
+```
+
+- [Chicago Open Data Catalog Scraper - Public Datasets](https://apify.com/benthepythondev/chicago-open-data-catalog-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
