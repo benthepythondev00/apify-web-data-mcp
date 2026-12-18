@@ -417,6 +417,16 @@ https://mcp.apify.com/?tools=benthepythondev/n8n-integrations-scraper
 
 - [n8n Integrations Scraper - Automation App Data](https://apify.com/benthepythondev/n8n-integrations-scraper)
 
+### RubyGems Packages Scraper: Gem Search & Metadata
+
+Search RubyGems gems by keyword: names, versions, downloads, authors, licenses and links as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/rubygems-packages-scraper
+```
+
+- [RubyGems Packages Scraper - Ruby Package Metadata](https://apify.com/benthepythondev/rubygems-packages-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
