@@ -768,6 +768,16 @@ https://mcp.apify.com/?tools=benthepythondev/openaire-research-scraper
 
 - [OpenAIRE Research Scraper - Publications and Datasets](https://apify.com/benthepythondev/openaire-research-scraper)
 
+### E-commerce Price Monitor: Amazon, eBay & Shopify
+
+Amazon, eBay and Shopify product prices as JSON: title, price, currency, stock, brand.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/ecommerce-price-monitor
+```
+
+- [💰 E-commerce Price Monitor - Amazon, eBay & Shopify](https://apify.com/benthepythondev/ecommerce-price-monitor)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
