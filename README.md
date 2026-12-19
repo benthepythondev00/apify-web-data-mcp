@@ -738,6 +738,16 @@ https://mcp.apify.com/?tools=benthepythondev/pracuj-scraper
 
 - [Pracuj.pl Scraper - Poland Jobs and Salaries](https://apify.com/benthepythondev/pracuj-scraper)
 
+### Facebook Marketplace Scraper: Exact Location, No Login
+
+Facebook Marketplace listings by keyword or location: title, price, city, date, sold flag, photo.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/facebook-marketplace-scraper
+```
+
+- [Facebook Marketplace Scraper - Exact Location, No Login](https://apify.com/benthepythondev/facebook-marketplace-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
