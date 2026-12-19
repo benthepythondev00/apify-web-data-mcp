@@ -707,6 +707,17 @@ https://mcp.apify.com/?tools=benthepythondev/tiktok-search-date-filter-scraper
 
 - [TikTok Search Scraper: Date Filter & Exact Match](https://apify.com/benthepythondev/tiktok-search-date-filter-scraper)
 
+### Real Estate Agent Lead Scraper - Realtor Emails & Phones
+
+Real estate agents and agencies by city: website emails, phones, addresses, ratings and lead scores.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/real-estate-agent-lead-scraper
+```
+
+- [Real Estate Agent & Agency Lead Scraper - Realtor Emails](https://apify.com/benthepythondev/real-estate-agent-lead-scraper)
+- Inputs: `query` (default "real estate agents"), `location` (default "Austin, TX"), `maxResults` (1 to 2,000, default 10), `requireEmail` (default false), `mode` (`search` or `websites`). Pay per result: $5 per 1,000 leads plus $5 per 1,000 leads with an email on Free ($8 per 1,000 with email on Gold).
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
