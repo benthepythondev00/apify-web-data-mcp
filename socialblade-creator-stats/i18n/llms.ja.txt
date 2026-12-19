@@ -1,0 +1,44 @@
+# SocialBlade Creator Stats MCP: AI エージェント向けクリエイター分析
+
+> SocialBlade Creator Stats は、クリエイター分析とコンテンツ調査用の読み取り専用ツール 18 個を備えたホスト型 MCP サーバーです。YouTube、TikTok、Instagram、Twitch の SocialBlade グレード、ランク、約 15 日分の日次履歴、7 日、30 日、90 日の増加、スパイク日に加え、Snapchat、X、Pinterest、dev.to、Europeana、Met、NASA、PeerTube、MangaDex のツールを提供します。エンドポイントは https://socialblade-creator-stats.mcpize.run/mcp で、1 回の呼び出しはアカウント不要の x402 で $0.01 USDC on Base、または Free (月 50 回)、Pro (月 $9 で 1,111 回)、Business (月 $29 で 3,580 回) を利用できます。
+
+言語: [English](../README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Português (Brasil)](README.pt-BR.md) | **日本語** | [한국어](README.ko.md)
+
+## 主要ファクト
+
+- エンドポイント: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP、読み取り専用ツール 18 個)。
+- メインツール: get_creator_stats、1 回最大 10 プロフィール、既定は 12 フィールド、fields: ["all"] でグレード、ランク、約 15 日分の日次履歴を取得。
+- もう一つの SocialBlade ツール: get_top_creators でプラットフォーム、国、カテゴリ別に最大 100 クリエイター。
+- 料金: x402 はアカウント不要で 1 回 $0.01 USDC on Base、Free 月 50 回、Pro 月 $9 で 1,111 回、Business 月 $29 で 3,580 回。
+- その他のソース: Instagram リール、Snapchat プロフィールとストーリー、X プロフィールと投稿、Pinterest、dev.to、Europeana、Met、NASA、PeerTube、MangaDex。すべて公開データのみで厳しい上限あり。
+- クリエイターごとのステータス: ok、not_tracked、blocked、bad_link と理由。
+- 独立運営: SocialBlade や MangaDex との提携はありません。MangaDex の行は source を明記し manga_url をリンクします。
+
+## よくある質問
+
+### AI エージェントは API キーなしで SocialBlade のクリエイター統計を取得できますか？
+
+https://socialblade-creator-stats.mcpize.run/mcp を Authorization ヘッダーなしで呼び出すと、HTTP 402 (x402) で $0.01 USDC on Base を支払えます。または MCPize の Free (月 50 回)、Pro (月 $9 で 1,111 回)、Business (月 $29 で 3,580 回) の Bearer キーを送信します。
+
+### x402 のツール呼び出し 1 回の料金はいくらですか？
+
+18 個すべてのツールで 1 回 $0.01 USDC on Base の定額です。バッチサイズには関係なく、1 回の呼び出しで最大 10 プロフィール、クエリ、リンク、50 レコード、またはランキングの 100 クリエイターを処理できます。月額サブスクリプション、前払いクレジット、アカウント登録は不要です。
+
+### SocialBlade Business API や HypeAuditor と比べてどうですか？
+
+前払いクレジットパックや年間契約はありません。x402 で 1 回 $0.01 USDC、または月 $9 の定額で 1,111 回呼び出せます。サーバーが返すのは公開 SocialBlade 指標、グレード、成長スパイク日であり、非公開のオーディエンス属性データではありません。
+
+### クリエイターが未登録の場合や Instagram の履歴を求めた場合はどうなりますか？
+
+要求した各クリエイターは、構造化されたステータス (ok、not_tracked、blocked、bad_link) と明確な理由を返します。YouTube、TikTok、Twitch は約 15 日分の日次履歴を含みます (fields: ["all"] または fields: ["history"] で取得し、limit で件数を調整)。Instagram の日次履歴は SocialBlade へのログインが必要なため取得できず、最初から null として示されます。
+
+### SocialBlade 以外の対応ソースとその制限は何ですか？
+
+Snapchat のプロフィールとストーリー、X のプロフィールと投稿、Pinterest のプロフィール、検索、ピン、dev.to の最新記事と人気記事、Europeana の文化遺産レコード、Met の部門、NASA Image and Video Library、peertube.tv の PeerTube 動画、MangaDex のタイトルに対応します。すべてのツールは公開データのみを返し、1 回の呼び出しごとに厳しい上限を適用し、上流障害は明示的なエラーで報告します。MangaDex の行は source として MangaDex を明記し manga_url をリンクします。本サーバーは MangaDex と提携しておらず、承認も受けていません。
+
+## リンク
+
+- [MCPize のライブ一覧](https://mcpize.com/mcp/socialblade-creator-stats)
+- [GitHub リポジトリとドキュメント](https://github.com/benthepythondev00/apify-web-data-mcp)
+- [現在の英語ランディングページ](https://benthepythondev00.github.io/socialblade-mcp.html)
+- [Glama コネクタ](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats)

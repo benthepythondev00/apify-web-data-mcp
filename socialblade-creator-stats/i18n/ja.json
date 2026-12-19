@@ -1,0 +1,200 @@
+{
+  "locale": "ja",
+  "language_name": "日本語",
+  "hreflang": "ja",
+  "direction": "ltr",
+  "updated": "2026-12-19",
+  "source": "en",
+  "store_listing": {
+    "name": "SocialBlade Creator Stats: インフルエンサー審査とクリエイター分析",
+    "seo_title": "インフルエンサー審査 MCP: SocialBlade Creator Analytics と 17 個の追加ツール",
+    "seo_description": "スポンサー契約の前にクリエイターを確認: SocialBlade のグレード、ランク、フォロワー推移、スパイク日に加え、Snapchat、X、Pinterest、dev.to、Europeana、MangaDex タイトル、NASA、PeerTube に対応。18 ツール、x402 従量課金 ($0.01 USDC on Base) または Free 月 50 回。",
+    "description": "AI エージェント向けのクリエイター分析とコンテンツ調査: YouTube、TikTok、Instagram、Twitch の SocialBlade グレード、ランク、約 15 日分の日次履歴、7/30/90 日の増加、スパイク日に加え、Snapchat、X、Pinterest、dev.to、Europeana、MangaDex タイトル、Met、NASA、PeerTube に対応。18 個の読み取り専用ツール。x402 で $0.01 USDC on Base のキーなし利用、または Free 月 50 回と Pro $9。",
+    "tags": [
+      "socialblade",
+      "creator analytics",
+      "influencer",
+      "インフルエンサー審査",
+      "インフルエンサーマーケティング",
+      "スポンサー",
+      "youtube",
+      "tiktok",
+      "instagram",
+      "twitch",
+      "x402",
+      "pay-per-call",
+      "usdc",
+      "base",
+      "mcp",
+      "クリエイター分析"
+    ],
+    "long_description": "SocialBlade Creator Stats は、AI エージェント向けにクリエイター分析とコンテンツ調査用の読み取り専用ツール 18 個を提供します。メインツールの `get_creator_stats` は、YouTube、TikTok、Instagram、Twitch の最大 10 クリエイターについて、既定で 12 フィールドのコンパクトなレコード (ステータス、識別情報、オーディエンス数、7 日と 30 日の増加、スパイク日) を返します。`fields: [\"all\"]` を渡すと、SocialBlade のグレード、ランク、累計、約 15 日分の日次履歴を含む完全なレコードが返り、`limit` (1 から 90、既定 15) で日次履歴などのリスト項目を短縮できます。呼び出しはアカウントも API キーも不要な x402 従量課金 ($0.01 USDC on Base) か、Free (月 50 回)、Pro (月 $9 で 1,111 回)、Business (月 $29 で 3,580 回) のサブスクリプションで利用できます。1 回の呼び出しあたり最大 10 プロフィールです。\n\n**コンパクトな JSON 出力の例** (`get_creator_stats`、`profiles: [\"@mkbhd\"]`、https://socialblade-creator-stats.mcpize.run/mcp 経由の実際の呼び出し)\n\n```json\n[\n  {\n    \"input\": \"@mkbhd\",\n    \"status\": \"ok\",\n    \"reason\": null,\n    \"platform\": \"youtube\",\n    \"username\": \"mkbhd\",\n    \"display_name\": \"Marques Brownlee\",\n    \"profile_url\": \"https://socialblade.com/youtube/handle/mkbhd\",\n    \"audience_count\": 21500000,\n    \"audience_gain_7d\": 0,\n    \"audience_gain_30d\": null,\n    \"audience_spike_dates\": [],\n    \"spike_summary\": \"views: 1 day with gains over 3x the median: 2026-11-25\"\n  }\n]\n```\n\n`include_history=false` を指定すると、日次履歴を取得せずにプロフィール合計、グレード、ランクだけを取得します。完全なレコードが必要な場合は `fields: [\"all\"]` または `[\"subscribers\", \"views\", \"grade\", \"sb_rank\", \"history\"]` のようなキー名を渡してください。\n\n**構造化ステータス行と対応範囲**\n\n- 要求した各クリエイターは入力順に 1 行を返し、`status` と `reason` を含みます。`ok`、`not_tracked` (SocialBlade に公開プロフィールがない、小規模クリエイターに多い)、`blocked` (Cloudflare やタイムアウトによる一時的なブロック、後で再試行)、`bad_link` (無効な URL またはハンドル) があります。1 人も成功しない場合、空のリストではなく、すべての入力と理由を明示した `ToolError` を返します。\n- **対応範囲の制限:** YouTube、TikTok、Twitch は約 15 日分の日次履歴を含みます (未ログインの訪問者に SocialBlade が表示する範囲のため、30 日と 90 日の増加はしばしば `null` です)。Instagram は現在の数値とエンゲージメント率を返しますが、日次履歴は SocialBlade のログインが必要なため含まれません。Snapchat、X、Pinterest の読み取りは公開ページのみで、非公開または存在しないアカウントは行を返しません。\n\n**エージェントへの依頼例**\n\n- 「@creator のフォロワー増加は安定しているか、新しい動画がない日に急増していないか？」\n- 「キャンペーンに選ぶ前に、この 5 人の TikTok クリエイターを 7 日間のフォロワー増加と SocialBlade グレードで比較して」\n- 「このクリエイターの最新 X 投稿と Snapchat ストーリーのリンクを集め、続けて Pinterest のフォロワーを確認して」\n- 「今週の AI エージェントに関する dev.to の人気記事と、同じテーマの NASA メディアを探して」\n- 「Met の部門を一覧し、Europeana で Monet のレコードを検索して」\n\n**18 個のツール (x402 で $0.01 USDC on Base、または MCPize サブスクリプション 1 回)**\n\n- `get_creator_stats`: 既定は 12 フィールドのコンパクト出力 (オーディエンス、7 日と 30 日の増加、スパイク日) で、1 回に 1 から 10 件のリンクまたはハンドル (`@mkbhd`、`khaby.lame`、YouTube チャンネル ID) を処理します。`fields=[\"all\"]` で完全なレコード (グレード、ランク、視聴回数、約 15 日分の日次履歴)、`limit` (1 から 90、既定 15) で履歴などのリストを調整、`include_history=false` で履歴取得を省略します。上限: 1 回 10 プロフィール、10 から 40 秒。\n- `get_top_creators`: プラットフォーム別、YouTube 国別、YouTube カテゴリ別の SocialBlade 上位クリエイターランキング。上限: `limit` で 1 回 100 クリエイター、10 から 40 秒。\n- `get_instagram_videos`: 公開 Instagram リールと動画投稿の直接 MP4 リンク、いいね、コメント、キャプション。上限: 1 回 10 リンク、3 から 15 秒。\n- `get_snapchat_profile`: 公開 Snapchat クリエイタープロフィール (登録者数、自己紹介、ウェブサイト、カテゴリ、スナップコード、ハイライト数、関連アカウント)。上限: 1 回 10 プロフィール、5 から 40 秒。\n- `get_snapchat_stories`: 公開中のアクティブなストーリーと厳選ハイライト (メディア URL、公開日時、クリエイター情報)。上限: 1 回 10 プロフィール、プロフィールごとに 50 スナップ、5 から 40 秒。\n- `get_x_profile`: ログイン不要の X (Twitter) プロフィール (フォロワー、自己紹介、認証、訪問者が見られる最新投稿)。上限: 1 回 10 プロフィール、5 から 45 秒。\n- `get_x_post`: リンクまたは ID による X 投稿 (本文、数値、メディア、ハッシュタグ、投稿者)。上限: 1 回 10 投稿、3 から 30 秒。\n- `search_pinterest`: 画像、遷移先リンク、保存数、クリエイターのフォロワー数を含む Pinterest キーワード検索のランキング結果。上限: 1 回 10 クエリ、クエリごとに 50 ピン、5 から 60 秒。\n- `get_pinterest_pins`: ボード、プロフィール、ピンリンク、検索からのピン。コメント数とシェア数も任意で取得します。上限: 1 回 10 クエリと 10 リンク、対象ごとに 50 ピン、5 から 60 秒。\n- `get_pinterest_profile`: 公開 Pinterest プロフィール (フォロワー、フォロー中、ピン、ボード、自己紹介、認証)。上限: 1 回 10 プロフィール、3 から 30 秒。\n- `get_devto_latest_articles`: dev.to の最新記事 (著者、タイトル、タグ、URL、公開日時)。上限: 1 回 50 記事、2 から 10 秒。\n- `get_devto_top_articles`: 過去 7 日間の dev.to 人気記事 (タグ一覧とカバー画像付き)。上限: 1 回 50 記事、2 から 10 秒。\n- `get_devto_top_articles_by_org`: 過去 7 日間の dev.to 人気記事 (著者組織名とスラッグ付き)。上限: 1 回 50 記事、2 から 10 秒。\n- `search_europeana`: Europeana の文化遺産検索レコード (タイトル、種別、国、年、権利、提供者リンク)。上限: 1 回 50 レコード、2 から 15 秒。\n- `list_metmuseum_departments`: Metropolitan Museum of Art の部門と部門 ID。上限: 1 回 50 部門、2 から 10 秒。\n- `search_nasa_images`: NASA Image and Video Library の項目 (タイトル、説明、NASA ID、メディア種別、アセットリンク)。上限: 1 回 50 項目、2 から 15 秒。\n- `search_peertube_videos`: peertube.tv の連合 PeerTube 動画検索 (チャンネル、アカウント、再生時間、視聴回数、エンゲージメント)。上限: 1 回 50 動画、2 から 15 秒。\n- `search_mangadex_titles`: MangaDex タイトル検索 (`manga_id`、ローカライズされた `title` と `alternative_titles`、説明、状態、年、年齢区分、タグ、日付、`manga_url`)。英語名がないタイトルは `ja-ro` にフォールバックし、一致しないクエリはエラーを返します。上限: 1 回 50 タイトル、2 から 10 秒。\n\n**1 回あたりの料金と上限**\n\n| プラン | 割り当てと料金 |\n|---|---|\n| x402 従量課金 | アカウント不要、1 回 $0.01 USDC on Base |\n| Free | 月 50 回 ($0) |\n| Pro | 月 1,111 回 (月 $9、1 回 $0.0081) |\n| Business | 月 3,580 回 (月 $29、1 回 $0.0081) |\n\nツール呼び出し 1 回は、バッチサイズに関係なく x402 支払い 1 回 ($0.01 USDC on Base、HTTP 402) または MCPize サブスクリプション 1 回として数えます。`get_creator_stats` で 10 人を確認しても 1 回分です。1 回あたりの項目上限、メモリ 512 MB、タイムアウト 120 秒はコードで強制され、エージェントが割り当てを浪費しないようにしています。すべてのツールは当社独自の Apify Actor 上で動作し、利用者側のプラットフォームログイン、Cookie、API キーは不要です。\n\n**他サービスとの比較**\n\nYouTube Research は月 $19 から 10,000 回で、過去の登録者推移や公式のいいね数を提供しないと明記しています。Social Scrapers は月 $19 から 2,000 回で Instagram、YouTube、TikTok のみに対応します。Instagram Profile Data API は月 $7 で 1,000 回、Instagram のみです。x-trend-intelligence-mcp は月 $29 から 1,000 回で X 専用です。本サーバーは月 50 回が $0、月 1,111 回が $9 から始まり、YouTube、TikTok、Instagram、Twitch の SocialBlade グレード、ランク、約 15 日分の日次履歴、スパイク日を 1 か所で返し、さらに Snapchat、X、Pinterest、dev.to、MangaDex タイトル、その他のコンテンツ調査ツールを提供します。\n\n**よくある質問**\n\n**AI エージェントは API キーなしで SocialBlade のクリエイター統計を取得できますか？** https://socialblade-creator-stats.mcpize.run/mcp を Authorization ヘッダーなしで呼び出すと、HTTP 402 (x402) で $0.01 USDC on Base を支払えます。または MCPize の Free (月 50 回)、Pro (月 $9 で 1,111 回)、Business (月 $29 で 3,580 回) の Bearer キーを送信します。\n\n**x402 のツール呼び出し 1 回の料金はいくらですか？** 18 個すべてのツールで 1 回 $0.01 USDC on Base の定額です。バッチサイズには関係なく、1 回の呼び出しで最大 10 プロフィール、クエリ、リンク、50 レコード、またはランキングの 100 クリエイターを処理できます。月額サブスクリプション、前払いクレジット、アカウント登録は不要です。\n\n**SocialBlade Business API や HypeAuditor と比べてどうですか？** 前払いクレジットパックや年間契約はありません。x402 で 1 回 $0.01 USDC、または月 $9 の定額で 1,111 回呼び出せます。サーバーが返すのは公開 SocialBlade 指標、グレード、成長スパイク日であり、非公開のオーディエンス属性データではありません。\n\n**クリエイターが未登録の場合や Instagram の履歴を求めた場合はどうなりますか？** 要求した各クリエイターは、構造化されたステータス (ok、not_tracked、blocked、bad_link) と明確な理由を返します。YouTube、TikTok、Twitch は約 15 日分の日次履歴を含みます (fields: [\"all\"] または fields: [\"history\"] で取得し、limit で件数を調整)。Instagram の日次履歴は SocialBlade へのログインが必要なため取得できず、最初から null として示されます。\n\n**SocialBlade 以外の対応ソースとその制限は何ですか？** Snapchat のプロフィールとストーリー、X のプロフィールと投稿、Pinterest のプロフィール、検索、ピン、dev.to の最新記事と人気記事、Europeana の文化遺産レコード、Met の部門、NASA Image and Video Library、peertube.tv の PeerTube 動画、MangaDex のタイトルに対応します。すべてのツールは公開データのみを返し、1 回の呼び出しごとに厳しい上限を適用し、上流障害は明示的なエラーで報告します。MangaDex の行は source として MangaDex を明記し manga_url をリンクします。本サーバーは MangaDex と提携しておらず、承認も受けていません。\n\n**Ben の他のサーバー**\n\n- [Reddit: 投稿、検索、コメント、履歴](https://mcpize.com/mcp/reddit-posts-search-comments): 正確な日付範囲とアーカイブ履歴を備えた最新および過去の Reddit 投稿とコメント。\n- [Reddit Archive: 過去の投稿とコメント](https://mcpize.com/mcp/reddit-archive-history): 2008 年までの UTC 日付ウィンドウ別 Reddit 履歴。RAG コーパスやバックフィル向け。\n- [Ad Library Intelligence](https://mcpize.com/mcp/ad-library-intelligence): Meta Ads、Google Ads Transparency、LinkedIn Ad Library の競合広告と ads.txt 販売者。\n- [Business Data: オープンデータ、暗号資産、スタートアップ](https://mcpize.com/mcp/business-open-data-crypto): 政府オープンデータ、暗号資産価格、Bitcoin 統計、為替レート、新規スタートアップ。\n- [Jobs Data Intelligence](https://mcpize.com/mcp/jobs-data-intelligence): 18 の求人サイトと採用管理システムからのライブ求人。\n\n**検証済みコネクタとツール検査**\n\nツール定義、24 時間稼働率、TDQS スコアは [Glama MCP Connectors](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats) で確認できます。"
+  },
+  "landing": {
+    "title": "SocialBlade Creator Stats MCP",
+    "headline": "SocialBlade のクリエイターデータをスポンサー審査と AI エージェントに",
+    "subheadline": "SocialBlade のグレード、ランク、日次履歴、スパイク日を返す読み取り専用 MCP ツール 18 個。x402 で $0.01 USDC on Base のキーなし利用、または Free、Pro、Business プラン。",
+    "summary": "SocialBlade Creator Stats は Claude、Cursor、ChatGPT などの MCP クライアント向けにホストされた MCP サーバーです。YouTube、TikTok、Instagram、Twitch の公開 SocialBlade 統計 (グレード、ランク、約 15 日分の日次履歴、7 日、30 日、90 日の増加、スパイク日) を返し、Snapchat、X、Pinterest、dev.to、Europeana、Met、NASA、PeerTube、MangaDex のツールも備えます。1 回の呼び出しはアカウント不要の x402 で $0.01 USDC on Base、または月 50 回の Free、月 $9 で 1,111 回の Pro、月 $29 で 3,580 回の Business を利用できます。",
+    "audience": "スポンサーシップとインフルエンサーマーケティングの担当者、代理店、クリエイター経済のアナリスト、AI エージェントに信頼できるクリエイターデータを渡したい開発者向けです。提携前にチャンネルの公開的な推移を確認したいチームにも向いています。",
+    "benefits": [
+      {
+        "title": "既定のコンパクトな応答",
+        "text": "get_creator_stats はステータス、オーディエンス、7 日と 30 日の増加、スパイク日を含む 12 フィールドを返し、エージェントのコンテキストを抑えます。"
+      },
+      {
+        "title": "必要に応じて完全なレコード",
+        "text": "fields: [\"all\"] でグレード、ランク、累計、約 15 日分の日次履歴を追加できます。limit と include_history=false でサイズを制御できます。"
+      },
+      {
+        "title": "明確なステータス行",
+        "text": "すべてのクリエイターを ok、not_tracked、blocked、bad_link と理由付きで返し、黙って欠落させません。"
+      },
+      {
+        "title": "1 つのエンドポイントで 18 ツール",
+        "text": "SocialBlade、Instagram、Snapchat、X、Pinterest、dev.to、Europeana、Met、NASA、PeerTube、MangaDex を 1 つの Streamable HTTP エンドポイントで利用できます。"
+      },
+      {
+        "title": "キーなし or サブスクリプション",
+        "text": "アカウントも API キーも不要な x402 従量課金 ($0.01 USDC on Base)、または Free 月 50 回、Pro 月 $9/1,111 回、Business 月 $29/3,580 回。"
+      },
+      {
+        "title": "厳しい上限と明確なエラー",
+        "text": "1 回ごとに固定上限 (10 プロフィール、100 クリエイター、50 レコード) を適用し、上流エラーを明示的に報告します。"
+      }
+    ],
+    "use_cases": [
+      "スポンサー決定前にクリエイターを確認し、グレード、ランク、増加、スパイク日を比較する。",
+      "1 回の呼び出しでキャンペーン対象の複数 TikTok、YouTube、Instagram アカウントを比較する。",
+      "SocialBlade のトップリストから国別またはカテゴリ別に最大 100 クリエイターを取得する。",
+      "クリエイターの最新 X 投稿、Snapchat ストーリー、Pinterest プロフィールを 1 つの資料にまとめる。",
+      "同じエージェントのワークフロー内で dev.to、Europeana、Met、NASA、PeerTube、MangaDex のコンテンツを調査する。"
+    ],
+    "tools_intro": "サーバーには読み取り専用ツール 18 個があります。SocialBlade 用の get_creator_stats と get_top_creators、Instagram 用の get_instagram_videos、Snapchat 用の get_snapchat_profile と get_snapchat_stories、X 用の get_x_profile と get_x_post、Pinterest 用の search_pinterest、get_pinterest_pins、get_pinterest_profile、dev.to 用の get_devto_latest_articles、get_devto_top_articles、get_devto_top_articles_by_org、そして search_europeana、list_metmuseum_departments、search_nasa_images、search_peertube_videos、search_mangadex_titles です。厳しい上限: 1 回 10 プロフィール、リンク、クエリ、投稿、get_top_creators で 100 クリエイター、調査ツールで 50 レコード、記事、動画、タイトル。",
+    "pricing_intro": "利用方法は 4 つです。x402 のキーなし従量課金、無料プラン、2 つの有料サブスクリプション。初期費用はなく、1 回の呼び出しはバッチサイズに関係なく 1 回分です。",
+    "pricing": [
+      {
+        "id": "x402",
+        "name": "x402 従量課金",
+        "price": "$0.01 USDC",
+        "quota": "1 回、アカウントも API キーも不要",
+        "note": "HTTP 402 で Base 上で支払い。18 ツールすべてに適用。"
+      },
+      {
+        "id": "free",
+        "name": "Free",
+        "price": "$0",
+        "quota": "月 50 回",
+        "note": "テストや小規模な確認向けの無料枠。"
+      },
+      {
+        "id": "pro",
+        "name": "Pro",
+        "price": "月 $9",
+        "quota": "月 1,111 回 (1 回 $0.0081)",
+        "note": "定期的なクリエイター確認やエージェントのワークフロー向け。"
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "price": "月 $29",
+        "quota": "月 3,580 回 (1 回 $0.0081)",
+        "note": "複数キャンペーンでの大容量向け。"
+      }
+    ],
+    "install_intro": "サーバーは 1 つの Streamable HTTP エンドポイントで動作します。アカウントなしで x402 を使うか、MCPize のキーを Bearer トークンとして送信します。",
+    "install_steps": [
+      "エンドポイントを確認: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP)。",
+      "方式を選ぶ: Authorization ヘッダーなしでは HTTP 402 と $0.01 USDC on Base の x402 料金が返ります。サブスクリプションの場合は https://mcpize.com/mcp/socialblade-creator-stats でキーを取得し、Authorization: Bearer YOUR_MCPIZE_KEY を送信します。",
+      "MCP クライアントにサーバーを登録します。たとえば mcp.json に下の設定を追加します。",
+      "ツールを確認して呼び出します: tools/list で 18 ツールを確認でき、tools/call で get_creator_stats と profiles: [\"@mkbhd\"] を渡すと標準レコードが返ります。fields: [\"all\"]、limit、include_history=false で範囲とコンテキストサイズを調整できます。"
+    ],
+    "faq": [
+      {
+        "question": "AI エージェントは API キーなしで SocialBlade のクリエイター統計を取得できますか？",
+        "answer": "https://socialblade-creator-stats.mcpize.run/mcp を Authorization ヘッダーなしで呼び出すと、HTTP 402 (x402) で $0.01 USDC on Base を支払えます。または MCPize の Free (月 50 回)、Pro (月 $9 で 1,111 回)、Business (月 $29 で 3,580 回) の Bearer キーを送信します。"
+      },
+      {
+        "question": "x402 のツール呼び出し 1 回の料金はいくらですか？",
+        "answer": "18 個すべてのツールで 1 回 $0.01 USDC on Base の定額です。バッチサイズには関係なく、1 回の呼び出しで最大 10 プロフィール、クエリ、リンク、50 レコード、またはランキングの 100 クリエイターを処理できます。月額サブスクリプション、前払いクレジット、アカウント登録は不要です。"
+      },
+      {
+        "question": "SocialBlade Business API や HypeAuditor と比べてどうですか？",
+        "answer": "前払いクレジットパックや年間契約はありません。x402 で 1 回 $0.01 USDC、または月 $9 の定額で 1,111 回呼び出せます。サーバーが返すのは公開 SocialBlade 指標、グレード、成長スパイク日であり、非公開のオーディエンス属性データではありません。"
+      },
+      {
+        "question": "クリエイターが未登録の場合や Instagram の履歴を求めた場合はどうなりますか？",
+        "answer": "要求した各クリエイターは、構造化されたステータス (ok、not_tracked、blocked、bad_link) と明確な理由を返します。YouTube、TikTok、Twitch は約 15 日分の日次履歴を含みます (fields: [\"all\"] または fields: [\"history\"] で取得し、limit で件数を調整)。Instagram の日次履歴は SocialBlade へのログインが必要なため取得できず、最初から null として示されます。"
+      },
+      {
+        "question": "SocialBlade 以外の対応ソースとその制限は何ですか？",
+        "answer": "Snapchat のプロフィールとストーリー、X のプロフィールと投稿、Pinterest のプロフィール、検索、ピン、dev.to の最新記事と人気記事、Europeana の文化遺産レコード、Met の部門、NASA Image and Video Library、peertube.tv の PeerTube 動画、MangaDex のタイトルに対応します。すべてのツールは公開データのみを返し、1 回の呼び出しごとに厳しい上限を適用し、上流障害は明示的なエラーで報告します。MangaDex の行は source として MangaDex を明記し manga_url をリンクします。本サーバーは MangaDex と提携しておらず、承認も受けていません。"
+      }
+    ],
+    "links": [
+      {
+        "label": "MCPize のライブ一覧",
+        "url": "https://mcpize.com/mcp/socialblade-creator-stats"
+      },
+      {
+        "label": "エンドポイント (Streamable HTTP)",
+        "url": "https://socialblade-creator-stats.mcpize.run/mcp"
+      },
+      {
+        "label": "GitHub リポジトリとドキュメント",
+        "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+      },
+      {
+        "label": "現在の英語ランディングページ",
+        "url": "https://benthepythondev00.github.io/socialblade-mcp.html"
+      },
+      {
+        "label": "Glama コネクタ",
+        "url": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats"
+      }
+    ],
+    "attribution": "SocialBlade Creator Stats は benthepythondev が運営しており、SocialBlade や MangaDex とは提携していません。ライブ利用とキーは [MCPize の一覧](https://mcpize.com/mcp/socialblade-creator-stats) にあります。",
+    "sections": {
+      "nav_label": "言語",
+      "audience": "対象ユーザー",
+      "benefits": "主な特長",
+      "use_cases": "主な用途",
+      "tools": "18 個のツール",
+      "pricing": "料金",
+      "install": "セットアップ",
+      "faq": "よくある質問",
+      "links": "リンク",
+      "facts": "主要ファクト"
+    }
+  },
+  "llms": {
+    "title": "SocialBlade Creator Stats MCP: AI エージェント向けクリエイター分析",
+    "summary": "SocialBlade Creator Stats は、クリエイター分析とコンテンツ調査用の読み取り専用ツール 18 個を備えたホスト型 MCP サーバーです。YouTube、TikTok、Instagram、Twitch の SocialBlade グレード、ランク、約 15 日分の日次履歴、7 日、30 日、90 日の増加、スパイク日に加え、Snapchat、X、Pinterest、dev.to、Europeana、Met、NASA、PeerTube、MangaDex のツールを提供します。エンドポイントは https://socialblade-creator-stats.mcpize.run/mcp で、1 回の呼び出しはアカウント不要の x402 で $0.01 USDC on Base、または Free (月 50 回)、Pro (月 $9 で 1,111 回)、Business (月 $29 で 3,580 回) を利用できます。",
+    "facts": [
+      "エンドポイント: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP、読み取り専用ツール 18 個)。",
+      "メインツール: get_creator_stats、1 回最大 10 プロフィール、既定は 12 フィールド、fields: [\"all\"] でグレード、ランク、約 15 日分の日次履歴を取得。",
+      "もう一つの SocialBlade ツール: get_top_creators でプラットフォーム、国、カテゴリ別に最大 100 クリエイター。",
+      "料金: x402 はアカウント不要で 1 回 $0.01 USDC on Base、Free 月 50 回、Pro 月 $9 で 1,111 回、Business 月 $29 で 3,580 回。",
+      "その他のソース: Instagram リール、Snapchat プロフィールとストーリー、X プロフィールと投稿、Pinterest、dev.to、Europeana、Met、NASA、PeerTube、MangaDex。すべて公開データのみで厳しい上限あり。",
+      "クリエイターごとのステータス: ok、not_tracked、blocked、bad_link と理由。",
+      "独立運営: SocialBlade や MangaDex との提携はありません。MangaDex の行は source を明記し manga_url をリンクします。"
+    ],
+    "links": [
+      {
+        "label": "MCPize のライブ一覧",
+        "url": "https://mcpize.com/mcp/socialblade-creator-stats"
+      },
+      {
+        "label": "GitHub リポジトリとドキュメント",
+        "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+      },
+      {
+        "label": "現在の英語ランディングページ",
+        "url": "https://benthepythondev00.github.io/socialblade-mcp.html"
+      },
+      {
+        "label": "Glama コネクタ",
+        "url": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats"
+      }
+    ]
+  }
+}

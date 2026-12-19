@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SocialBlade Creator Stats: verificación de influencers y análisis de creadores",
+      "alternateName": "SocialBlade Creator Stats",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "es",
+      "description": "Análisis de creadores e investigación de contenido para agentes de IA: nota, posiciones, unos 15 días de historial diario, ganancias de 7/30/90 días y fechas de picos de SocialBlade para YouTube, TikTok, Instagram y Twitch, más Snapchat, X, Pinterest, dev.to, Europeana, títulos de MangaDex, Met, NASA y PeerTube. 18 herramientas de solo lectura. Sin clave con x402 a $0.01 USDC en Base, o Free 50/mes y Pro por $9.",
+      "url": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.es.md",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "benthepythondev",
+        "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+      },
+      "sameAs": [
+        "https://mcpize.com/mcp/socialblade-creator-stats",
+        "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats",
+        "https://github.com/benthepythondev00/apify-web-data-mcp"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "50 llamadas por mes"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "9",
+          "priceCurrency": "USD",
+          "description": "1.111 llamadas por mes ($0.0081 por llamada)"
+        },
+        {
+          "@type": "Offer",
+          "name": "Business",
+          "price": "29",
+          "priceCurrency": "USD",
+          "description": "3.580 llamadas por mes ($0.0081 por llamada)"
+        },
+        {
+          "@type": "Offer",
+          "name": "x402 pago por llamada",
+          "price": "0.01",
+          "priceCurrency": "USDC",
+          "description": "1 llamada, sin cuenta ni clave de API"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo obtiene un agente de IA estadísticas de creadores de SocialBlade sin clave de API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Llama a https://socialblade-creator-stats.mcpize.run/mcp sin cabecera Authorization y paga $0.01 USDC en Base mediante HTTP 402 (x402). Como alternativa, envía una clave Bearer de los planes de MCPize: Free (50 llamadas/mes), Pro ($9/mes por 1.111 llamadas) o Business ($29/mes por 3.580 llamadas)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta cada llamada a una herramienta por x402?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Exactamente $0.01 USDC en Base para las 18 herramientas, sea cual sea el tamaño del lote (hasta 10 perfiles, consultas o enlaces, 50 registros o 100 creadores en listas por llamada). No hay suscripción mensual, paquete de créditos prepago ni registro de cuenta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se compara con la SocialBlade Business API o con HypeAuditor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay paquetes de créditos prepago ni contratos anuales: pagas $0.01 USDC por llamada vía x402 o $9/mes fijos por 1.111 llamadas. El servidor devuelve métricas públicas de SocialBlade, notas y fechas de picos de crecimiento en lugar de demografía privada de audiencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué ocurre si un creador no aparece o si se pide el historial de Instagram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada creador solicitado devuelve un estado estructurado (ok, not_tracked, blocked o bad_link) con un motivo claro. YouTube, TikTok y Twitch incluyen unos 15 días de historial diario (con fields: [\"all\"] o fields: [\"history\"], recortado con limit); el historial diario de Instagram no está disponible sin iniciar sesión en SocialBlade y se devuelve como null desde el principio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué otras fuentes se cubren y cuáles son sus límites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perfiles e historias de Snapchat, perfiles y publicaciones de X, perfiles, búsqueda y pines de Pinterest, artículos recientes y populares de dev.to, registros de patrimonio cultural de Europeana, departamentos del Met, NASA Image and Video Library, vídeos de PeerTube en peertube.tv y títulos de MangaDex. Todas las herramientas devuelven solo datos públicos, aplican límites estrictos por llamada y notifican errores explícitos cuando falla la fuente. Las filas de MangaDex citan a MangaDex como source y enlazan manga_url; el servidor no está afiliado ni respaldado por MangaDex."
+          }
+        }
+      ]
+    }
+  ]
+}

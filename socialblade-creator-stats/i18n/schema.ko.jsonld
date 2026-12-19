@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SocialBlade Creator Stats: 인플루언서 검증 및 크리에이터 분석",
+      "alternateName": "SocialBlade Creator Stats",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko",
+      "description": "AI 에이전트를 위한 크리에이터 분석과 콘텐츠 조사: YouTube, TikTok, Instagram, Twitch의 SocialBlade 등급, 순위, 약 15일 일별 기록, 7/30/90일 증가, 급증 날짜와 Snapchat, X, Pinterest, dev.to, Europeana, MangaDex 제목, Met, NASA, PeerTube 도구. 읽기 전용 도구 18개. x402로 Base의 $0.01 USDC 키 없이 사용, 또는 Free 월 50회와 Pro $9.",
+      "url": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ko.md",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "benthepythondev",
+        "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+      },
+      "sameAs": [
+        "https://mcpize.com/mcp/socialblade-creator-stats",
+        "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats",
+        "https://github.com/benthepythondev00/apify-web-data-mcp"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "월 50회"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "9",
+          "priceCurrency": "USD",
+          "description": "월 1,111회 (호출당 $0.0081)"
+        },
+        {
+          "@type": "Offer",
+          "name": "Business",
+          "price": "29",
+          "priceCurrency": "USD",
+          "description": "월 3,580회 (호출당 $0.0081)"
+        },
+        {
+          "@type": "Offer",
+          "name": "x402 종량제",
+          "price": "0.01",
+          "priceCurrency": "USDC",
+          "description": "1회, 계정과 API 키 불필요"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI 에이전트가 API 키 없이 SocialBlade 크리에이터 통계를 가져오려면 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "https://socialblade-creator-stats.mcpize.run/mcp 를 Authorization 헤더 없이 호출하면 HTTP 402 (x402)로 Base의 $0.01 USDC를 지불합니다. 또는 MCPize의 Free(월 50회), Pro(월 $9, 1,111회), Business(월 $29, 3,580회) Bearer 키를 보내세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "x402 도구 호출 1회 비용은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "18개 도구 모두 호출 1회당 Base의 $0.01 USDC 정액입니다. 배치 크기와 무관하게 한 번에 최대 10개 프로필, 쿼리, 링크, 50개 레코드 또는 순위의 100명 크리에이터를 처리할 수 있습니다. 월 구독, 선불 크레딧 팩, 계정 가입이 필요 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SocialBlade Business API나 HypeAuditor와 비교하면 어떤가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "선불 크레딧 팩이나 연간 계약이 없습니다. x402로 호출당 $0.01 USDC를 지불하거나 월 $9 정액으로 1,111회 사용합니다. 서버는 비공개 오디언스 인구통계 대신 공개 SocialBlade 지표, 등급, 성장 급증 날짜를 반환합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "크리에이터가 추적되지 않거나 Instagram 기록을 요청하면 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "요청한 각 크리에이터는 명확한 사유와 함께 구조화된 상태(ok, not_tracked, blocked, bad_link)를 반환합니다. YouTube, TikTok, Twitch는 약 15일치 일별 기록을 포함하며(fields: [\"all\"] 또는 fields: [\"history\"]로 가져오고 limit로 줄임), Instagram 일별 기록은 SocialBlade 로그인이 필요해 제공되지 않으며 처음부터 null로 표시됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SocialBlade 외에 어떤 소스를 지원하고 제한은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Snapchat 프로필과 스토리, X 프로필과 게시물, Pinterest 프로필, 검색, 핀, dev.to 최신 및 인기 글, Europeana 문화유산 레코드, Met 부서, NASA Image and Video Library, peertube.tv의 PeerTube 영상, MangaDex 제목을 지원합니다. 모든 도구는 공개 데이터만 반환하고 호출당 엄격한 상한을 적용하며 업스트림 오류를 명시적으로 보고합니다. MangaDex 행은 source로 MangaDex를 표기하고 manga_url을 연결합니다. 이 서버는 MangaDex와 제휴하거나 승인을 받지 않았습니다."
+          }
+        }
+      ]
+    }
+  ]
+}

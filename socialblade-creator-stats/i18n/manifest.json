@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "product": "socialblade-creator-stats",
+  "title": "SocialBlade Creator Stats",
+  "default_locale": "en",
+  "locales": [
+    "de",
+    "es",
+    "fr",
+    "pt-BR",
+    "ja",
+    "ko"
+  ],
+  "updated": "2026-12-19",
+  "canonical": {
+    "store": "MCPize",
+    "listing_url": "https://mcpize.com/mcp/socialblade-creator-stats",
+    "endpoint_url": "https://socialblade-creator-stats.mcpize.run/mcp",
+    "repo_url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "docs_url": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/socialblade-creator-stats",
+    "landing_url": "https://benthepythondev00.github.io/socialblade-mcp.html",
+    "glama_url": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats",
+    "source_live_record_updated_at": "2026-12-19T15:43:03.153461+00:00",
+    "note": "Localized copy mirrors the live MCPize listing (18 tools, Free 50/mo, Pro $9/1,111, Business $29/3,580, $0.01 USDC x402 on Base). The repo file socialblade-creator-stats/mcpize-listing.json is older and owned by open PR #13, so this pack carries its own validated fact table instead of editing that file."
+  },
+  "facts": {
+    "tool_count": 18,
+    "free_calls_per_month": 50,
+    "pro_price_usd_month": 9,
+    "pro_calls_per_month": 1111,
+    "business_price_usd_month": 29,
+    "business_calls_per_month": 3580,
+    "x402_price_usdc_per_call": 0.01,
+    "x402_network": "base",
+    "creator_stats_cap": 10,
+    "top_creators_cap": 100,
+    "record_cap": 50,
+    "default_history_days": 15,
+    "tools": [
+      "get_creator_stats",
+      "get_top_creators",
+      "get_instagram_videos",
+      "get_snapchat_profile",
+      "get_snapchat_stories",
+      "get_x_profile",
+      "get_x_post",
+      "search_pinterest",
+      "get_pinterest_pins",
+      "get_pinterest_profile",
+      "get_devto_latest_articles",
+      "get_devto_top_articles",
+      "get_devto_top_articles_by_org",
+      "search_europeana",
+      "list_metmuseum_departments",
+      "search_nasa_images",
+      "search_peertube_videos",
+      "search_mangadex_titles"
+    ]
+  },
+  "files": {
+    "store_listing": "mcpize-listing.{locale}.json",
+    "landing": "README.{locale}.md",
+    "llms": "llms.{locale}.txt",
+    "jsonld": "schema.{locale}.jsonld",
+    "hreflang": "hreflang.json"
+  },
+  "hreflang": {
+    "de": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.de.md",
+    "es": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.es.md",
+    "fr": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.fr.md",
+    "pt-BR": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.pt-BR.md",
+    "ja": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ja.md",
+    "ko": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ko.md",
+    "x-default": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/README.md"
+  }
+}

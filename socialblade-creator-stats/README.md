@@ -96,6 +96,19 @@ No. One tool call counts as 1 x402 payment ($0.01 USDC) or 1 MCPize subscription
 
 MangaDex rows credit MangaDex as `source` and link `manga_url`; the tool reads MangaDex's public API and is not affiliated with or endorsed by MangaDex.
 
+## Localized pages
+
+The English listing is the canonical source. These pages carry the same facts in German, Spanish, French, Brazilian Portuguese, Japanese and Korean, with the live MCPize listing linked on every page:
+
+- Deutsch: [Landing page](i18n/README.de.md) | [store listing payload](i18n/mcpize-listing.de.json) | [LLM summary](i18n/llms.de.txt)
+- Español: [Página de inicio](i18n/README.es.md) | [metadatos de tienda](i18n/mcpize-listing.es.json) | [resumen para LLM](i18n/llms.es.txt)
+- Français: [Page d'accueil](i18n/README.fr.md) | [métadonnées de boutique](i18n/mcpize-listing.fr.json) | [résumé pour LLM](i18n/llms.fr.txt)
+- Português (Brasil): [Landing page](i18n/README.pt-BR.md) | [metadados de loja](i18n/mcpize-listing.pt-BR.json) | [resumo para LLM](i18n/llms.pt-BR.txt)
+- 日本語: [ランディングページ](i18n/README.ja.md) | [ストア一覧メタデータ](i18n/mcpize-listing.ja.json) | [LLM 用サマリー](i18n/llms.ja.txt)
+- 한국어: [랜딩 페이지](i18n/README.ko.md) | [스토어 목록 메타데이터](i18n/mcpize-listing.ko.json) | [LLM 요약](i18n/llms.ko.txt)
+
+Structured data for each locale is in `i18n/schema.<locale>.jsonld`, the alternate URL map is in [i18n/hreflang.json](i18n/hreflang.json), and the canonical facts and validation command are in [i18n/manifest.json](i18n/manifest.json). Check the pack with `python3 scripts/socialblade_i18n.py --check`.
+
 ## Links
 
 - MCPize listing & API keys: [mcpize.com/mcp/socialblade-creator-stats](https://mcpize.com/mcp/socialblade-creator-stats)

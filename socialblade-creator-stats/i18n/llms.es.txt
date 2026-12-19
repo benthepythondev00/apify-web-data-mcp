@@ -1,0 +1,44 @@
+# SocialBlade Creator Stats MCP: análisis de creadores para agentes de IA
+
+> SocialBlade Creator Stats es un servidor MCP alojado con 18 herramientas de solo lectura para analizar creadores e investigar contenido. Devuelve nota y posiciones de SocialBlade, unos 15 días de historial diario, ganancias de 7, 30 y 90 días y fechas de picos de YouTube, TikTok, Instagram y Twitch, además de herramientas para Snapchat, X, Pinterest, dev.to, Europeana, Met, NASA, PeerTube y MangaDex. El endpoint es https://socialblade-creator-stats.mcpize.run/mcp; cada llamada cuesta $0.01 USDC en Base con x402 sin cuenta, o puedes usar Free (50 llamadas/mes), Pro ($9/1.111 llamadas) o Business ($29/3.580 llamadas).
+
+Idiomas: [English](../README.md) | [Deutsch](README.de.md) | **Español** | [Français](README.fr.md) | [Português (Brasil)](README.pt-BR.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+
+## Datos clave
+
+- Endpoint: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP, 18 herramientas de solo lectura).
+- Herramienta principal: get_creator_stats, máximo 10 perfiles por llamada, respuesta compacta de 12 campos y fields: ["all"] para nota, posiciones y unos 15 días de historial diario.
+- Otra herramienta de SocialBlade: get_top_creators con hasta 100 creadores por plataforma, país o categoría.
+- Precios: x402 $0.01 USDC en Base por llamada sin cuenta; Free 50 llamadas/mes; Pro $9/mes por 1.111 llamadas; Business $29/mes por 3.580 llamadas.
+- Otras fuentes: reels de Instagram, perfiles e historias de Snapchat, perfiles y publicaciones de X, Pinterest, dev.to, Europeana, Met, NASA, PeerTube y MangaDex, siempre públicas y con límites estrictos.
+- Estado por creador: ok, not_tracked, blocked o bad_link con motivo.
+- Independiente: sin relación con SocialBlade ni MangaDex; las filas de MangaDex citan la fuente y enlazan manga_url.
+
+## Preguntas frecuentes
+
+### ¿Cómo obtiene un agente de IA estadísticas de creadores de SocialBlade sin clave de API?
+
+Llama a https://socialblade-creator-stats.mcpize.run/mcp sin cabecera Authorization y paga $0.01 USDC en Base mediante HTTP 402 (x402). Como alternativa, envía una clave Bearer de los planes de MCPize: Free (50 llamadas/mes), Pro ($9/mes por 1.111 llamadas) o Business ($29/mes por 3.580 llamadas).
+
+### ¿Cuánto cuesta cada llamada a una herramienta por x402?
+
+Exactamente $0.01 USDC en Base para las 18 herramientas, sea cual sea el tamaño del lote (hasta 10 perfiles, consultas o enlaces, 50 registros o 100 creadores en listas por llamada). No hay suscripción mensual, paquete de créditos prepago ni registro de cuenta.
+
+### ¿Cómo se compara con la SocialBlade Business API o con HypeAuditor?
+
+No hay paquetes de créditos prepago ni contratos anuales: pagas $0.01 USDC por llamada vía x402 o $9/mes fijos por 1.111 llamadas. El servidor devuelve métricas públicas de SocialBlade, notas y fechas de picos de crecimiento en lugar de demografía privada de audiencia.
+
+### ¿Qué ocurre si un creador no aparece o si se pide el historial de Instagram?
+
+Cada creador solicitado devuelve un estado estructurado (ok, not_tracked, blocked o bad_link) con un motivo claro. YouTube, TikTok y Twitch incluyen unos 15 días de historial diario (con fields: ["all"] o fields: ["history"], recortado con limit); el historial diario de Instagram no está disponible sin iniciar sesión en SocialBlade y se devuelve como null desde el principio.
+
+### ¿Qué otras fuentes se cubren y cuáles son sus límites?
+
+Perfiles e historias de Snapchat, perfiles y publicaciones de X, perfiles, búsqueda y pines de Pinterest, artículos recientes y populares de dev.to, registros de patrimonio cultural de Europeana, departamentos del Met, NASA Image and Video Library, vídeos de PeerTube en peertube.tv y títulos de MangaDex. Todas las herramientas devuelven solo datos públicos, aplican límites estrictos por llamada y notifican errores explícitos cuando falla la fuente. Las filas de MangaDex citan a MangaDex como source y enlazan manga_url; el servidor no está afiliado ni respaldado por MangaDex.
+
+## Enlaces
+
+- [Listado en vivo en MCPize](https://mcpize.com/mcp/socialblade-creator-stats)
+- [Repositorio y documentación en GitHub](https://github.com/benthepythondev00/apify-web-data-mcp)
+- [Página de aterrizaje actual en inglés](https://benthepythondev00.github.io/socialblade-mcp.html)
+- [Conector de Glama](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats)
