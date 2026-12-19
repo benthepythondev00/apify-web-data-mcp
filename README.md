@@ -227,6 +227,16 @@ https://mcp.apify.com/?tools=benthepythondev/casa-it-scraper
 
 - [Casa.it Scraper - Italy Real Estate](https://apify.com/benthepythondev/casa-it-scraper)
 
+### Nationalize Name Scraper: Nationality by First Name
+
+Name nationality probabilities: up to 5 country codes with probability and sample count.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/nationalize-name-scraper
+```
+
+- [Nationalize Name Scraper](https://apify.com/benthepythondev/nationalize-name-scraper)
+
 ### Similarweb Traffic & GenAI Monitor
 
 Bulk Similarweb traffic per domain: visits, rank, engagement, traffic sources with GenAI share, top countries and keywords, plus a change-only monitor mode.
