@@ -728,6 +728,16 @@ https://mcp.apify.com/?tools=benthepythondev/blockchair-stats-scraper
 
 - [Blockchair Bitcoin Stats - Hashrate, Mempool, Fees & Market Cap](https://apify.com/benthepythondev/blockchair-stats-scraper)
 
+### Pracuj.pl Scraper: Poland Jobs, Salaries & Companies
+
+Pracuj.pl jobs in Poland as JSON: salary, company, location, technologies, contracts and apply URLs.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/pracuj-scraper
+```
+
+- [Pracuj.pl Scraper - Poland Jobs and Salaries](https://apify.com/benthepythondev/pracuj-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
