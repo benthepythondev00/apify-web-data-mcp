@@ -577,6 +577,16 @@ https://mcp.apify.com/?tools=benthepythondev/flathub-apps-scraper-v2
 
 - [Flathub Apps Scraper - Linux Application Catalog](https://apify.com/benthepythondev/flathub-apps-scraper-v2)
 
+### YouTube Search Results Scraper: Keywords to CSV & JSON
+
+Search YouTube by keyword, no API key: titles, links, views, channels, rank, filters as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/youtube-search-results-scraper
+```
+
+- [YouTube Search Results Scraper - Keywords to CSV, No API Key](https://apify.com/benthepythondev/youtube-search-results-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
