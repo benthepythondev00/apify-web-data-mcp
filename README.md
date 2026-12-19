@@ -758,6 +758,16 @@ https://mcp.apify.com/?tools=benthepythondev/naukri-jobs-scraper
 
 - [Naukri Jobs Scraper - India Job Postings](https://apify.com/benthepythondev/naukri-jobs-scraper)
 
+### OpenAIRE Research Scraper: Publications & Datasets
+
+Search OpenAIRE research outputs: titles, creators, dates, descriptions and access status.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/openaire-research-scraper
+```
+
+- [OpenAIRE Research Scraper - Publications and Datasets](https://apify.com/benthepythondev/openaire-research-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
