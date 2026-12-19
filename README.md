@@ -587,6 +587,16 @@ https://mcp.apify.com/?tools=benthepythondev/youtube-search-results-scraper
 
 - [YouTube Search Results Scraper - Keywords to CSV, No API Key](https://apify.com/benthepythondev/youtube-search-results-scraper)
 
+### Pinpoint Jobs Scraper: Public RSS Vacancies
+
+Public Pinpoint RSS jobs as JSON: title, department, location, compensation, description and URL.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/pinpoint-jobs-scraper
+```
+
+- [Pinpoint Jobs Scraper - Public RSS Vacancies](https://apify.com/benthepythondev/pinpoint-jobs-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
