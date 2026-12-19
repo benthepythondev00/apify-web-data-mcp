@@ -748,6 +748,16 @@ https://mcp.apify.com/?tools=benthepythondev/facebook-marketplace-scraper
 
 - [Facebook Marketplace Scraper - Exact Location, No Login](https://apify.com/benthepythondev/facebook-marketplace-scraper)
 
+### Naukri Jobs Scraper: India Job Postings & Hiring Data
+
+Naukri India jobs as JSON: title, company, location, salary, experience, skills and job URL.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/naukri-jobs-scraper
+```
+
+- [Naukri Jobs Scraper - India Job Postings](https://apify.com/benthepythondev/naukri-jobs-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
