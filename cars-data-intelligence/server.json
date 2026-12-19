@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/cars-data-intelligence",
+  "title": "Cars Data Intelligence: Vehicle Listings & Auctions",
+  "description": "Cars.com, IAAI salvage and AutoScout24 car listings as JSON. 3 tools, 50 free/mo.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "cars-data-intelligence"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/cars-data-intelligence",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cars-data-intelligence.mcpize.run/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "MCPize API key from https://mcpize.com/mcp/cars-data-intelligence, sent as 'Bearer <key>'. 3 tools. Plans: Free 50 calls/month ($0), Pro $9/916 calls, Business $29/2,954 calls.",
+          "placeholder": "Bearer <key>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/cars-data-intelligence"
+      },
+      "tools": [
+        {
+          "name": "search_cars_com_listings",
+          "description": "Search Cars.com US listings by ZIP and filters: deal rating, price history, VIN, dealer."
+        },
+        {
+          "name": "search_iaai_vehicles",
+          "description": "Search IAAI salvage auction vehicles by keyword or URL: damage, title, odometer, bids."
+        },
+        {
+          "name": "search_autoscout24_listings",
+          "description": "Read AutoScout24 European listings from search URLs: price, mileage, fuel, seller."
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 916 calls",
+        "business": "$29/month for 2,954 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/cars-data-intelligence",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/cars-data-intelligence"
+    }
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/benthepythondev00/apify-web-data-mcp/main/cars-data-intelligence/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

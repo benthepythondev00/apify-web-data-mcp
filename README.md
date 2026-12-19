@@ -772,7 +772,7 @@ Besides the scrapers, Apify's server adds four helpers to every set: read a run,
 
 ## Hosted servers
 
-Ten hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 50 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Eleven hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 50 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
@@ -844,6 +844,14 @@ https://reviews-and-travel-data.mcpize.run/mcp
 
 ```
 https://leads-company-data.mcpize.run/mcp
+```
+
+### [Cars Data Intelligence: Vehicle Listings & Auctions](https://mcpize.com/mcp/cars-data-intelligence)
+
+Cars.com, IAAI salvage and AutoScout24 car listings as JSON. 3 tools, 50 free/mo.
+
+```
+https://cars-data-intelligence.mcpize.run/mcp
 ```
 
 ### [Threads User Posts History](https://mcpize.com/mcp/threads-user-posts-history)
