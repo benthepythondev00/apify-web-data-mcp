@@ -567,6 +567,16 @@ https://mcp.apify.com/?tools=benthepythondev/trustmate-reviews-scraper
 
 - [TrustMate Reviews Scraper - Company Feedback](https://apify.com/benthepythondev/trustmate-reviews-scraper)
 
+### Flathub Apps Scraper: Linux Flatpak App IDs
+
+Flathub Linux app IDs as JSON: app_id, app_url, source and scraped_at, up to 1,000 rows per run.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/flathub-apps-scraper-v2
+```
+
+- [Flathub Apps Scraper - Linux Application Catalog](https://apify.com/benthepythondev/flathub-apps-scraper-v2)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
