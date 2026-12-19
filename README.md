@@ -770,6 +770,56 @@ https://mcp.apify.com/?tools=benthepythondev/openaire-research-scraper
 
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
+### USDA FoodData Scraper: Nutrition & Branded Foods
+
+Search USDA FoodData Central: food IDs, descriptions, brands, ingredients, categories, nutrients.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/usda-fooddata-scraper
+```
+
+- [USDA FoodData Scraper - Nutrition and Branded Foods](https://apify.com/benthepythondev/usda-fooddata-scraper)
+
+### Inmuebles24 Scraper: Mexico Real Estate Listings
+
+Inmuebles24 Mexico property listings: price, area, rooms, coordinates, agency phone.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/inmuebles24-scraper
+```
+
+- [Inmuebles24 Scraper - Mexico Real Estate](https://apify.com/benthepythondev/inmuebles24-scraper)
+
+### Arbeitnow EU Jobs Scraper: Tech & Remote Jobs
+
+Arbeitnow EU jobs as JSON: title, company, location, remote flag, tags, description and apply URL.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/eu-jobs-intelligence
+```
+
+- [🇪🇺 Arbeitnow EU Jobs Scraper - Tech & Remote Jobs](https://apify.com/benthepythondev/eu-jobs-intelligence)
+
+### CISA Cyber Advisories Scraper: Cybersecurity & ICS Advisories
+
+CISA cybersecurity advisories as JSON: title, url, description, published_at, guid and source.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/cisa-cyber-advisories-scraper
+```
+
+- [CISA Cyber Advisories Scraper](https://apify.com/benthepythondev/cisa-cyber-advisories-scraper)
+
+### Lamudi Property Scraper - Philippines Real Estate
+
+Scrape Lamudi Philippines property listings: price, beds, area, coordinates, agency phone.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
+```
+
+- [Lamudi Property Scraper - Philippines Real Estate](https://apify.com/benthepythondev/lamudi-property-scraper)
+
 ## Hosted servers
 
 Eleven hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 50 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
