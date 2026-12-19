@@ -29,6 +29,16 @@
 - SocialBlade Creator Stats: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP, 18 read-only tools). SocialBlade grade, ranks, ~15 days of daily history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram and Twitch; get_creator_stats is hard capped at 10 profiles per call. $0.01 USDC on Base per call via x402 (no account or API key), or Free 50 calls/month, Pro $9/1,111 calls, Business $29/3,580 calls. Docs: https://mcpize.com/mcp/socialblade-creator-stats
 - Cars Data Intelligence: https://cars-data-intelligence.mcpize.run/mcp (Streamable HTTP, 3 read-only tools). Cars.com US listings with deal rating, price history, VIN and flip score; IAAI salvage auction lots with damage, odometer and bids; AutoScout24 European listings. Hard cap 20 vehicles per call. Free 50 calls/month, Pro $9/916 calls, Business $29/2,954 calls. Docs: https://mcpize.com/mcp/cars-data-intelligence
 
+
+## Localized pages: SocialBlade Creator Stats
+
+- Deutsch: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.de.md | LLM: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/llms.de.txt
+- Español: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.es.md | LLM: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/llms.es.txt
+- Français: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.fr.md | LLM: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/llms.fr.txt
+- Português (Brasil): https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.pt-BR.md | LLM: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/llms.pt-BR.txt
+- 日本語: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ja.md | LLM: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/llms.ja.txt
+- 한국어: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ko.md | LLM: https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/llms.ko.txt
+
 ## Publisher
 
 - [benthepythondev on Apify](https://apify.com/benthepythondev)

@@ -1,0 +1,200 @@
+{
+  "locale": "de",
+  "language_name": "Deutsch",
+  "hreflang": "de",
+  "direction": "ltr",
+  "updated": "2026-12-19",
+  "source": "en",
+  "store_listing": {
+    "name": "SocialBlade Creator Stats: Influencer-Prüfung & Creator-Analysen",
+    "seo_title": "Influencer-Vetting MCP: SocialBlade Creator Analytics & 17 weitere Tools",
+    "seo_description": "Creator vor dem Sponsoring prüfen: SocialBlade-Note, Ränge, Follower-Verlauf und Spitzen-Daten sowie Snapchat, X, Pinterest, dev.to, Europeana, MangaDex-Titel, NASA und PeerTube. 18 Werkzeuge, Pay-per-Call per x402 ($0.01 USDC auf Base) oder Free 50/Monat.",
+    "description": "Creator-Analysen und Inhaltsrecherche für KI-Agenten: SocialBlade-Note, Ränge, etwa 15 Tage Tagesverlauf, Zuwächse über 7/30/90 Tage und Spitzen-Daten für YouTube, TikTok, Instagram und Twitch sowie Snapchat, X, Pinterest, dev.to, Europeana, MangaDex-Titel, Met, NASA und PeerTube. 18 schreibgeschützte Werkzeuge. Schlüsselfrei per x402 zu $0.01 USDC auf Base oder Free 50/Monat & Pro für $9.",
+    "tags": [
+      "socialblade",
+      "creator analytics",
+      "influencer",
+      "influencer-prüfung",
+      "influencer-marketing",
+      "sponsoring",
+      "youtube",
+      "tiktok",
+      "instagram",
+      "twitch",
+      "x402",
+      "pay-per-call",
+      "usdc",
+      "base",
+      "mcp",
+      "kreator-analyse"
+    ],
+    "long_description": "SocialBlade Creator Stats stellt KI-Agenten 18 schreibgeschützte Werkzeuge für Creator-Analysen und Inhaltsrecherche bereit. Das Hauptwerkzeug `get_creator_stats` liefert standardmäßig einen kompakten Datensatz mit 12 Feldern für bis zu 10 Creator auf YouTube, TikTok, Instagram oder Twitch: Status, Identität, Reichweite, Zuwächse über 7 und 30 Tage sowie Spitzen-Daten. Mit `fields: [\"all\"]` kommt der vollständige Datensatz mit SocialBlade-Note, Rängen, Summen und etwa 15 Tagen Tagesverlauf; `limit` (1 bis 90, Standard 15) kürzt Listenfelder wie den Tagesverlauf. Der Aufruf ist schlüsselfrei per x402 Pay-per-Call zu $0.01 USDC auf Base möglich (ohne Konto oder API-Schlüssel) oder über die Abos Free (50 Aufrufe/Monat), Pro ($9/1.111) und Business ($29/3.580). Pro Aufruf sind höchstens 10 Profile erlaubt.\n\n**Beispielausgabe als kompaktes JSON** (`get_creator_stats`, `profiles: [\"@mkbhd\"]`, echter Aufruf über https://socialblade-creator-stats.mcpize.run/mcp)\n\n```json\n[\n  {\n    \"input\": \"@mkbhd\",\n    \"status\": \"ok\",\n    \"reason\": null,\n    \"platform\": \"youtube\",\n    \"username\": \"mkbhd\",\n    \"display_name\": \"Marques Brownlee\",\n    \"profile_url\": \"https://socialblade.com/youtube/handle/mkbhd\",\n    \"audience_count\": 21500000,\n    \"audience_gain_7d\": 0,\n    \"audience_gain_30d\": null,\n    \"audience_spike_dates\": [],\n    \"spike_summary\": \"views: 1 day with gains over 3x the median: 2026-11-25\"\n  }\n]\n```\n\nMit `include_history=false` werden nur Profil-Summen, Note und Ränge geladen, ohne Tagesverlauf. `fields: [\"all\"]` oder einzelne Schlüssel wie `[\"subscribers\", \"views\", \"grade\", \"sb_rank\", \"history\"]` liefern den vollständigen Datensatz.\n\n**Strukturierte Statuszeilen und Abdeckung**\n\n- Jeder angefragte Creator liefert eine Zeile in der Reihenfolge der Eingabe mit `status` und `reason`: `ok`, `not_tracked` (kein öffentliches SocialBlade-Profil, häufig bei kleinen Creator), `blocked` (kurzzeitige Cloudflare- oder Zeitüberschreitungs-Sperre, später erneut versuchen) oder `bad_link` (ungültige URL oder Handle). Wenn kein Creator erfolgreich ist, gibt das Werkzeug einen ausdrücklichen `ToolError` mit allen Eingaben und Gründen zurück statt einer leeren Liste.\n- **Grenzen der Abdeckung:** YouTube, TikTok und Twitch enthalten etwa 15 Tage Tagesverlauf (was SocialBlade ohne Anmeldung zeigt, daher sind 30- und 90-Tage-Zuwächse oft `null`). Instagram liefert aktuelle Zahlen und Engagement-Rate ohne Tagesverlauf, weil SocialBlade für den Instagram-Verlauf eine Anmeldung verlangt. Snapchat-, X- und Pinterest-Daten stammen nur aus öffentlichen Seiten; private oder fehlende Konten ergeben keine Zeile.\n\n**Sinnvolle Fragen**\n\n- \"Ist das Follower-Wachstum von @creator stabil, oder gab es Sprünge an Tagen ohne neues Video?\"\n- \"Vergleiche diese 5 TikTok-Creator nach 7-Tage-Zuwachs und SocialBlade-Note, bevor wir einen für die Kampagne wählen.\"\n- \"Hole die letzten X-Beiträge und Snapchat-Story-Links dieses Creators und prüfe danach seine Pinterest-Follower.\"\n- \"Finde diese Woche die besten dev.to-Artikel über KI-Agenten und die passenden NASA-Medien.\"\n- \"Liste die Met-Abteilungen auf und suche bei Europeana nach Monet-Datensätzen.\"\n\n**Die 18 Werkzeuge ($0.01 USDC auf Base per x402 oder 1 MCPize-Abo-Aufruf pro Werkzeug)**\n\n- `get_creator_stats`: kompakter Standard mit 12 Feldern (Reichweite, 7- und 30-Tage-Zuwachs, Spitzen-Daten) für 1 bis 10 Links oder Handles pro Aufruf (`@mkbhd`, `khaby.lame`, YouTube-Kanal-ID); `fields=[\"all\"]` liefert den vollständigen Datensatz (Note, Ränge, Aufrufe, etwa 15 Tage Tagesverlauf), `limit` (1 bis 90, Standard 15) kürzt Listenfelder wie den Verlauf, `include_history=false` überspringt den Verlauf. Harte Grenze: 10 Profile pro Aufruf, 10 bis 40 s.\n- `get_top_creators`: SocialBlade-Ranglisten nach Plattform, YouTube-Land oder YouTube-Kategorie. Harte Grenze: 100 Creator pro Aufruf über `limit`, 10 bis 40 s.\n- `get_instagram_videos`: direkte MP4-Links, Likes, Kommentare und Bildunterschrift öffentlicher Instagram-Reels und Videobeiträge. Harte Grenze: 10 Links pro Aufruf, 3 bis 15 s.\n- `get_snapchat_profile`: öffentliche Snapchat-Creator-Profile mit Abonnentenzahl, Bio, Website, Kategorie, Snapcode, Highlight-Anzahl und verwandten Konten. Harte Grenze: 10 Profile pro Aufruf, 5 bis 40 s.\n- `get_snapchat_stories`: aktive öffentliche Stories und kuratierte Highlights mit Medien-URLs, Veröffentlichungszeit und Creator-Angaben. Harte Grenze: 10 Profile und 50 Snaps pro Profil, 5 bis 40 s.\n- `get_x_profile`: X-Profile (Twitter) ohne Anmeldung, mit Followern, Bio, Verifizierung und den neuesten Beiträgen für Besucher. Harte Grenze: 10 Profile pro Aufruf, 5 bis 45 s.\n- `get_x_post`: X-Beiträge per Link oder ID mit Text, Kennzahlen, Medien, Hashtags und Autor. Harte Grenze: 10 Beiträge pro Aufruf, 3 bis 30 s.\n- `search_pinterest`: sortierte Pinterest-Keyword-Suchergebnisse mit Bildern, Ziel-Links, Saves und Followern der Creator. Harte Grenze: 10 Abfragen und 50 Pins pro Abfrage, 5 bis 60 s.\n- `get_pinterest_pins`: Pins aus Boards, Profilen, Pin-Links oder Suchen, optional mit Kommentar- und Share-Zahlen. Harte Grenze: 10 Abfragen und 10 Links pro Aufruf, 50 Pins pro Ziel, 5 bis 60 s.\n- `get_pinterest_profile`: öffentliche Pinterest-Profile mit Followern, Following, Pins, Boards, Bio und Verifizierung. Harte Grenze: 10 Profile pro Aufruf, 3 bis 30 s.\n- `get_devto_latest_articles`: neueste dev.to-Artikel mit Autor, Titel, Tags, URL und Veröffentlichungszeit. Harte Grenze: 50 Artikel pro Aufruf, 2 bis 10 s.\n- `get_devto_top_articles`: beliebte dev.to-Artikel der letzten 7 Tage mit Tag-Liste und Titelbild. Harte Grenze: 50 Artikel pro Aufruf, 2 bis 10 s.\n- `get_devto_top_articles_by_org`: beliebte dev.to-Artikel der letzten 7 Tage mit Name und Slug der Autoren-Organisation. Harte Grenze: 50 Artikel pro Aufruf, 2 bis 10 s.\n- `search_europeana`: Europeana-Suchtreffer zum Kulturerbe mit Titel, Typ, Land, Jahr, Rechten und Anbieter-Link. Harte Grenze: 50 Datensätze pro Aufruf, 2 bis 15 s.\n- `list_metmuseum_departments`: Abteilungen und Abteilungs-IDs des Metropolitan Museum of Art. Harte Grenze: 50 Abteilungen pro Aufruf, 2 bis 10 s.\n- `search_nasa_images`: Einträge der NASA Image and Video Library mit Titel, Beschreibung, NASA-ID, Medientyp und Asset-Links. Harte Grenze: 50 Einträge pro Aufruf, 2 bis 15 s.\n- `search_peertube_videos`: föderierte PeerTube-Videosuche auf peertube.tv mit Kanal, Konto, Dauer, Aufrufen und Engagement. Harte Grenze: 50 Videos pro Aufruf, 2 bis 15 s.\n- `search_mangadex_titles`: MangaDex-Titelsuche mit `manga_id`, lokalisiertem `title` und `alternative_titles`, Beschreibung, Status, Jahr, Altersfreigabe, Tags, Daten und `manga_url`. Titel ohne englischen Namen fallen auf `ja-ro` zurück; eine Suche ohne Treffer liefert einen Fehler. Harte Grenze: 50 Titel pro Aufruf, 2 bis 10 s.\n\n**Preis pro Aufruf und harte Grenzen**\n\n| Plan | Kontingent und Preis |\n|---|---|\n| x402 Pay-per-Call | Kein Konto; $0.01 USDC auf Base pro Aufruf |\n| Free | 50 Aufrufe/Monat ($0) |\n| Pro | 1.111 Aufrufe/Monat ($9/Monat, $0,0081/Aufruf) |\n| Business | 3.580 Aufrufe/Monat ($29/Monat, $0,0081/Aufruf) |\n\nEin Werkzeugaufruf zählt als 1 x402-Zahlung ($0.01 USDC auf Base per HTTP 402) oder als 1 MCPize-Abo-Aufruf, unabhängig von der Batch-Größe: 10 Creator in `get_creator_stats` verbrauchen also 1 Aufruf. Obergrenzen pro Aufruf, 512 MB Speicher und 120 s Timeout sind im Code gesetzt, damit Agenten Ihr Kontingent nicht aufbrauchen. Alle Werkzeuge laufen auf unseren eigenen Apify-Actors; auf Ihrer Seite sind weder Plattform-Login noch Cookie oder API-Schlüssel nötig.\n\n**Wie es im Vergleich abschneidet**\n\nYouTube Research startet bei $19/Monat für 10.000 Aufrufe und nennt keine historischen Abonnenten-Kurven und keine offiziellen Like-Zahlen. Social Scrapers startet bei $19/Monat für 2.000 Aufrufe und liest nur Instagram, YouTube und TikTok. Instagram Profile Data API kostet $7/Monat für 1.000 Aufrufe und deckt nur Instagram ab. x-trend-intelligence-mcp startet bei $29/Monat für 1.000 Aufrufe und ist auf X beschränkt. Dieser Server startet bei $0 für 50 Aufrufe/Monat und $9/Monat für 1.111 Aufrufe und liefert an einem Ort SocialBlade-Note, Ränge, etwa 15 Tage Tagesverlauf und Spitzen-Daten für YouTube, TikTok, Instagram und Twitch, dazu Snapchat, X, Pinterest, dev.to, MangaDex-Titel und weitere Recherche-Werkzeuge. Für längere Verläufe über mehrere Monate fragen Sie bitte einen eigenen Verlaufsjob an.\n\n**Häufige Fragen**\n\n**Wie ruft ein KI-Agent SocialBlade-Creator-Daten ohne API-Schlüssel ab?** Er ruft https://socialblade-creator-stats.mcpize.run/mcp ohne Authorization-Header auf und bezahlt $0.01 USDC auf Base per HTTP 402 (x402). Alternativ sendet er einen Bearer-Schlüssel aus den MCPize-Tarifen Free (50 Aufrufe/Monat), Pro ($9/Monat für 1.111 Aufrufe) oder Business ($29/Monat für 3.580 Aufrufe).\n\n**Wie viel kostet ein x402-Werkzeugaufruf?** Genau $0.01 USDC auf Base für alle 18 Werkzeuge, unabhängig von der Batch-Größe (bis zu 10 Profile, Abfragen oder Links, 50 Datensätze oder 100 Creator in Ranglisten pro Aufruf). Es gibt kein Monatsabo, kein Prepaid-Kreditpaket und keine Kontoregistrierung.\n\n**Wie schlägt sich das im Vergleich zur SocialBlade Business API oder zu HypeAuditor?** Es gibt keine Prepaid-Kreditpakete und keine Jahresverträge: Sie zahlen $0.01 USDC pro Aufruf per x402 oder $9/Monat pauschal für 1.111 Aufrufe. Der Server liefert öffentliche SocialBlade-Kennzahlen, Noten und Wachstums-Spitzen statt privater Zielgruppendemografie.\n\n**Was passiert, wenn ein Creator nicht erfasst ist oder ein Instagram-Verlauf angefragt wird?** Jeder angefragte Creator liefert einen strukturierten Status (ok, not_tracked, blocked oder bad_link) mit einer klaren Begründung. YouTube, TikTok und Twitch enthalten etwa 15 Tage Tagesverlauf (mit fields: [\"all\"] oder fields: [\"history\"], gekürzt über limit); der Instagram-Verlauf ist ohne SocialBlade-Anmeldung nicht verfügbar und wird vorab als null gekennzeichnet.\n\n**Welche Quellen kommen neben SocialBlade hinzu und wo liegen deren Grenzen?** Snapchat-Profile und -Stories, X-Profile und -Beiträge, Pinterest-Profile, -Suche und -Pins, die neuesten und beliebtesten dev.to-Artikel, Europeana-Kulturerbe-Datensätze, Met-Abteilungen, NASA Image and Video Library, PeerTube-Videos auf peertube.tv und MangaDex-Titel. Alle Werkzeuge liefern nur öffentliche Daten, begrenzen Ergebnisse pro Aufruf hart und melden Upstream-Fehler ausdrücklich. MangaDex-Zeilen nennen MangaDex als source und verlinken manga_url; der Server ist nicht mit MangaDex verbunden.\n\n**Weitere Server von Ben**\n\n- [Reddit: Beiträge, Suche, Kommentare und Verlauf](https://mcpize.com/mcp/reddit-posts-search-comments): aktuelle und neuere Reddit-Beiträge und -Kommentare mit genauen Datumsbereichen und Archivverlauf.\n- [Reddit Archive: Historische Beiträge und Kommentare](https://mcpize.com/mcp/reddit-archive-history): Reddit-Verlauf nach UTC-Datumsfenster bis 2008 für RAG-Korpora und Backfills.\n- [Ad Library Intelligence](https://mcpize.com/mcp/ad-library-intelligence): Wettbewerbsanzeigen aus Meta Ads, Google Ads Transparency und LinkedIn Ad Library sowie ads.txt-Anbieter.\n- [Business Data: Offene Daten, Krypto und Startups](https://mcpize.com/mcp/business-open-data-crypto): offene Behördendaten, Krypto-Kurse, Bitcoin-Statistiken, FX-Kurse und neue Startups.\n- [Jobs Data Intelligence](https://mcpize.com/mcp/jobs-data-intelligence): aktuelle Stellenanzeigen von 18 Jobbörsen und Bewerbermanagement-Systemen.\n\n**Geprüfter Connector und Werkzeugprüfung**\n\nWerkzeugdefinitionen, 24-Stunden-Verfügbarkeit und TDQS-Wert auf [Glama MCP Connectors](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats)."
+  },
+  "landing": {
+    "title": "SocialBlade Creator Stats MCP",
+    "headline": "Creator-Daten von SocialBlade für Sponsoring-Checks und KI-Agenten",
+    "subheadline": "18 schreibgeschützte MCP-Werkzeuge für SocialBlade-Noten, Ränge, Tagesverlauf und Spitzen-Daten. Schlüsselfrei per x402 zu $0.01 USDC auf Base oder mit Free-, Pro- und Business-Abo.",
+    "summary": "SocialBlade Creator Stats ist ein gehosteter MCP-Server für KI-Agenten in Claude, Cursor, ChatGPT und anderen MCP-Clients. Er liefert öffentliche SocialBlade-Statistiken zu YouTube, TikTok, Instagram und Twitch, darunter Note, Ränge, etwa 15 Tage Tagesverlauf, Zuwächse über 7, 30 und 90 Tage und Spitzen-Daten, dazu Werkzeuge für Snapchat, X, Pinterest, dev.to, Europeana, das Met, NASA, PeerTube und MangaDex. Ein Aufruf kostet $0.01 USDC auf Base per x402 ohne Konto, oder Sie nutzen Free mit 50 Aufrufen/Monat, Pro für $9/Monat mit 1.111 Aufrufen oder Business für $29/Monat mit 3.580 Aufrufen.",
+    "audience": "Gedacht für Sponsoring- und Influencer-Marketing-Teams, Agenturen, Analysten im Creator-Business und Entwickler, die KI-Agenten mit belastbaren Creator-Daten verbinden. Ebenso für Teams, die vor einer Kooperation die öffentliche Entwicklung eines Kanals prüfen wollen.",
+    "benefits": [
+      {
+        "title": "Kompakte Standardantwort",
+        "text": "get_creator_stats liefert 12 Felder mit Status, Reichweite, 7- und 30-Tage-Zuwachs und Spitzen-Daten, damit der Kontext in Agenten klein bleibt."
+      },
+      {
+        "title": "Vollständige Datensätze auf Wunsch",
+        "text": "fields: [\"all\"] ergänzt Note, Ränge, Summen und rund 15 Tage Tagesverlauf; limit und include_history=false steuern die Größe."
+      },
+      {
+        "title": "Klare Statuszeilen",
+        "text": "Jeder Creator wird mit ok, not_tracked, blocked oder bad_link plus Begründung zurückgegeben, statt stillschweigend zu fehlen."
+      },
+      {
+        "title": "18 Werkzeuge an einem Endpunkt",
+        "text": "SocialBlade, Instagram, Snapchat, X, Pinterest, dev.to, Europeana, Met, NASA, PeerTube und MangaDex über einen Streamable-HTTP-Endpunkt."
+      },
+      {
+        "title": "Schlüsselfrei oder per Abo",
+        "text": "x402 Pay-per-Call zu $0.01 USDC auf Base ohne Konto oder API-Schlüssel, alternativ Free 50/Monat, Pro $9/1.111 und Business $29/3.580."
+      },
+      {
+        "title": "Harte Grenzen und ehrliche Fehler",
+        "text": "Pro Aufruf gelten feste Obergrenzen (10 Profile, 100 Creator, 50 Datensätze), und Upstream-Fehler werden ausdrücklich gemeldet."
+      }
+    ],
+    "use_cases": [
+      "Creator vor einer Sponsoring-Entscheidung prüfen: Note, Ränge, Zuwächse und Spitzen-Daten vergleichen.",
+      "Mehrere TikTok-, YouTube- oder Instagram-Konten pro Kampagne in einem Aufruf gegenüberstellen.",
+      "Bis zu 100 Creator aus SocialBlade-Top-Listen nach Land oder Kategorie abrufen.",
+      "Letzte X-Beiträge, Snapchat-Stories und Pinterest-Profile eines Creators für ein Dossier sammeln.",
+      "Inhaltsrecherche zu dev.to, Europeana, Met, NASA, PeerTube und MangaDex im selben Agenten-Workflow."
+    ],
+    "tools_intro": "Der Server umfasst 18 schreibgeschützte Werkzeuge: get_creator_stats und get_top_creators für SocialBlade, get_instagram_videos für Instagram, get_snapchat_profile und get_snapchat_stories für Snapchat, get_x_profile und get_x_post für X, search_pinterest, get_pinterest_pins und get_pinterest_profile für Pinterest, get_devto_latest_articles, get_devto_top_articles und get_devto_top_articles_by_org für dev.to, search_europeana, list_metmuseum_departments, search_nasa_images, search_peertube_videos und search_mangadex_titles. Harte Grenzen: 10 Profile, Links, Abfragen oder Beiträge pro Aufruf, 100 Creator bei get_top_creators und 50 Datensätze, Artikel, Videos oder Titel bei den Recherche-Werkzeugen.",
+    "pricing_intro": "Vier Wege zur Nutzung: schlüsselfrei per x402, kostenloser Tarif oder zwei Abos. Alle Preise gelten ohne Einrichtungsgebühr; ein Aufruf zählt unabhängig von der Batch-Größe.",
+    "pricing": [
+      {
+        "id": "x402",
+        "name": "x402 Pay-per-Call",
+        "price": "$0.01 USDC",
+        "quota": "1 Aufruf, ohne Konto oder API-Schlüssel",
+        "note": "Zahlung auf Base per HTTP 402; gilt für alle 18 Werkzeuge."
+      },
+      {
+        "id": "free",
+        "name": "Free",
+        "price": "$0",
+        "quota": "50 Aufrufe pro Monat",
+        "note": "Kostenloser Einstieg für Tests und kleine Prüfungen."
+      },
+      {
+        "id": "pro",
+        "name": "Pro",
+        "price": "$9/Monat",
+        "quota": "1.111 Aufrufe pro Monat ($0,0081 pro Aufruf)",
+        "note": "Für regelmäßige Creator-Prüfungen und Agenten-Workflows."
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "price": "$29/Monat",
+        "quota": "3.580 Aufrufe pro Monat ($0,0081 pro Aufruf)",
+        "note": "Für höhere Volumen über viele Kampagnen."
+      }
+    ],
+    "install_intro": "Der Server spricht Streamable HTTP über einen einzigen Endpunkt. Sie zahlen ohne Konto per x402 oder senden einen MCPize-Schlüssel als Bearer-Token.",
+    "install_steps": [
+      "Endpoint notieren: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP).",
+      "Variante wählen: ohne Authorization-Header antwortet der Server mit HTTP 402 und dem x402-Preis von $0.01 USDC auf Base; mit Abo einen Schlüssel auf https://mcpize.com/mcp/socialblade-creator-stats holen und Authorization: Bearer YOUR_MCPIZE_KEY senden.",
+      "Server im MCP-Client eintragen, zum Beispiel in mcp.json mit der Konfiguration unten.",
+      "Werkzeuge prüfen und aufrufen: tools/list zeigt alle 18 Werkzeuge; tools/call mit get_creator_stats und profiles: [\"@mkbhd\"] liefert den Standarddatensatz. Mit fields: [\"all\"], limit und include_history=false steuern Sie Umfang und Kontextgröße."
+    ],
+    "faq": [
+      {
+        "question": "Wie ruft ein KI-Agent SocialBlade-Creator-Daten ohne API-Schlüssel ab?",
+        "answer": "Er ruft https://socialblade-creator-stats.mcpize.run/mcp ohne Authorization-Header auf und bezahlt $0.01 USDC auf Base per HTTP 402 (x402). Alternativ sendet er einen Bearer-Schlüssel aus den MCPize-Tarifen Free (50 Aufrufe/Monat), Pro ($9/Monat für 1.111 Aufrufe) oder Business ($29/Monat für 3.580 Aufrufe)."
+      },
+      {
+        "question": "Wie viel kostet ein x402-Werkzeugaufruf?",
+        "answer": "Genau $0.01 USDC auf Base für alle 18 Werkzeuge, unabhängig von der Batch-Größe (bis zu 10 Profile, Abfragen oder Links, 50 Datensätze oder 100 Creator in Ranglisten pro Aufruf). Es gibt kein Monatsabo, kein Prepaid-Kreditpaket und keine Kontoregistrierung."
+      },
+      {
+        "question": "Wie schlägt sich das im Vergleich zur SocialBlade Business API oder zu HypeAuditor?",
+        "answer": "Es gibt keine Prepaid-Kreditpakete und keine Jahresverträge: Sie zahlen $0.01 USDC pro Aufruf per x402 oder $9/Monat pauschal für 1.111 Aufrufe. Der Server liefert öffentliche SocialBlade-Kennzahlen, Noten und Wachstums-Spitzen statt privater Zielgruppendemografie."
+      },
+      {
+        "question": "Was passiert, wenn ein Creator nicht erfasst ist oder ein Instagram-Verlauf angefragt wird?",
+        "answer": "Jeder angefragte Creator liefert einen strukturierten Status (ok, not_tracked, blocked oder bad_link) mit einer klaren Begründung. YouTube, TikTok und Twitch enthalten etwa 15 Tage Tagesverlauf (mit fields: [\"all\"] oder fields: [\"history\"], gekürzt über limit); der Instagram-Verlauf ist ohne SocialBlade-Anmeldung nicht verfügbar und wird vorab als null gekennzeichnet."
+      },
+      {
+        "question": "Welche Quellen kommen neben SocialBlade hinzu und wo liegen deren Grenzen?",
+        "answer": "Snapchat-Profile und -Stories, X-Profile und -Beiträge, Pinterest-Profile, -Suche und -Pins, die neuesten und beliebtesten dev.to-Artikel, Europeana-Kulturerbe-Datensätze, Met-Abteilungen, NASA Image and Video Library, PeerTube-Videos auf peertube.tv und MangaDex-Titel. Alle Werkzeuge liefern nur öffentliche Daten, begrenzen Ergebnisse pro Aufruf hart und melden Upstream-Fehler ausdrücklich. MangaDex-Zeilen nennen MangaDex als source und verlinken manga_url; der Server ist nicht mit MangaDex verbunden."
+      }
+    ],
+    "links": [
+      {
+        "label": "Live-Listing auf MCPize",
+        "url": "https://mcpize.com/mcp/socialblade-creator-stats"
+      },
+      {
+        "label": "Endpunkt (Streamable HTTP)",
+        "url": "https://socialblade-creator-stats.mcpize.run/mcp"
+      },
+      {
+        "label": "GitHub-Repository und Dokumentation",
+        "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+      },
+      {
+        "label": "Bestehende englische Landingpage",
+        "url": "https://benthepythondev00.github.io/socialblade-mcp.html"
+      },
+      {
+        "label": "Glama-Connector",
+        "url": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats"
+      }
+    ],
+    "attribution": "SocialBlade Creator Stats wird von benthepythondev betrieben und ist nicht mit SocialBlade oder MangaDex verbunden. Live-Bezug und Schlüssel liegen auf dem [MCPize-Listing](https://mcpize.com/mcp/socialblade-creator-stats).",
+    "sections": {
+      "nav_label": "Sprachen",
+      "audience": "Für wen es gedacht ist",
+      "benefits": "Was Sie bekommen",
+      "use_cases": "Typische Anwendungsfälle",
+      "tools": "Die 18 Werkzeuge",
+      "pricing": "Preise",
+      "install": "Einrichtung",
+      "faq": "Häufige Fragen",
+      "links": "Links",
+      "facts": "Kurzfakten"
+    }
+  },
+  "llms": {
+    "title": "SocialBlade Creator Stats MCP: Creator-Analysen für KI-Agenten",
+    "summary": "SocialBlade Creator Stats ist ein gehosteter MCP-Server mit 18 schreibgeschützten Werkzeugen für Creator-Analysen und Inhaltsrecherche. Er liefert SocialBlade-Noten, Ränge, etwa 15 Tage Tagesverlauf, Zuwächse über 7, 30 und 90 Tage und Spitzen-Daten für YouTube, TikTok, Instagram und Twitch sowie Werkzeuge für Snapchat, X, Pinterest, dev.to, Europeana, Met, NASA, PeerTube und MangaDex. Der Endpunkt ist https://socialblade-creator-stats.mcpize.run/mcp; ein Aufruf kostet $0.01 USDC auf Base per x402 ohne Konto, oder Sie nutzen Free (50 Aufrufe/Monat), Pro ($9/1.111 Aufrufe) oder Business ($29/3.580 Aufrufe).",
+    "facts": [
+      "Endpunkt: https://socialblade-creator-stats.mcpize.run/mcp (Streamable HTTP, 18 schreibgeschützte Werkzeuge).",
+      "Hauptwerkzeug: get_creator_stats, höchstens 10 Profile pro Aufruf, Standard kompakt mit 12 Feldern, fields: [\"all\"] für Note, Ränge und etwa 15 Tage Tagesverlauf.",
+      "Weiteres SocialBlade-Werkzeug: get_top_creators mit bis zu 100 Creator nach Plattform, Land oder Kategorie.",
+      "Preise: x402 $0.01 USDC auf Base pro Aufruf ohne Konto; Free 50 Aufrufe/Monat; Pro $9/Monat für 1.111 Aufrufe; Business $29/Monat für 3.580 Aufrufe.",
+      "Weitere Quellen: Instagram-Reels, Snapchat-Profile und -Stories, X-Profile und -Beiträge, Pinterest, dev.to, Europeana, Met, NASA, PeerTube und MangaDex, jeweils öffentlich und mit harten Obergrenzen.",
+      "Status pro Creator: ok, not_tracked, blocked oder bad_link mit Begründung.",
+      "Unabhängig: keine Verbindung zu SocialBlade oder MangaDex; MangaDex-Zeilen nennen die Quelle und verlinken manga_url."
+    ],
+    "links": [
+      {
+        "label": "Live-Listing auf MCPize",
+        "url": "https://mcpize.com/mcp/socialblade-creator-stats"
+      },
+      {
+        "label": "GitHub-Repository und Dokumentation",
+        "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+      },
+      {
+        "label": "Bestehende englische Landingpage",
+        "url": "https://benthepythondev00.github.io/socialblade-mcp.html"
+      },
+      {
+        "label": "Glama-Connector",
+        "url": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats"
+      }
+    ]
+  }
+}

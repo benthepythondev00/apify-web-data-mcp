@@ -1,0 +1,33 @@
+{
+  "default_locale": "en",
+  "alternates": [
+    {
+      "hreflang": "de",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.de.md"
+    },
+    {
+      "hreflang": "es",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.es.md"
+    },
+    {
+      "hreflang": "fr",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.fr.md"
+    },
+    {
+      "hreflang": "pt-BR",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.pt-BR.md"
+    },
+    {
+      "hreflang": "ja",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ja.md"
+    },
+    {
+      "hreflang": "ko",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/i18n/README.ko.md"
+    },
+    {
+      "hreflang": "x-default",
+      "href": "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/socialblade-creator-stats/README.md"
+    }
+  ]
+}
