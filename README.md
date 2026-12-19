@@ -597,6 +597,16 @@ https://mcp.apify.com/?tools=benthepythondev/pinpoint-jobs-scraper
 
 - [Pinpoint Jobs Scraper - Public RSS Vacancies](https://apify.com/benthepythondev/pinpoint-jobs-scraper)
 
+### Swiss Transport Scraper: Station Names, IDs & Coordinates
+
+Search Swiss public-transport stations by name: station IDs, names, coordinates and mode icons.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/swiss-transport-scraper
+```
+
+- [Swiss Transport Scraper - Stations and Locations](https://apify.com/benthepythondev/swiss-transport-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
