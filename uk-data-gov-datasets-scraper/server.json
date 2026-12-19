@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/uk-data-gov-datasets-scraper",
+  "title": "UK Data.gov Datasets Scraper: Government Open Data Catalog",
+  "description": "Search data.gov.uk datasets as JSON: titles, publishers, licenses, dates, tags, resources.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=benthepythondev/uk-data-gov-datasets-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

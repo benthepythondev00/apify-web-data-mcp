@@ -647,6 +647,26 @@ https://mcp.apify.com/?tools=benthepythondev/immobilienscout24-scraper
 
 - [ImmoScout24 Scraper - German Real Estate](https://apify.com/benthepythondev/immobilienscout24-scraper)
 
+### UK Data.gov Datasets Scraper: Government Open Data Catalog
+
+Search data.gov.uk datasets as JSON: titles, publishers, licenses, dates, tags, resources.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/uk-data-gov-datasets-scraper
+```
+
+- [UK Data.gov Datasets Scraper - Open Data Catalog](https://apify.com/benthepythondev/uk-data-gov-datasets-scraper)
+
+### FEC Candidates Scraper: US Election Records & Committees
+
+Search FEC candidates by name: IDs, party, office, state, district, election years, committees.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/fec-candidates-scraper
+```
+
+- [FEC Candidates Scraper - US Election Records](https://apify.com/benthepythondev/fec-candidates-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
