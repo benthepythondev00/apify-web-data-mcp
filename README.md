@@ -627,6 +627,16 @@ https://mcp.apify.com/?tools=benthepythondev/free-dictionary-scraper
 
 - [Free Dictionary Scraper](https://apify.com/benthepythondev/free-dictionary-scraper)
 
+### arXiv Scraper: Scientific Papers, Abstracts & PDF Links
+
+Search arXiv papers: titles, authors, abstracts, categories, DOI, dates and PDF links.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/arxiv-scraper
+```
+
+- [🔬 arXiv Scraper - Scientific Papers, Abstracts & PDFs](https://apify.com/benthepythondev/arxiv-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
