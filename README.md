@@ -637,6 +637,16 @@ https://mcp.apify.com/?tools=benthepythondev/arxiv-scraper
 
 - [🔬 arXiv Scraper - Scientific Papers, Abstracts & PDFs](https://apify.com/benthepythondev/arxiv-scraper)
 
+### ImmoScout24 Scraper: German Real Estate Listings & Agent Contacts
+
+ImmoScout24 Germany listings as JSON: price, area, rooms, address, GPS and optional agent phone.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/immobilienscout24-scraper
+```
+
+- [ImmoScout24 Scraper - German Real Estate](https://apify.com/benthepythondev/immobilienscout24-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
