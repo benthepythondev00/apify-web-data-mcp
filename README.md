@@ -776,7 +776,7 @@ Eleven hosted servers run on our side behind [MCPize](https://mcpize.com), which
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
-SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok, Instagram and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates across 19 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
+SocialBlade stats: get_creator_stats, get_top_creators, 10 profiles/call, $0.01 x402; Free 50/mo. YouTube, TikTok, Instagram and Twitch creator grade, ranks, ~15-day daily history, 7/30/90-day gains and spike dates across 18 read-only tools. Pro $9/1,111 calls, Business $29/3,580 calls, or keyless x402 pay-per-call at $0.01 USDC on Base per call (no account or API key). Docs: https://mcpize.com/mcp/socialblade-creator-stats
 
 ```
 https://socialblade-creator-stats.mcpize.run/mcp
@@ -792,7 +792,7 @@ https://ad-library-intelligence.mcpize.run/mcp
 
 ### [Business Data: Open Data, Crypto & Startups](https://mcpize.com/mcp/business-open-data-crypto)
 
-Crypto prices, Bitcoin stats, FX, gov open data & startups. 19 tools, $0.01 x402 or Free 100/mo.
+Crypto, Bitcoin, FX, open data, startups & SourceForge software. 19 tools, $0.01 x402.
 
 ```
 https://business-open-data-crypto.mcpize.run/mcp

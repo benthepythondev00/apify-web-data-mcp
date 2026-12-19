@@ -2,7 +2,7 @@
 
 [![Business Data MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto)
 
-Business Data: Open Data, Crypto & Startups MCP is a hosted Streamable HTTP server with 19 read-only tools covering live crypto tickers, Crypto Fear & Greed Index, Bitcoin network and chain statistics, Bank of Canada FX series, government open-data portals (ArcGIS Hub, Australia, Argentina, Austin, Buffalo, Berlin, Brussels), and startup directories (BetaList, BetaPage). No external API keys or logins required. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 100 calls/month, Pro $9/1,000, Business $29/5,000).
+Business Data: Open Data, Crypto & Startups MCP is a hosted Streamable HTTP server with 19 read-only tools covering live crypto tickers, Crypto Fear & Greed Index, Bitcoin network and chain statistics, Bank of Canada FX series, government open-data portals (ArcGIS Hub, Australia, Austin, Buffalo, Berlin, Brussels), startup directories (BetaList, BetaPage) and SourceForge software directory listings. No external API keys or logins required. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 50 calls/month, Pro $9/1,234, Business $29/3,977).
 
 ## Remote endpoint & authentication
 
@@ -25,7 +25,7 @@ Business Data: Open Data, Crypto & Startups MCP is a hosted Streamable HTTP serv
 
 ## Runnable Streamable HTTP client
 
-Call `get_crypto_fear_greed_now` directly with an MCPize Bearer key (Free 100 calls/month, Pro $9/1,000, Business $29/5,000):
+Call `get_crypto_fear_greed_now` directly with an MCPize Bearer key (Free 50 calls/month, Pro $9/1,234, Business $29/3,977):
 
 ```ts
 const res = await fetch("https://business-open-data-crypto.mcpize.run/mcp", {
@@ -76,7 +76,7 @@ Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-
 
 ## Tools & per-tool cost
 
-Every tool below costs **$0.01 USDC on Base via x402** or 1 MCPize call (Free 100/mo, Pro $9/1,000, Business $29/5,000).
+Every tool below costs **$0.01 USDC on Base via x402** or 1 MCPize call (Free 50/mo, Pro $9/1,234, Business $29/3,977).
 
 | Tool | Category | What it returns |
 |---|---|---|
@@ -92,33 +92,36 @@ Every tool below costs **$0.01 USDC on Base via x402** or 1 MCPize call (Free 10
 | `search_arcgis_hub_datasets` | Open Data | ArcGIS Hub open GIS datasets across cities and agencies |
 | `search_australia_open_data` | Open Data | Keyword search on data.gov.au |
 | `list_australia_data_gov_packages` | Open Data | Dataset packages and formats from data.gov.au |
-| `list_argentina_datasets` | Open Data | Dataset packages from datos.gob.ar |
 | `list_austin_datasets` | Open Data | City of Austin (Texas) open-data portal datasets |
 | `list_buffalo_datasets` | Open Data | City of Buffalo (New York) open-data portal datasets |
 | `list_berlin_datasets` | Open Data | Dataset packages from daten.berlin.de |
 | `list_brussels_datasets` | Open Data | City of Brussels open-data portal datasets |
 | `list_betalist_startups` | Startups | New startups from BetaList (up to 3 pages) |
 | `list_betapage_products` | Startups | New products from BetaPage / PitchWall (up to 3 pages) |
+| `search_sourceforge_software` | Software directory | SourceForge B2B software and open-source listings with vendor, category, rating, review count, product URL and description (up to 3 pages, 50 rows per call) |
 
 ## Plans
 
 | Plan | Quota & price | Effective cost per call |
 |---|---|---|
 | x402 pay-per-call | No account or API key; HTTP 402 | $0.01 USDC on Base |
-| Free | 100 calls / month ($0) | $0 |
-| Pro | 1,000 calls / month ($9/mo) | $0.009 |
-| Business | 5,000 calls / month ($29/mo) | ~$0.006 |
+| Free | 50 calls / month ($0) | $0 |
+| Pro | 1,234 calls / month ($9/mo) | ~$0.0073 |
+| Business | 3,977 calls / month ($29/mo) | ~$0.0073 |
 
 ## FAQ
 
 ### Do I need exchange or government portal API keys?
-No. All 19 tools read public APIs and open-data catalogues behind a single MCPize Bearer key or $0.01 USDC x402 payment.
+No. All 19 tools read public APIs, open-data catalogues and SourceForge pages behind a single MCPize Bearer key or $0.01 USDC x402 payment.
 
 ### How many calls does a tool invocation use?
 Every tool call counts as 1 x402 payment ($0.01 USDC on Base) or 1 MCPize subscription call regardless of how many rows or datasets are returned.
 
 ### Can an agent call Business Data without creating an account?
 Yes. Calling `https://business-open-data-crypto.mcpize.run/mcp` without an `Authorization` header returns an HTTP 402 x402 payment challenge for $0.01 USDC on Base.
+
+### Can an agent search SourceForge software listings?
+Yes. `search_sourceforge_software` takes up to 3 SourceForge directory, category, search or product page URLs and returns each product's title, vendor, category, rating, review count, product URL and description from the same 1 MCPize call or $0.01 USDC x402 payment.
 
 ## Links
 

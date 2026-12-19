@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.5",
+  "version": "1.0.7",
   "remotes": [
     {
       "type": "streamable-http",
@@ -26,7 +26,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 19 tools: get_creator_stats, get_top_creators, get_twitch_channels, get_bluesky, get_instagram_videos, get_snapchat_profile, get_snapchat_stories, get_x_profile, get_x_post, search_pinterest, get_pinterest_pins, get_pinterest_profile, get_devto_latest_articles, get_devto_top_articles, get_devto_top_articles_by_org, search_europeana, list_metmuseum_departments, search_nasa_images, search_peertube_videos). Required for Free (50/mo), Pro ($9/1,111) or Business ($29/3,580) keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 18 tools: get_creator_stats, get_top_creators, get_instagram_videos, get_snapchat_profile, get_snapchat_stories, get_x_profile, get_x_post, search_pinterest, get_pinterest_pins, get_pinterest_profile, get_devto_latest_articles, get_devto_top_articles, get_devto_top_articles_by_org, search_europeana, list_metmuseum_departments, search_nasa_images, search_peertube_videos, search_mangadex_titles). Required for Free (50/mo), Pro ($9/1,111) or Business ($29/3,580) keys from https://mcpize.com/mcp/socialblade-creator-stats, sent as 'Bearer <key>'.",
           "placeholder": "Bearer <key>",
           "isRequired": false,
           "isSecret": true
@@ -57,14 +57,6 @@
         {
           "name": "get_top_creators",
           "description": "Top creators from SocialBlade public ranking lists worldwide, by YouTube country or by category."
-        },
-        {
-          "name": "get_twitch_channels",
-          "description": "Twitch channel profiles, follower counts, live status, viewers, game and recent videos (max 10."
-        },
-        {
-          "name": "get_bluesky",
-          "description": "Public Bluesky profile, posts, followers, follows or post search (max 10 handles and 50."
         },
         {
           "name": "get_instagram_videos",
@@ -125,10 +117,14 @@
         {
           "name": "search_peertube_videos",
           "description": "PeerTube federated video search on peertube.tv with channel, account, duration, views and."
+        },
+        {
+          "name": "search_mangadex_titles",
+          "description": "MangaDex manga title search: IDs, localized names, descriptions, status, year, content rating."
         }
       ],
       "pricing": {
-        "x402": "$0.01 USDC on Base per call across all 19 tools (keyless HTTP 402)",
+        "x402": "$0.01 USDC on Base per call across all 18 tools (keyless HTTP 402)",
         "free": "50 calls/month ($0)",
         "pro": "$9/month for 1,111 calls ($0.0081/call)",
         "business": "$29/month for 3,580 calls ($0.0081/call)"

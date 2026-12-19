@@ -9,7 +9,7 @@
     "subfolder": "leads-company-data"
   },
   "websiteUrl": "https://mcpize.com/mcp/leads-company-data",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
@@ -41,6 +41,14 @@
         {
           "name": "detect_tech_stack",
           "description": "Find each website's email provider and SaaS tools, plus its tech stack."
+        },
+        {
+          "name": "extract_google_maps_emails",
+          "description": "Find businesses on Google Maps and their website emails, phones and socials."
+        },
+        {
+          "name": "extract_website_contacts",
+          "description": "Read websites or domains for emails, phone numbers, socials and company name."
         },
         {
           "name": "generate_random_users",
@@ -97,14 +105,6 @@
         {
           "name": "search_localch_businesses",
           "description": "Find Swiss businesses in the local.ch directory by business type and city."
-        },
-        {
-          "name": "search_nonprofits",
-          "description": "Search US nonprofit organisations by name or keyword using ProPublica's Nonprofit Explorer data."
-        },
-        {
-          "name": "search_npi_providers",
-          "description": "Find US healthcare providers in the NPI Registry by city and specialty."
         },
         {
           "name": "search_product_recalls",

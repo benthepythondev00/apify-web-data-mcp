@@ -2,12 +2,12 @@
 
 [![SocialBlade Creator Stats MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats)
 
-SocialBlade Creator Stats MCP is a hosted Streamable HTTP server with 19 read-only tools for creator analytics and content research across SocialBlade (YouTube, TikTok, Instagram, Twitch), Twitch, Bluesky, Instagram, Snapchat, X, Pinterest, dev.to, Europeana, the Met, NASA and PeerTube. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 50 calls/month, Pro $9/1,111, Business $29/3,580).
+SocialBlade Creator Stats MCP is a hosted Streamable HTTP server with 18 read-only tools for creator analytics and content research across SocialBlade (YouTube, TikTok, Instagram, Twitch), Instagram, Snapchat, X, Pinterest, dev.to, Europeana, MangaDex manga titles, the Met, NASA and PeerTube. Pay per call without an account via x402 ($0.01 USDC on Base, HTTP 402), or use an MCPize subscription key (Free 50 calls/month, Pro $9/1,111, Business $29/3,580).
 
 ## Remote endpoint & authentication
 
 - **Endpoint:** `https://socialblade-creator-stats.mcpize.run/mcp` (Streamable HTTP)
-- **Keyless x402:** Call without an `Authorization` header to receive an HTTP 402 challenge priced at **$0.01 USDC on Base** per call across all 19 tools.
+- **Keyless x402:** Call without an `Authorization` header to receive an HTTP 402 challenge priced at **$0.01 USDC on Base** per call across all 18 tools.
 - **Subscription key:** Get a key at [mcpize.com/mcp/socialblade-creator-stats](https://mcpize.com/mcp/socialblade-creator-stats) and send `Authorization: Bearer <key>`.
 
 ```json
@@ -58,8 +58,6 @@ Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-
 |---|---|---|---|
 | `get_creator_stats` | SocialBlade grade, ranks, 15-day daily history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram & Twitch | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
 | `get_top_creators` | SocialBlade top creator rankings worldwide, by YouTube country or by category | $0.01 USDC (x402) or 1 MCPize call | 100 creators |
-| `get_twitch_channels` | Twitch channel profiles, live status, viewers, game, partner/affiliate and recent videos | $0.01 USDC (x402) or 1 MCPize call | 10 channels, 30 videos/ch |
-| `get_bluesky` | Public Bluesky profile, posts, followers, follows or post search | $0.01 USDC (x402) or 1 MCPize call | 10 handles, 50 records |
 | `get_instagram_videos` | Direct MP4 links, likes, comments and caption for public Instagram reels & video posts | $0.01 USDC (x402) or 1 MCPize call | 10 post links |
 | `get_snapchat_profile` | Public Snapchat creator profiles with subscriber count, bio, category, snapcode and highlight counts | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
 | `get_snapchat_stories` | Active public Snapchat stories and curated highlights with media URLs and publish time | $0.01 USDC (x402) or 1 MCPize call | 10 profiles, 50 snaps |
@@ -75,6 +73,7 @@ Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-
 | `list_metmuseum_departments` | Metropolitan Museum of Art departments and department ids | $0.01 USDC (x402) or 1 MCPize call | 50 departments |
 | `search_nasa_images` | NASA Image and Video Library items with title, description, NASA id, media type and asset links | $0.01 USDC (x402) or 1 MCPize call | 50 items |
 | `search_peertube_videos` | PeerTube federated video search with channel, account, duration, views and engagement | $0.01 USDC (x402) or 1 MCPize call | 50 videos |
+| `search_mangadex_titles` | MangaDex manga title search: `manga_id`, localized `title` and `alternative_titles`, description, status, year, content rating, tags, dates and `manga_url` | $0.01 USDC (x402) or 1 MCPize call | 50 titles |
 
 ## Plans
 
@@ -92,6 +91,10 @@ Yes. Calling `https://socialblade-creator-stats.mcpize.run/mcp` without an `Auth
 
 ### Does batching multiple creators cost more than one call?
 No. One tool call counts as 1 x402 payment ($0.01 USDC) or 1 MCPize subscription call regardless of batch size (up to 10 profiles in `get_creator_stats` or 100 ranked creators in `get_top_creators`).
+
+## Data attribution
+
+MangaDex rows credit MangaDex as `source` and link `manga_url`; the tool reads MangaDex's public API and is not affiliated with or endorsed by MangaDex.
 
 ## Links
 

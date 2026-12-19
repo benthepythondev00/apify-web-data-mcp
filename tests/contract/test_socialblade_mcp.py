@@ -9,9 +9,22 @@ MCP_URL = "https://socialblade-creator-stats.mcpize.run/mcp"
 EXPECTED_TOOLS = {
     "get_creator_stats",
     "get_top_creators",
-    "get_twitch_channels",
-    "get_bluesky",
     "get_instagram_videos",
+    "get_snapchat_profile",
+    "get_snapchat_stories",
+    "get_x_profile",
+    "get_x_post",
+    "search_pinterest",
+    "get_pinterest_pins",
+    "get_pinterest_profile",
+    "get_devto_latest_articles",
+    "get_devto_top_articles",
+    "get_devto_top_articles_by_org",
+    "search_europeana",
+    "list_metmuseum_departments",
+    "search_nasa_images",
+    "search_peertube_videos",
+    "search_mangadex_titles",
 }
 BASE_USDC_CONTRACT = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
 

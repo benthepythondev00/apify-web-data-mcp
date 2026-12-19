@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/business-open-data-crypto",
   "title": "Business Data: Open Data, Crypto & Startups",
-  "description": "Crypto prices, Bitcoin stats, FX, gov open data & startups. 19 tools, $0.01 x402 or Free 100/mo.",
+  "description": "Crypto, Bitcoin, FX, open data, startups & SourceForge software. 19 tools, $0.01 x402.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
     "source": "github",
@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.4",
+  "version": "1.0.6",
   "remotes": [
     {
       "type": "streamable-http",
@@ -26,7 +26,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 19 tools). Required for Free (100/mo), Pro ($9/1,000) or Business ($29/5,000) keys from https://mcpize.com/mcp/business-open-data-crypto, sent as 'Bearer <key>'.",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across all 19 tools). Required for Free (50/mo), Pro ($9/1,234) or Business ($29/3,977) keys from https://mcpize.com/mcp/business-open-data-crypto, sent as 'Bearer <key>'.",
           "placeholder": "Bearer <key>",
           "isRequired": false,
           "isSecret": true
@@ -99,10 +99,6 @@
           "description": "List dataset packages and resource formats from data.gov.au."
         },
         {
-          "name": "list_argentina_datasets",
-          "description": "List dataset packages from datos.gob.ar (Argentina national open data)."
-        },
-        {
           "name": "list_austin_datasets",
           "description": "List datasets from the City of Austin (Texas) open-data portal."
         },
@@ -125,13 +121,17 @@
         {
           "name": "list_betapage_products",
           "description": "List new products from BetaPage / PitchWall with link and summary (up to 3 pages)."
+        },
+        {
+          "name": "search_sourceforge_software",
+          "description": "Search SourceForge software directory pages for products, vendors, ratings and reviews."
         }
       ],
       "pricing": {
         "x402": "$0.01 USDC on Base per call across all 19 tools (keyless HTTP 402)",
-        "free": "100 calls/month ($0)",
-        "pro": "$9/month for 1,000 calls ($0.009/call)",
-        "business": "$29/month for 5,000 calls (~$0.006/call)"
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 1,234 calls (~$0.0073/call)",
+        "business": "$29/month for 3,977 calls (~$0.0073/call)"
       },
       "documentationUrl": "https://mcpize.com/mcp/business-open-data-crypto",
       "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/business-open-data-crypto"

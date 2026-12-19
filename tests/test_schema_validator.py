@@ -114,7 +114,7 @@ class RegistryServerJsonTests(unittest.TestCase):
         self.assertEqual(
             data["name"], "io.github.benthepythondev00/socialblade-creator-stats"
         )
-        self.assertEqual(data["version"], "1.0.2")
+        self.assertEqual(data["version"], "1.0.7")
         self.assertLessEqual(len(data["description"]), 100)
         self.assertIn("x402", data["description"].lower())
 

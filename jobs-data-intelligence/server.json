@@ -9,7 +9,7 @@
     "subfolder": "jobs-data-intelligence"
   },
   "websiteUrl": "https://mcpize.com/mcp/jobs-data-intelligence",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
@@ -34,14 +34,6 @@
         "signupUrl": "https://mcpize.com/mcp/jobs-data-intelligence"
       },
       "tools": [
-        {
-          "name": "get_arbeitnow_jobs",
-          "description": "Get the newest jobs from Arbeitnow, Germany and Europe, with visa sponsorship."
-        },
-        {
-          "name": "get_ashby_jobs",
-          "description": "Get open jobs from companies' Ashby job boards."
-        },
         {
           "name": "get_breezyhr_jobs",
           "description": "Get open jobs from companies' Breezy HR career portals."
@@ -95,6 +87,10 @@
           "description": "Search remote jobs on Himalayas."
         },
         {
+          "name": "search_kleinanzeigen_jobs",
+          "description": "Search German local job ads on Kleinanzeigen by city, postal code or radius."
+        },
+        {
           "name": "search_reed_jobs",
           "description": "Search UK jobs on Reed.co.uk."
         },
@@ -109,6 +105,10 @@
         {
           "name": "search_wellfound_jobs",
           "description": "Search startup jobs on Wellfound with salary, equity and remote regions."
+        },
+        {
+          "name": "search_workingnomads_jobs",
+          "description": "Search remote jobs on Working Nomads by keyword and category."
         },
         {
           "name": "search_yc_jobs",
