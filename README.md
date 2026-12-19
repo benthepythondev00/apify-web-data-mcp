@@ -677,6 +677,16 @@ https://mcp.apify.com/?tools=benthepythondev/spamhaus-drop-scraper
 
 - [Spamhaus DROP Scraper - High-Risk Network Ranges](https://apify.com/benthepythondev/spamhaus-drop-scraper)
 
+### Foundit Jobs Scraper: India Jobs, Companies & Skills
+
+Foundit India jobs as JSON: title, company, location, salary, experience, skills and apply URL.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/foundit-jobs-scraper
+```
+
+- [Foundit Jobs Scraper - India Hiring Data](https://apify.com/benthepythondev/foundit-jobs-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
