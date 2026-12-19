@@ -607,6 +607,16 @@ https://mcp.apify.com/?tools=benthepythondev/swiss-transport-scraper
 
 - [Swiss Transport Scraper - Stations and Locations](https://apify.com/benthepythondev/swiss-transport-scraper)
 
+### Free Dictionary Scraper: Word Definitions, Phonetics & Audio
+
+Look up English word definitions, phonetics, audio URLs, synonyms and origin as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/free-dictionary-scraper
+```
+
+- [Free Dictionary Scraper](https://apify.com/benthepythondev/free-dictionary-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
