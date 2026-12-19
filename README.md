@@ -687,6 +687,16 @@ https://mcp.apify.com/?tools=benthepythondev/foundit-jobs-scraper
 
 - [Foundit Jobs Scraper - India Hiring Data](https://apify.com/benthepythondev/foundit-jobs-scraper)
 
+### PubMed Scraper: Biomedical Literature & Citations
+
+Search PubMed citations: titles, authors, journal, dates, DOI, PMID, article types and links.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/pubmed-scraper
+```
+
+- [PubMed Scraper: Biomedical Literature & Citations](https://apify.com/benthepythondev/pubmed-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
