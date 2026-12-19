@@ -697,6 +697,16 @@ https://mcp.apify.com/?tools=benthepythondev/pubmed-scraper
 
 - [PubMed Scraper: Biomedical Literature & Citations](https://apify.com/benthepythondev/pubmed-scraper)
 
+### TikTok Search Scraper: Date Filter & Exact Match
+
+Search TikTok posts by keyword in an exact UTC date window: views, likes, author, hashtags.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/tiktok-search-date-filter-scraper
+```
+
+- [TikTok Search Scraper: Date Filter & Exact Match](https://apify.com/benthepythondev/tiktok-search-date-filter-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
