@@ -667,6 +667,16 @@ https://mcp.apify.com/?tools=benthepythondev/fec-candidates-scraper
 
 - [FEC Candidates Scraper - US Election Records](https://apify.com/benthepythondev/fec-candidates-scraper)
 
+### Spamhaus DROP Scraper - High-Risk Network Ranges
+
+Spamhaus DROP IPv4 ranges with SBL references for firewall blocklists and threat research.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/spamhaus-drop-scraper
+```
+
+- [Spamhaus DROP Scraper - High-Risk Network Ranges](https://apify.com/benthepythondev/spamhaus-drop-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ## Hosted servers
