@@ -1,0 +1,63 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/reddit-buying-intent-radar",
+  "title": "Reddit Buying-Intent & Competitor-Burn Lead Radar",
+  "description": "Reddit buying-intent and competitor-burn leads as JSON. 2 tools, $0.01 x402, 25 free/mo.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "reddit-buying-intent-radar"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/reddit-buying-intent-radar",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://reddit-buying-intent-radar.mcpize.run/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when paying per call via x402 ($0.01 USDC on Base across both tools: find_buying_intent_leads, find_competitor_complaints). Required for Free (25/mo), Pro ($9/250) or Business ($29/1,000) keys from https://mcpize.com/mcp/reddit-buying-intent-radar, sent as 'Bearer <key>'.",
+          "placeholder": "Bearer <key>",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer_or_x402",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/reddit-buying-intent-radar",
+        "x402": {
+          "protocol": "x402",
+          "network": "base",
+          "asset": "USDC",
+          "pricePerCallUsdc": "0.01",
+          "keyless": true
+        }
+      },
+      "tools": [
+        {
+          "name": "find_buying_intent_leads",
+          "description": "Scan 1-10 subreddits newest-first for scored Reddit buying-intent leads as JSON."
+        },
+        {
+          "name": "find_competitor_complaints",
+          "description": "Monitor 1-10 subreddits for complaints about 1-20 named competitors and alternatives."
+        }
+      ],
+      "pricing": {
+        "x402": "$0.01 USDC on Base per call across both tools (keyless HTTP 402)",
+        "free": "25 calls/month ($0)",
+        "pro": "$9/month for 250 calls",
+        "business": "$29/month for 1,000 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/reddit-buying-intent-radar",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/reddit-buying-intent-radar"
+    }
+  }
+}

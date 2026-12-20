@@ -832,7 +832,7 @@ https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
 
 ## Hosted servers
 
-Eleven hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 50 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence and Business Data also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Twelve hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
@@ -912,6 +912,14 @@ Cars.com, IAAI salvage and AutoScout24 car listings as JSON. 3 tools, 50 free/mo
 
 ```
 https://cars-data-intelligence.mcpize.run/mcp
+```
+
+### [Reddit Buying-Intent & Competitor-Burn Lead Radar](https://mcpize.com/mcp/reddit-buying-intent-radar)
+
+Reddit buying-intent and competitor-burn leads as JSON. 2 tools, $0.01 x402, 25 free/mo.
+
+```
+https://reddit-buying-intent-radar.mcpize.run/mcp
 ```
 
 ### [Threads User Posts History](https://mcpize.com/mcp/threads-user-posts-history)
