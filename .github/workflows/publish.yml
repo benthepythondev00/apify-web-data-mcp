@@ -39,7 +39,12 @@ jobs:
             entries=$(ls */server.json)
           fi
           for entry in $entries; do
-            [ -f "$entry" ] || continue
-            echo "Publishing $entry"
-            (cd "$(dirname "$entry")" && ../mcp-publisher publish)
+            if [ -f "$entry" ]; then
+              echo "Publishing $entry"
+              (cd "$(dirname "$entry")" && ../mcp-publisher publish)
+            elif [ "$EVENT_NAME" = "push" ]; then
+              name=$(git show "HEAD~1:$entry" | python3 -c 'import json, sys; print(json.load(sys.stdin)["name"])')
+              echo "Retiring $name"
+              ./mcp-publisher status --status deleted --all-versions --yes --message "Entry removed from $GITHUB_REPOSITORY" "$name"
+            fi
           done
