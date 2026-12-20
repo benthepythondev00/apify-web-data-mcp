@@ -842,7 +842,7 @@ https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
 
 ## Hosted servers
 
-Twelve hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Thirteen hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
@@ -922,6 +922,14 @@ Cars.com, IAAI salvage and AutoScout24 car listings as JSON. 3 tools, 50 free/mo
 
 ```
 https://cars-data-intelligence.mcpize.run/mcp
+```
+
+### [Shopping Prices & Listings: Amazon, Walmart, TikTok Shop, Vinted & More](https://mcpize.com/mcp/shopping-prices-listings)
+
+12 shopping tools: Amazon, Walmart, TikTok Shop, Vinted listings as JSON. 50 free/mo.
+
+```
+https://shopping-prices-listings.mcpize.run/mcp
 ```
 
 ### [Reddit Buying-Intent & Competitor-Burn Lead Radar](https://mcpize.com/mcp/reddit-buying-intent-radar)

@@ -1,0 +1,104 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/shopping-prices-listings",
+  "title": "Shopping Prices & Listings: Amazon, Walmart, TikTok Shop, Vinted & More",
+  "description": "12 shopping tools: Amazon, Walmart, TikTok Shop, Vinted listings as JSON. 50 free/mo.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "shopping-prices-listings"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/shopping-prices-listings",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shopping-prices-listings.mcpize.run/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "MCPize API key from https://mcpize.com/mcp/shopping-prices-listings, sent as 'Bearer <key>'. 12 tools. Plans: Free 50 calls/month ($0), Pro $9/1,111 calls, Business $29/3,580 calls.",
+          "placeholder": "Bearer <key>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/shopping-prices-listings"
+      },
+      "tools": [
+        {
+          "name": "search_tiktok_shop_products",
+          "description": "Search TikTok Shop US products by link or keyword: price, discount, units sold, rating, seller."
+        },
+        {
+          "name": "search_amazon_products",
+          "description": "Search Amazon products on 10 marketplaces: price, list price, rating, reviews, ASIN, URL."
+        },
+        {
+          "name": "search_walmart_products",
+          "description": "Search Walmart US products or category links: price, was price, rating, stock, seller."
+        },
+        {
+          "name": "search_vinted_listings",
+          "description": "Search Vinted second-hand listings on 8 country sites: brand, condition, size, price, URL."
+        },
+        {
+          "name": "search_marktplaats_listings",
+          "description": "Search Marktplaats.nl classifieds: price in EUR, city, coordinates, seller, attributes."
+        },
+        {
+          "name": "get_pokemon",
+          "description": "Look up a Pokemon by name or Pokedex ID: stats, types, abilities, height, weight, sprite."
+        },
+        {
+          "name": "get_trustmate_reviews",
+          "description": "Get TrustMate company reviews: grade, text, verified status, replies, reply time, company data."
+        },
+        {
+          "name": "search_adobe_stock_assets",
+          "description": "Search Adobe Stock assets or portfolios: downloads, keywords, size, orientation, AI flags."
+        },
+        {
+          "name": "search_wix_apps",
+          "description": "List Wix App Market apps from directory, search or category links: title, URL, description."
+        },
+        {
+          "name": "search_webflow_templates",
+          "description": "List Webflow templates from directory, search or category links: title, URL, category, price."
+        },
+        {
+          "name": "search_ygoprodeck_cards",
+          "description": "Search YGOPRODeck Yu-Gi-Oh card records: type, level, ATK/DEF, race, archetype, text, image."
+        },
+        {
+          "name": "search_yugioh_cards",
+          "description": "Search Yu-Gi-Oh cards with Cardmarket, TCGPlayer and eBay prices, stats, text and image."
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0)",
+        "pro": "$9/month for 1,111 calls",
+        "business": "$29/month for 3,580 calls"
+      },
+      "documentationUrl": "https://mcpize.com/mcp/shopping-prices-listings",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/shopping-prices-listings"
+    }
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/benthepythondev00/apify-web-data-mcp/main/shopping-prices-listings/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
