@@ -942,6 +942,16 @@ https://alerts.listingrail.com/mcp
 
 Registry: `io.github.benthepythondev00/railwatch-change-monitors` · Glama: https://glama.ai/mcp/connectors/io.github.benthepythondev00/railwatch-change-monitors
 
+### [Zyla API Hub Catalogue](https://listingrail.com/zyla/)
+
+Hosted Streamable HTTP MCP wrapper for 38 Zyla API Hub data APIs (43 endpoints): Zillow and Redfin listings, HotPads and Zumper rentals, job boards, TikTok, Facebook, Instagram and Threads data, Best Buy prices, NHTSA recalls and more. One tool per endpoint plus the free `list_zyla_apis` tool; tools/call forwards your own Zyla API Hub key (Authorization: Bearer <key>) to the Zyla gateway and bills your Zyla plan.
+
+```
+https://listingrail.com/zyla/mcp
+```
+
+Registry: `io.github.benthepythondev00/zyla-api-hub` · Catalogue: https://listingrail.com/zyla/
+
 ## Questions
 
 Open an issue here, or on the page of the scraper in the Apify Store.

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/zyla-api-hub",
+  "title": "Zyla API Hub Data APIs: Zillow, Redfin, Jobs, TikTok & More MCP Tools",
+  "description": "38 Zyla data APIs as MCP tools: Zillow, Redfin, jobs, TikTok, Facebook, recalls.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "zyla-api-hub"
+  },
+  "websiteUrl": "https://listingrail.com/zyla/",
+  "icons": [
+    {
+      "src": "https://listingrail.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://listingrail.com/zyla/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Zyla API Hub API key from https://zylalabs.com/ (sent as 'Bearer <zyla-api-key>'). initialize, tools/list and list_zyla_apis are keyless; tools/call forwards your Zyla key to the Zyla gateway endpoint and bills the call on your Zyla plan. Failed calls are free.",
+          "placeholder": "Bearer <zyla-api-key>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <zyla-api-key>",
+        "signupUrl": "https://zylalabs.com/"
+      },
+      "tools": [
+        "list_zyla_apis",
+        "zyla_apec_jobs_scraper",
+        "zyla_arbeitsagentur_jobs_scraper",
+        "zyla_ats_jobs_aggregator",
+        "zyla_bestbuy_scraper",
+        "zyla_branded_report_pdf_api_46663",
+        "zyla_branded_report_pdf_api_46664",
+        "zyla_cars_com_scraper_45766",
+        "zyla_cars_com_scraper_45767",
+        "zyla_clip_campaign_tracker",
+        "zyla_doaj_journals_scraper",
+        "zyla_douyin_video_scraper",
+        "zyla_expired_domains_scraper",
+        "zyla_facebook_posts_scraper",
+        "zyla_facebook_profile_scraper",
+        "zyla_favicon_extractor",
+        "zyla_first_epss_scores_scraper",
+        "zyla_google_images_scraper",
+        "zyla_google_trends_rss_scraper",
+        "zyla_hotpads_rental_scraper",
+        "zyla_hreflang_tags_extractor",
+        "zyla_instagram_highlights_scraper",
+        "zyla_instagram_video_downloader",
+        "zyla_redfin_api",
+        "zyla_relocate_me_jobs_scraper",
+        "zyla_stepstone_scraper",
+        "zyla_tech_stack_detector",
+        "zyla_threads_user_posts_scraper",
+        "zyla_tiktok_creative_center_scraper",
+        "zyla_tiktok_profile_scraper",
+        "zyla_tiktok_scraper",
+        "zyla_tiktok_trending_videos_scraper",
+        "zyla_us_sos_new_business_filings_46437",
+        "zyla_us_sos_new_business_filings_46438",
+        "zyla_us_sos_new_business_filings_46439",
+        "zyla_us_sos_new_business_filings_46440",
+        "zyla_vehicle_recalls_intelligence",
+        "zyla_wellfound_jobs_scraper",
+        "zyla_workingnomads_jobs_scraper",
+        "zyla_x_profile_scraper",
+        "zyla_yc_jobs_scraper",
+        "zyla_zillow_detail_scraper",
+        "zyla_zillow_scraper",
+        "zyla_zumper_rental_scraper"
+      ],
+      "apis": 38,
+      "endpoints": 43,
+      "pricing": {
+        "note": "Each listing bills on its Zyla API Hub plan (monthly plans from $24.99, pay-per-call rates, free monthly plans where offered); failed calls are free.",
+        "catalogue": "https://listingrail.com/zyla/"
+      },
+      "documentationUrl": "https://listingrail.com/zyla/",
+      "apisJsonUrl": "https://listingrail.com/zyla/apis.json",
+      "privacyPolicyUrl": "https://listingrail.com/privacy/"
+    }
+  }
+}
