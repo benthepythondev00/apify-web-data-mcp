@@ -1,0 +1,66 @@
+AllMCPs premise and duplicate checks for SocialBlade Creator Stats
+Date: 2026-12-21 (UTC)
+Job: job_ba2d2a1a51fd4bdf
+Store key: allmcps-socialblade-creator-stats
+Preparation: job_07ece77bb0504b6d, https://github.com/benthepythondev00/api-selling/pull/3262 (closed)
+
+Public directory checks (anonymous, no cookies, no account):
+- https://allmcps.com/browse?q=socialblade HTTP 200: "30 servers for socialblade" (fuzzy social matches).
+  The page contains no "SocialBlade Creator Stats" and no "socialblade-creator-stats" string.
+  First results: Sociavault MCP, SocialScrape, Mentionkit, Socialbridge MCP, Social.
+- AllMCPs own MCP search (POST https://allmcps.com/api/mcp, search_mcp_servers, limit 10):
+  - query "socialblade": top hit sociavault-mcp; our server not returned.
+  - query "creator analytics": top hits analytics (Zenovay), CreatorDB; ours not returned.
+  - query "influencer vetting": top hit MarceauSolutions/fitness-influencer-mcp; ours not returned.
+  - query "youtube analytics": top hits analytics, youtube (JoJ API); ours not returned.
+- Direct slugs checked on the browse page links: /mcp/sociavault-mcp, /mcp/socialscrape,
+  /mcp/scrapeatlas, /mcp/sociality-io-mcp, /mcp/creatordb exist; no benthepythondev or
+  socialblade-creator-stats slug appears anywhere in the search page HTML.
+- Conclusion: not listed on AllMCPs. No pending or live submission found, so nothing is resubmitted.
+
+Submit path checks:
+- https://allmcps.com/submit HTTP 200. Form fields: Repository or website URL (Prefill),
+  Server name, Category (includes Social Media and Marketing), Short description
+  ("40-220 characters reads best on cards"), Contact email (required, "For review status
+  and your claim link"), Website (optional), Tags (comma-separated, up to 5), Pricing
+  (Free/Freemium/Paid/Bring your own API key), Auth, Maintenance status, Compatible clients,
+  License, Support link, Hosted MCP endpoint, Install command/args, security check, Submit.
+- Page text: "Listing is free." and "We review your listing (free, in queue). You get an
+  approval email with a claim link. Claim it to edit details and earn a dofollow link."
+- Agent path on the same page: "Copy a prompt for Cursor, Claude Code or Windsurf and run it
+  in your repo - it submits via our MCP server." The copied prompt points at
+  POST https://allmcps.com/api/mcp with tool submit_mcp_server.
+- https://allmcps.com/api/mcp initialize HTTP 200: serverInfo AllMCPs Directory Server 1.5.0.
+  tools/list HTTP 200 returned 14 tools including submit_mcp_server.
+  submit_mcp_server required fields: name, url, email. Category enum includes
+  "🌐 Social Media" and "🎯 Marketing" (exact emoji-prefixed values). Tags maxItems 5.
+  Tool description: "Submit each server once, on behalf of the person authorised to list it;
+  bulk or unattended submissions are not allowed" (https://allmcps.com/terms#prohibited-conduct).
+- https://allmcps.com/terms HTTP 200 (Effective October 31, 2026, Jackalope Digital LLC):
+  sections include Submitting a Listing and Prohibited Conduct.
+- No AllMCPs credential, key, saved browser session or contact email exists in
+  /home/paseo/.secrets or the engine credentials registry for this job. The only email on
+  file in this repo is the public git identity, which is not confirmed as the monitored
+  inbox for the approval/claim link, so the kit leaves email null and the ship step asks
+  Ben for the exact inbox on the needs_ben card instead of guessing.
+
+Product live checks:
+- POST https://socialblade-creator-stats.mcpize.run/mcp tools/list HTTP 200: 18 read-only
+  tools (get_creator_stats, get_top_creators, get_instagram_videos, get_snapchat_profile,
+  get_snapchat_stories, get_x_profile, get_x_post, search_pinterest, get_pinterest_pins,
+  get_pinterest_profile, get_devto_latest_articles, get_devto_top_articles,
+  get_devto_top_articles_by_org, search_europeana, list_metmuseum_departments,
+  search_nasa_images, search_peertube_videos, search_mangadex_titles).
+- https://mcpize.com/mcp/socialblade-creator-stats HTTP 200; live pricing text read on the
+  page: Free 50 calls/month, Pro $9/month for 1,234 calls, Business $29/month for 3,977 calls.
+- https://github.com/benthepythondev00/socialblade-creator-stats HTTP 200 (from prep PR).
+- Icon: socialblade-creator-stats/icon.png, 512x512 PNG (checked by tests/test_allmcps_listing.py).
+
+Rival AllMCPs pages opened (HTTP 200):
+- https://allmcps.com/mcp/sociavault-mcp (Sociavault MCP; Social Media; 107 tools; STDIO npx; API key env)
+- https://allmcps.com/mcp/creatordb (CreatorDB; Communication; 48 tools; STDIO npx; API key env; 2 GitHub stars)
+- https://allmcps.com/mcp/scrapeatlas (ScrapeAtlas; Social Media; remote Streamable HTTP; about 40 platforms)
+- https://allmcps.com/mcp/sociality-io-mcp (Sociality.io MCP; Social Media; 8 tools; remote Streamable HTTP; 7 GitHub stars)
+
+No signup, account creation, spend, outreach or permission change was made. No submission
+was sent by this job before the ship slot; status stays staged until Ben approves.
