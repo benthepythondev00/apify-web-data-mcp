@@ -53,11 +53,11 @@
       }
     ],
     "sources": [
-      "https://lobehub.com/mcp/audienseco-mcp-audiense-insights",
-      "https://lobehub.com/mcp/zubeidhendricks-youtube-mcp-server",
-      "https://lobehub.com/mcp/seym0n-tiktok-mcp",
-      "https://lobehub.com/mcp/everyinfra",
-      "https://lobehub.com/mcp/hasdata-instagram-mcp",
+      "https://market.lobehub.com/api/v1/plugins/audienseco-mcp-audiense-insights",
+      "https://market.lobehub.com/api/v1/plugins/zubeidhendricks-youtube-mcp-server",
+      "https://market.lobehub.com/api/v1/plugins/seym0n-tiktok-mcp",
+      "https://market.lobehub.com/api/v1/plugins/everyinfra",
+      "https://market.lobehub.com/api/v1/plugins/hasdata-instagram-mcp",
       "https://lobehub.com/api/mcp"
     ]
   },
