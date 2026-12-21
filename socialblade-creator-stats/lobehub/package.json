@@ -1,0 +1,25 @@
+{
+  "name": "socialblade-creator-stats",
+  "displayName": "SocialBlade Creator Stats: Influencer Vetting & Creator Analytics",
+  "version": "2.14.7",
+  "description": "Creator analytics and content research in 18 read-only tools: SocialBlade grade, ranks, 15-day history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram and Twitch, plus Snapchat, X, Pinterest and content sources. Hosted remote MCP on MCPize: Free 50 calls/mo, Pro $9/mo, Business $29/mo or $0.01 x402 per call.",
+  "homepage": "https://mcpize.com/mcp/socialblade-creator-stats",
+  "repository": "https://github.com/benthepythondev00/socialblade-creator-stats",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://github.com/benthepythondev00"
+  },
+  "keywords": [
+    "socialblade",
+    "creator analytics",
+    "influencer vetting",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "twitch",
+    "creator stats",
+    "remote mcp",
+    "influencer marketing",
+    "sponsorship"
+  ]
+}

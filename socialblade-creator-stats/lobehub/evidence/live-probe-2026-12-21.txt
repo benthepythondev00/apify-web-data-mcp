@@ -1,0 +1,24 @@
+Live probe date: 2026-12-21T04:10:53Z
+Endpoint: https://socialblade-creator-stats.mcpize.run/mcp
+initialize: HTTP HTTP/2 200  serverInfo={'name': 'SocialBlade Creator Stats', 'version': '2.14.7', 'websiteUrl': 'https://mcpize.com/mcp/socialblade-creator-stats'}
+tools/list: 18 tools
+  get_creator_stats: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_top_creators: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_instagram_videos: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_snapchat_profile: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_snapchat_stories: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_x_profile: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_x_post: readOnlyHint=True openWorldHint=True destructiveHint=False
+  search_pinterest: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_pinterest_pins: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_pinterest_profile: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_devto_latest_articles: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_devto_top_articles: readOnlyHint=True openWorldHint=True destructiveHint=False
+  get_devto_top_articles_by_org: readOnlyHint=True openWorldHint=True destructiveHint=False
+  search_europeana: readOnlyHint=True openWorldHint=True destructiveHint=False
+  list_metmuseum_departments: readOnlyHint=True openWorldHint=True destructiveHint=False
+  search_nasa_images: readOnlyHint=True openWorldHint=True destructiveHint=False
+  search_peertube_videos: readOnlyHint=True openWorldHint=True destructiveHint=False
+  search_mangadex_titles: readOnlyHint=True openWorldHint=True destructiveHint=False
+Keyless tools/call get_creator_stats(@mkbhd): HTTP/2 402 
+Keyless call body: {"x402Version": 1, "accepts": [{"scheme": "exact", "network": "base", "maxAmountRequired": "10000", "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", "payTo": "0x1d81B741e44992570671B118cFc03775880D9197", "resource": "http://be.mcpize.com/mcp-gateway/socialblade-creator-stats/mcp", "description": "SocialBlade creator grade, ranks, daily history, growth and spike dates for YouTube, TikTok, Instagram and Twitch.", "mimeType": "application/json", "maxTimeoutSeconds": 120, "extra": {"name": "US
