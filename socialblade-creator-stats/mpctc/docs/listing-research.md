@@ -12,8 +12,8 @@ Store: mcp.tc
 - tiktok analytics: rank before: not found of 2657
 
 ## Rivals
-- [HypeAuditor](https://mcp.tc/i/hypeauditor): Find and vet influencers on Instagram, YouTube and TikTok, and manage HypeAuditor lists, campaigns, media plans and reports from chat; OAuth sign-in with the vendor's own plan (price on hypeauditor.com/pricing, not on the mcp.tc page); leads with vendor name, OAuth badge and Streamable HTTP connect box.
-- [B2B Influencers](https://mcp.tc/i/b2b-influencers): Search B2B creators, newsletters and podcasts, see which brands sponsor them and find published sponsorship prices; no sign-in (no account or key needed); leads with No sign-in badge and the hosted endpoint URL.
+- [HypeAuditor](https://mcp.tc/i/hypeauditor): Find and vet influencers on Instagram, YouTube and TikTok, and manage HypeAuditor lists, campaigns, media plans and reports from chat; OAuth sign-in with the vendor's own plan (Basic from $299/month billed annually per HypeAuditor's own blog, https://blog.hypeauditor.com/how-much-does-hypeauditor-cost-/ ; not stated on the mcp.tc page); leads with vendor name, OAuth badge and Streamable HTTP connect box.
+- [B2B Influencers](https://mcp.tc/i/b2b-influencers): Search B2B creators, newsletters and podcasts, see which brands sponsor them and find published sponsorship prices; no sign-in (no account or key needed; free tier $0, monitoring subscription monthly per https://b2binfluencer.marketing/for-brands/ ); leads with No sign-in badge and the hosted endpoint URL.
 - [HandleHaul](https://mcp.tc/i/handlehaul): Fetch public Instagram and TikTok data such as profiles, posts, comments, followers, hashtags and transcripts; needs an API key from the vendor (HandleHaul pricing starts at $49/mo on handlehaul.com/pricing); leads with Needs an API key badge and credit pricing in the description.
 
 ## Applied
