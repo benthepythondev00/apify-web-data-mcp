@@ -1,0 +1,262 @@
+{
+  "market": {
+    "evidence": "LobeHub lists 148,072 MCP servers on https://lobehub.com/mcp (read 2026-12-21) and publishes from the official @lobehub/market-cli skill at https://market.lobehub.com/s/publish-mcp. Publishing is free from a GitHub repo the account owns, limits 10 publish/import attempts per account per hour, and requires browser OAuth for both lhm login and the isolated GitHub publisher connection; there is no token-only path. Buyers are Claude, Cursor, VS Code and other MCP client users searching for creator and social analytics tools. Our product is not listed (public plugin API 404, search total 0 for socialblade). Taken over: one free LobeHub listing pointing to the hosted MCP endpoint, with the influencer-vetting use case and current tool list first, plus 9 search tags and an icon from the product repo.",
+    "sources": [
+      "https://lobehub.com/mcp",
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://mcpize.com/mcp/socialblade-creator-stats"
+    ]
+  },
+  "competition": {
+    "term": "creator stats and youtube analytics",
+    "evidence": "Searched LobeHub with the keyless marketplace MCP API (https://lobehub.com/api/mcp, kind mcp) on 2026-12-21: socialblade total 0; creator stats 500 (cap), youtube analytics 500 (cap), tiktok analytics 500 (cap), influencer vetting 84, subscriber count 358; none returns SocialBlade Creator Stats. Opened the top five creator and social listings on LobeHub: Audiense Insights MCP Server (213 installs), YouTube MCP Server by ZubeidHendricks (199), TikTok MCP by Seym0n (167), EveryInfra (89), HasData Instagram MCP Server (54). All show 0 ratings. Audiense is deprecated and requires Audiense API credentials, YouTube MCP and TikTok MCP are local servers needing YOUTUBE_API_KEY or a TikNeuron account, EveryInfra charges from $0.56 per 1,000 requests plus its API key, and HasData is Instagram-only with a 100-call free tier. Taken over: hosted remote endpoint, cross-platform SocialBlade history/gains/spike dates, keyless x402 pay-per-call, compact default output and explicit item caps.",
+    "competitors": [
+      {
+        "name": "Audiense Insights MCP Server",
+        "url": "https://market.lobehub.com/api/v1/plugins/audienseco-mcp-audiense-insights",
+        "price": "Free local server; requires an Audiense account with AUDIENSE_CLIENT_ID and AUDIENSE_CLIENT_SECRET",
+        "users": "213 installs on LobeHub",
+        "rating": "0 ratings (0.0/5)",
+        "complaints": "README says this repository is no longer maintained; local npx install and Audiense API credentials required; 8 tools; category social."
+      },
+      {
+        "name": "YouTube MCP Server",
+        "url": "https://market.lobehub.com/api/v1/plugins/zubeidhendricks-youtube-mcp-server",
+        "price": "Free local server; requires a YouTube Data API key (YOUTUBE_API_KEY)",
+        "users": "199 installs on LobeHub",
+        "rating": "0 ratings (unvalidated listing)",
+        "complaints": "Open issue #32 reports 8 MCP spec conformance violations; issue #35 says the Smithery install link stops working Oct 31; local npm install and YouTube Data API key required; YouTube-only."
+      },
+      {
+        "name": "TikTok MCP",
+        "url": "https://market.lobehub.com/api/v1/plugins/seym0n-tiktok-mcp",
+        "price": "Free local server; requires a TikNeuron account and TIKNEURON_MCP_API_KEY",
+        "users": "167 installs on LobeHub",
+        "rating": "0 ratings (unvalidated listing)",
+        "complaints": "Local node path install (node path\\build\\index.js), requires a TikNeuron account and API key, issue #1 reports the Glama listing is missing a Dockerfile, and tools cover TikTok videos only."
+      },
+      {
+        "name": "EveryInfra: TikTok, Instagram, Amazon & SERP Data",
+        "url": "https://market.lobehub.com/api/v1/plugins/everyinfra",
+        "price": "From $0.56 per 1,000 data requests; search $0.69 to $2.78 per 1,000 requests; API key required",
+        "users": "89 installs on LobeHub",
+        "rating": "0 ratings (validated listing, 25 tools)",
+        "complaints": "Requires EVERYINFRA_API_KEY and charges per request; no creator history, gains or spike dates are listed; broad scraping and SERP focus."
+      },
+      {
+        "name": "Instagram MCP Server",
+        "url": "https://market.lobehub.com/api/v1/plugins/hasdata-instagram-mcp",
+        "price": "Free tier $0/mo (100 tool calls); Startup $49/mo; Basic $99/mo; API key required",
+        "users": "54 installs on LobeHub",
+        "rating": "0 ratings (validated listing, 7 tools)",
+        "complaints": "Instagram-only public data, requires HASDATA_API_KEY, and paid tiers start at $49/mo after the 100-call free tier; no cross-platform creator grade or history."
+      }
+    ],
+    "sources": [
+      "https://lobehub.com/mcp/audienseco-mcp-audiense-insights",
+      "https://lobehub.com/mcp/zubeidhendricks-youtube-mcp-server",
+      "https://lobehub.com/mcp/seym0n-tiktok-mcp",
+      "https://lobehub.com/mcp/everyinfra",
+      "https://lobehub.com/mcp/hasdata-instagram-mcp",
+      "https://lobehub.com/api/mcp"
+    ]
+  },
+  "voice": {
+    "evidence": "LobeHub listings in this niche carry 0 ratings and no written LobeHub reviews, so I read App Store reviews of creator analytics apps buyers use and GitHub issues of the closest MCP rivals. The recurring complaints are paywalls before any data is visible (Social Stats Widget: 'In-app purchase is NOT optional'), noisy dashboards that list problems without a next action (vidIQ: 'noisy and not collaborative'), and install/config friction on MCP servers (YouTube MCP issue #32 and issue #35, TikTok MCP issue #1, Audiense README deprecation). Taken over: a keyless $0.01 x402 call and a Free 50-call plan show real data before any subscription, the compact default returns only the fields needed for vetting, and the hosted endpoint removes local install and source API keys.",
+    "quotes": [
+      {
+        "text": "The in-app purchase which gives you access to “Social Stats Pro” is required to do anything in the app. You cannot even add a single account just to see what the UI looks like unless you purchase the subscription or enable its free trial.",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=1533776006/sortBy=mostRecent/json"
+      },
+      {
+        "text": "The app is incredibly noisy; there’s like 1 million features it’s impossible to figure out what to do first. It tells you what all the problems are, but it doesn’t give you a single indication on what to do next.",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=1458235345/sortBy=mostRecent/json"
+      }
+    ],
+    "sources": [
+      "https://itunes.apple.com/us/rss/customerreviews/id=1533776006/sortBy=mostRecent/json",
+      "https://itunes.apple.com/us/rss/customerreviews/id=1458235345/sortBy=mostRecent/json",
+      "https://github.com/ZubeidHendricks/youtube-mcp-server/issues/32",
+      "https://github.com/Seym0n/tiktok-mcp/issues/1",
+      "https://github.com/AudienseCo/mcp-audiense-insights"
+    ]
+  },
+  "synthesis": {
+    "evidence": "The staged LobeHub listing keeps the live product title SocialBlade Creator Stats: Influencer Vetting & Creator Analytics and leads with the sponsorship vetting job, 18 read-only tools, the four video platforms and the exact prices. It takes over what the rivals prove buyers need: a quick free check before paying (Audiense, YouTube MCP Server and TikTok MCP are free only because they are local servers, while HasData gives 100 free calls), broad social coverage (EveryInfra covers many sources) and clear pricing (HasData states its tiers). It fixes their gaps: no deprecated package, no local install, no source API key or account for x402, 15-day history with 7/30/90-day gains and spike dates in one call, a compact 12-field default with fields and limit controls, and 18 tools spanning SocialBlade, Instagram, Snapchat, X, Pinterest, dev.to, Europeana, MangaDex, the Met, NASA and PeerTube. No rival names, branding, assets or code are copied; the manifest and README are product-specific.",
+    "sources": [
+      "https://lobehub.com/mcp",
+      "https://mcpize.com/mcp/socialblade-creator-stats",
+      "https://github.com/benthepythondev00/socialblade-creator-stats"
+    ]
+  },
+  "economics": {
+    "evidence": "Listing on LobeHub is free (no listing fee stated at https://market.lobehub.com/s/publish-mcp). Revenue stays on the existing MCPize product: Free 50 calls/mo, Pro $9/mo, Business $29/mo, or $0.01 USDC on Base per x402 call. Against rivals, Audiense, YouTube MCP Server and TikTok MCP are free local servers that need the buyer's own API account or key, EveryInfra charges from $0.56 per 1,000 data requests plus its key, and HasData charges $49/mo after 100 free calls; our $0.01 per-call and $9/mo entry sits below HasData and EveryInfra for a multi-platform creator lookup, while a keyless x402 call removes the subscription barrier. Incremental cost is the existing MCPize gateway and Apify actor usage per call, near zero for a listing. Expected conversion is small because the whole LobeHub niche has low install counts (top rival 213 installs, 0 ratings); payback is immediate at the first paid call or plan. Kill criteria: 0 installs and 0 anonymous tool calls from LobeHub by day 30, or 0 paid x402/MCPize conversions by day 60; keep the staged kit and do not spend on promotion.",
+    "sources": [
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://mcpize.com/mcp/socialblade-creator-stats",
+      "https://everyinfra.com/en/mcp-server",
+      "https://hasdata.com/mcp/instagram"
+    ]
+  },
+  "distribution": {
+    "evidence": "The listing is found through LobeHub search and categories using tags socialblade, creator analytics, influencer vetting, youtube, tiktok, instagram, twitch, creator stats and remote mcp; the description answers the exact buyer prompts for SocialBlade stats, creator analytics and cross-platform creator vetting. The manifest carries cloudEndpoint so LobeHub clients connect without install. Outside LobeHub, the same product is already on MCPize, the Official MCP Registry (io.github.benthepythondev00/socialblade-creator-stats 1.0.7) and Glama; LobeHub auto-translates the en-US listing into other locales. No paid ads, signup, outreach or community posts are sent by this job; any community note stays a draft for Ben. Measure organic search rank and installCount from the public LobeHub plugin API, and record referral, first useful use and paid use separately.",
+    "sources": [
+      "https://lobehub.com/mcp",
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://glama.ai/mcp/connectors/io.github.benthepythondev00/socialblade-creator-stats",
+      "https://mcpize.com/mcp/socialblade-creator-stats"
+    ]
+  },
+  "launch": {
+    "evidence": "Day 1 after the shared GitHub login: finish lhm login with the saved LobeHub session, verify lhm github status shows benthepythondev00 connected with read:user, read:org and user:email, sync the updated manifest, package, README and LICENSE to the public repo, then publish only after new-listing approval. Day 2-3: verify anonymous public plugin API 200 and public page 200 show the exact name, 18 tools, icon and endpoint; record listingStatus, publicUrl and receipt separately; never resubmit while pending or live. Day 4-7: read LobeHub ranks for the six terms, read installCount, and record referral, first anonymous tools/list or get_creator_stats use, and paid x402 or MCPize use separately. Working if the listing is public with 18 tools and gets 1 install and 1 anonymous call by day 14; not working if 0 installs and 0 calls by day 30, in which case keep the staged kit and try a different distribution surface. Volume policy: keep what sticks, do not repeat this directory for other servers without a new signal.",
+    "sources": [
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://lobehub.com/mcp",
+      "https://mcpize.com/mcp/socialblade-creator-stats"
+    ]
+  },
+  "learn": {
+    "evidence": "This category has no teardown playbook yet, so this frame is the first LobeHub creator-analytics teardown: installs are low (top five 54 to 213), ratings are zero, and the main gate is publisher identity rather than discovery. Lesson for later LobeHub jobs: verify the live MCP tools/list and current pricing before publishing because the manifest repo can lag the hosted server (the existing repo copy had 5 tools and Free 100/Pro 1,000/Business 5,000, while the live server on 2026-12-21 had 18 tools, version 2.14.7 and Free 50/mo, Pro $9/mo, Business $29/mo); run lhm plugin init or fetch tools/list and pass the updated --dir manifest. Reuse the shared GitHub publisher login card instead of opening another login card.",
+    "sources": [
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://mcpize.com/mcp/socialblade-creator-stats",
+      "https://github.com/benthepythondev00/socialblade-creator-stats"
+    ]
+  },
+  "extra1": {
+    "evidence": "No third-party directory claim is involved: this is the product owner's own GitHub repo (benthepythondev00/socialblade-creator-stats) published through LobeHub's official CLI. The publish skill at https://market.lobehub.com/s/publish-mcp states: 'You must own the repo or have push access. If not, stop and use the Submit MCP button at lobehub.com/mcp.' It also states: 'There is no token-only, non-interactive publish path; do not look for one.' The owner account benthepythondev00 already has push/admin access to the repo, so no claim card is needed; the only human prerequisite is the shared GitHub publisher login.",
+    "sources": [
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://github.com/benthepythondev00/socialblade-creator-stats"
+    ]
+  },
+  "extra2": {
+    "evidence": "Staged listing text is updated from the old manifest repo copy (5 tools, version 1.0.2, Free 100 calls/mo, Pro $9/1,000, Business $29/5,000) to the live server on 2026-12-21: 18 read-only tools, server version 2.14.7, SocialBlade grade/ranks/15-day history/7-30-90-day gains/spike dates for YouTube, TikTok, Instagram and Twitch, keyless x402 at $0.01 USDC on Base, Free 50 calls/mo, Pro $9/mo and Business $29/mo. The title stays SocialBlade Creator Stats: Influencer Vetting & Creator Analytics, with description, tags, icon, homepage and cloudEndpoint in socialblade-creator-stats/lobehub/lhm.plugin.json. No product code, price or existing listing was changed.",
+    "sources": [
+      "https://mcpize.com/mcp/socialblade-creator-stats",
+      "https://github.com/benthepythondev00/socialblade-creator-stats",
+      "https://socialblade-creator-stats.mcpize.run/mcp"
+    ]
+  },
+  "extra3": {
+    "evidence": "Platform and data risk: LobeHub publish is free but needs browser OAuth for lhm login and the isolated GitHub publisher connection, and allows 10 publish/import attempts per account per hour; repository enrichment crawls GitHub README and package metadata. The listing points to https://socialblade-creator-stats.mcpize.run/mcp, so if MCPize or an upstream source (SocialBlade, Instagram, Snapchat, X, Pinterest, dev.to, Europeana, MangaDex, the Met, NASA, PeerTube) changes access, the tool returns structured status or errors and the listing does not claim guaranteed coverage. Copy states public pages/APIs only, no source login or cookies, Instagram history null without SocialBlade login, and no affiliation with SocialBlade or other sources. Tool caps (10 profiles/links, 50 records, 100 ranked creators) limit runaway calls. No external checkout or rival marketplace link is placed in the listing; support, privacy and docs stay non-promotional.",
+    "sources": [
+      "https://market.lobehub.com/s/publish-mcp",
+      "https://mcpize.com/mcp/socialblade-creator-stats"
+    ]
+  },
+  "extra4": {
+    "skipped": "because this job adds only LobeHub listing metadata, docs and one unit test; it does not touch the crawl suite or pages owned by other open PRs."
+  },
+  "extra5": {
+    "evidence": "Upstream code license is MIT in the product repo root LICENSE (Copyright 2026 benthepythondev), read at https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/LICENSE; the public manifest repo benthepythondev00/socialblade-creator-stats currently has no LICENSE file, so the staged kit includes an MIT LICENSE copy to sync there before publish.",
+    "sources": [
+      "https://github.com/benthepythondev00/apify-web-data-mcp/blob/main/LICENSE",
+      "https://github.com/benthepythondev00/socialblade-creator-stats"
+    ]
+  },
+  "extra6": {
+    "skipped": "because this is not a Shopify app and the job touches no embedded app surface, Shopify billing or checkout."
+  },
+  "extra7": {
+    "skipped": "because this job is not the apec-jobs-scraper slot decision and does not change that listing; no ship decision is requested while LobeHub publish is blocked on GitHub login."
+  },
+  "weakSpots": "No teardown playbook exists for platform:lobehub yet, so this frame is its first teardown. LobeHub creator/social listings have 0 ratings and no written LobeHub reviews, so complaints were read from rival GitHub issues and README limits plus App Store reviews of adjacent creator analytics apps. Live plan data on MCPize on 2026-12-21 is inconsistent: plan records show Pro quota_requests 1224 and Business 3945 while the plan descriptions, FAQ and tool descriptions show Pro $9/1,234 and Business $29/3,977, and the product repo server.json is behind both at 1,111/3,580; the staged listing therefore names Free 50 calls/mo and the $9/$29 monthly prices without repeating paid call quotas. The manifest repo benthepythondev00/socialblade-creator-stats still holds the older 5-tool manifest and Gemini CLI README until synced after login. LobeHub publishing is blocked on the shared GitHub publisher login (no saved GitHub session, no lhm credentials); no listing exists yet (public API 404, search total 0).",
+  "beatLeader": {
+    "rows": [
+      {
+        "name": "Audiense Insights MCP Server",
+        "url": "https://market.lobehub.com/api/v1/plugins/audienseco-mcp-audiense-insights",
+        "users": "213 installs on LobeHub",
+        "price": "Free local server; requires an Audiense account (AUDIENSE_CLIENT_ID, AUDIENSE_CLIENT_SECRET)",
+        "rating": "0 ratings (0.0/5)",
+        "complaints": [
+          {
+            "text": "This repository is no longer maintained.",
+            "url": "https://github.com/AudienseCo/mcp-audiense-insights"
+          }
+        ],
+        "missing": "Audiense report data only, no SocialBlade grades, subscriber history, gains or spike dates; deprecated local server requiring Audiense API credentials.",
+        "ours": "Hosted remote MCP with SocialBlade grade, ranks, 15-day history, 7/30/90-day gains and spike dates for four creator platforms, keyless x402 at $0.01 USDC on Base or Free 50 calls/mo.",
+        "presentation": {
+          "they": [
+            "icon",
+            "title-pattern",
+            "endpoints-shown",
+            "code-examples"
+          ],
+          "quote": "Requires environment variables for API credentials (AUDIENSE_CLIENT_ID, AUDIENSE_CLIENT_SECRET)",
+          "gap": []
+        }
+      },
+      {
+        "name": "YouTube MCP Server",
+        "url": "https://market.lobehub.com/api/v1/plugins/zubeidhendricks-youtube-mcp-server",
+        "users": "199 installs on LobeHub",
+        "price": "Free local server; requires a YouTube Data API key (YOUTUBE_API_KEY)",
+        "rating": "0 ratings (unvalidated listing)",
+        "complaints": [
+          {
+            "text": "MCP spec conformance: 8 requirements violated",
+            "url": "https://github.com/ZubeidHendricks/youtube-mcp-server/issues/32"
+          },
+          {
+            "text": "Smithery install link in README stops working Oct 31",
+            "url": "https://github.com/ZubeidHendricks/youtube-mcp-server/issues/35"
+          }
+        ],
+        "missing": "YouTube-only local npm server needing a Google API key; no TikTok, Instagram, Twitch or SocialBlade history; unvalidated listing.",
+        "ours": "Hosted remote endpoint covering YouTube, TikTok, Instagram and Twitch in one get_creator_stats call, with history, gains and spike dates, no source API key or local install.",
+        "presentation": {
+          "they": [
+            "icon",
+            "title-pattern",
+            "endpoints-shown",
+            "code-examples"
+          ],
+          "quote": "Requires setting environment variables for YouTube API keys (YOUTUBE_API_KEY, YOUTUBE_API_KEY2, YOUTUBE_API_KEY3)",
+          "gap": []
+        }
+      },
+      {
+        "name": "TikTok MCP",
+        "url": "https://market.lobehub.com/api/v1/plugins/seym0n-tiktok-mcp",
+        "users": "167 installs on LobeHub",
+        "price": "Free local server; requires a TikNeuron account and TIKNEURON_MCP_API_KEY",
+        "rating": "0 ratings (unvalidated listing)",
+        "complaints": [
+          {
+            "text": "Glama listing is missing Dockerfile",
+            "url": "https://github.com/Seym0n/tiktok-mcp/issues/1"
+          }
+        ],
+        "missing": "TikTok-only local node server with a manual path install and TikNeuron account; no cross-platform creator stats or historical growth.",
+        "ours": "Hosted remote endpoint with TikTok plus YouTube, Instagram and Twitch creator history, gains and spike dates, and keyless x402 billing without a TikNeuron-style account.",
+        "presentation": {
+          "they": [
+            "icon",
+            "title-pattern",
+            "endpoints-shown",
+            "code-examples"
+          ],
+          "quote": "Run the server using 'node path\\build\\index.js'.",
+          "gap": []
+        }
+      }
+    ],
+    "advantages": [
+      {
+        "text": "Keyless x402 pay-per-call at $0.01 USDC on Base is absent from all five LobeHub rivals, who either need a local server plus API key or charge per 1,000 requests.",
+        "test": "Live POST https://socialblade-creator-stats.mcpize.run/mcp on 2026-12-21 returned HTTP 402 x402 challenge maxAmountRequired 10000 (recorded in socialblade-creator-stats/lobehub/evidence/live-probe-2026-12-21.txt)."
+      },
+      {
+        "text": "Cross-platform SocialBlade history, 7/30/90-day gains and spike dates in one call; Audiense, YouTube MCP Server, TikTok MCP and HasData return platform-specific content or current numbers only.",
+        "test": "Live tools/list returned 18 tools, get_creator_stats accepts 1-10 profiles across YouTube/TikTok/Instagram/Twitch and description lists grade, ranks, history, gains and spike dates (evidence/live-probe-2026-12-21.txt); unit test test_manifest_tools_match_canonical_server checks the schema."
+      },
+      {
+        "text": "Compact 12-field default output with fields selection and limit cap avoids token bloat and runaway calls, a gap not addressed on the rival LobeHub pages.",
+        "test": "Live tools/list get_creator_stats inputSchema has fields (maxItems 60) and limit (1-90, default 15); checked by tests/test_socialblade_lobehub_manifest.py::test_manifest_tools_match_canonical_server and the live probe."
+      }
+    ]
+  }
+}
