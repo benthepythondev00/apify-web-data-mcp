@@ -1,0 +1,42 @@
+MCPHubs premise and duplicate checks for SocialBlade Creator Stats
+Date: 2026-12-21 (UTC)
+Job: job_2a399e1ea0854507
+Store key: mcphubs-socialblade-creator-stats
+
+Public directory data (anonymous, no cookies):
+- https://www.mcphubs.ai/servers loads Firestore project mcphubs collection servers.
+- GET https://firestore.googleapis.com/v1/projects/mcphubs/databases/(default)/documents/servers (paginated): 3867 documents.
+- Matches across those 3867 documents for socialblade, creator stats, influencer, youtube analytics, mcpize, benthepythondev: 0.
+- GET https://firestore.googleapis.com/v1/projects/mcphubs/databases/(default)/documents/pending_servers (paginated): 61 documents, all status=pending; matches for socialblade, creator stats, influencer, mcpize, benthepythondev: 0.
+- https://www.mcphubs.ai/sitemap.xml: 5606 <loc> entries, 3863 server detail pages (https://www.mcphubs.ai/servers/<id>), 0 socialblade entries.
+
+Search behavior:
+- /_next/static/chunks/app/servers/page-4335f5aac126b40f.js filters the servers list with name.toLowerCase().includes(q) || description.toLowerCase().includes(q), sorted createdAt desc, 30 per page.
+- Same filter over the 3867 documents: socialblade 0, creator stats 0, influencer 0, youtube analytics 0, youtube 26, tiktok 1. Our rank before: not found of 3867.
+
+Submit form:
+- https://www.mcphubs.ai/submit HTTP 200, https://www.mcphubs.ai/sign-in HTTP 200, https://www.mcphubs.ai/terms HTTP 200 (last updated 4/18/2025).
+- /_next/static/chunks/app/submit/page-7042af3f615d7029.js: submit handler returns to /sign-in with toast "Please sign in to submit a server or client" when no Firebase auth user. Form constraints: description maxLength 150; required name, description, longDescription, instructions, useCases; at least one tag; logo accept image/* max 2 MB.
+- Sign-in page offers Google, GitHub, Email and Password, and "Sign up".
+- Submit writes a pending_servers document with status "pending", approvedAt null, creator {id, name, photoURL}. Public /servers reads approved servers only.
+
+Account/session check:
+- /home/paseo/.secrets: no mcphubs file, no web-mcphubs-ai-state.json.
+- Engine settings web_sessions: no web_mcphubs_ai.
+- /home/paseo/.secrets/browser-profiles: no mcphubs profile.
+- Engine logins vault: 55 entries, none for mcphubs.
+- Job rules: no spend, signup, outreach or permission changes.
+
+Product live checks:
+- POST https://socialblade-creator-stats.mcpize.run/mcp initialize: HTTP 200, serverInfo {name: "SocialBlade Creator Stats", version: "2.14.7", websiteUrl: "https://mcpize.com/mcp/socialblade-creator-stats"}.
+- POST tools/list: 18 tools.
+- https://mcpize.com/mcp/socialblade-creator-stats HTTP 200; title "Influencer Vetting MCP: SocialBlade Creator Analytics & 17 More Tools"; live tool descriptions state Free 50/mo, Pro $9/1,234, Business $29/3,977, $0.01 USDC on Base via x402.
+- https://mcpize.com/mcp/socialblade-creator-stats?utm_source=mcphubs&utm_medium=directory HTTP 200.
+- https://github.com/benthepythondev00/socialblade-creator-stats HTTP 200.
+- Icon: socialblade-creator-stats/icon.png, 512x512 RGBA PNG, 10088 bytes.
+
+Rival MCPHubs pages opened (HTTP 200):
+- https://www.mcphubs.ai/servers/9f7394aa-d5d4-466e-af67-6e4eca49cdd2 (TikTok MCP)
+- https://www.mcphubs.ai/servers/5d8b75b1-b0b7-4d29-9cc9-51d007423a4d (Instagram Engagement MCP)
+- https://www.mcphubs.ai/servers/26599450-4010-49a1-a28a-aa0dd06bb5bb (YouTube transcript extractor for your LLM)
+- https://www.mcphubs.ai/servers/ee851d6f-bf8d-4e81-9134-03f490f44ad2 (Audiense Insights MCP Server)
