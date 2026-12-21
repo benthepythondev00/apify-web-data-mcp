@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instagram audience quality audit input",
+  "description": "Add the Instagram accounts to audit. No login is needed; a session cookie is optional and switches the sample to real followers.",
+  "type": "object",
+  "properties": {
+    "usernames": {
+      "title": "Instagram accounts",
+      "type": "array",
+      "default": [
+        "humansofny"
+      ],
+      "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One audit (one charge) per account.",
+      "items": {
+        "type": "string",
+        "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One audit (one charge) per account."
+      }
+    },
+    "sampleSize": {
+      "title": "Accounts sampled per audit",
+      "type": "integer",
+      "default": 100,
+      "minimum": 10,
+      "maximum": 200,
+      "description": "How many audience accounts are looked up and scored. 100 gives a score within about 10 points; the price per audit is the same."
+    },
+    "includeSample": {
+      "title": "Include the scored sample",
+      "type": "boolean",
+      "default": true,
+      "description": "Adds every sampled account with its signals to the report row, so each flag can be checked by hand."
+    },
+    "sessionCookie": {
+      "title": "Your Instagram sessionid (optional)",
+      "type": "string",
+      "isSecret": true,
+      "description": "Leave empty to sample the people who comment on the latest posts (no login). With your own sessionid cookie the sample is the account's newest followers and the report adds an estimated real follower count. Use a spare account: Instagram may limit accounts that read many follower lists.",
+      "writeOnly": true
+    }
+  }
+}

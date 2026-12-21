@@ -1,0 +1,501 @@
+{
+  "name": "benthepythondev--instagram-audience-quality-score",
+  "title": "benthepythondev/instagram-audience-quality-score",
+  "description": "This tool calls the Actor \"benthepythondev/instagram-audience-quality-score\" and retrieves its output results.\nActor description: Audience quality score for any public Instagram account: samples 100 people from its audience, looks up each profile and returns the share of likely fake or bot accounts, a 0-100 score, an A-F grade and the reasons, plus every sampled account. $0.30 per audit, no login needed.",
+  "inputSchema": {
+    "title": "Instagram audience quality audit input",
+    "description": "Add the Instagram accounts to audit. No login is needed; a session cookie is optional and switches the sample to real followers.",
+    "type": "object",
+    "properties": {
+      "usernames": {
+        "title": "Instagram accounts",
+        "type": "array",
+        "default": [
+          "humansofny"
+        ],
+        "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One audit (one charge) per account.\nExample values: [\"humansofny\"]",
+        "items": {
+          "title": "Instagram accounts",
+          "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One audit (one charge) per account.",
+          "type": "string"
+        },
+        "examples": [
+          "humansofny"
+        ]
+      },
+      "sampleSize": {
+        "title": "Accounts sampled per audit",
+        "type": "integer",
+        "default": 100,
+        "minimum": 10,
+        "maximum": 200,
+        "description": "How many audience accounts are looked up and scored. 100 gives a score within about 10 points; the price per audit is the same.\nExample values: 100",
+        "examples": [
+          100
+        ]
+      },
+      "includeSample": {
+        "title": "Include the scored sample",
+        "type": "boolean",
+        "default": true,
+        "description": "Adds every sampled account with its signals to the report row, so each flag can be checked by hand.\nExample values: true",
+        "examples": [
+          true
+        ]
+      },
+      "sessionCookie": {
+        "title": "Your Instagram sessionid (optional)",
+        "type": "string",
+        "isSecret": true,
+        "description": "Leave empty to sample the people who comment on the latest posts (no login). With your own sessionid cookie the sample is the account's newest followers and the report adds an estimated real follower count. Use a spare account: Instagram may limit accounts that read many follower lists."
+      },
+      "waitSecs": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 45,
+        "default": 30,
+        "description": "Max seconds (0\u201345, default 30) to cap the wait for the Actor run to reach terminal state. For long-running Actors the response returns at the cap with the current run status; follow `nextStep` to poll via get-actor-run. Set to 0 to fire-and-forget."
+      }
+    },
+    "$id": "https://apify.com/mcp/benthepythondev--instagram-audience-quality-score/schema.json"
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "runId": {
+        "type": "string",
+        "description": "Actor run ID"
+      },
+      "apifyConsoleUrl": {
+        "type": "string",
+        "description": "Personalized Apify Console link to the run; present only for Console sessions"
+      },
+      "actorId": {
+        "type": "string",
+        "description": "Stable Apify Actor ID from the run record"
+      },
+      "actorName": {
+        "type": "string",
+        "description": "\"username/actor-name\""
+      },
+      "status": {
+        "type": "string",
+        "description": "Run status: READY | RUNNING | TIMING-OUT | TIMED-OUT | ABORTING | ABORTED | SUCCEEDED | FAILED"
+      },
+      "statusMessage": {
+        "type": "string",
+        "description": "Pass-through from Apify run.statusMessage"
+      },
+      "exitCode": {
+        "type": "number",
+        "description": "Actor process exit code; populated for terminal states (especially FAILED)"
+      },
+      "startedAt": {
+        "type": "string",
+        "description": "ISO timestamp when the run started"
+      },
+      "finishedAt": {
+        "type": "string",
+        "description": "ISO timestamp when the run finished (terminal states only)"
+      },
+      "stats": {
+        "type": "object",
+        "description": "Run statistics",
+        "properties": {
+          "runTimeSecs": {
+            "type": "number"
+          },
+          "computeUnits": {
+            "type": "number"
+          },
+          "memMaxBytes": {
+            "type": "number"
+          }
+        }
+      },
+      "storages": {
+        "type": "object",
+        "description": "Dataset and key-value store metadata, keyed by alias. \"default\" is always the primary entry.",
+        "properties": {
+          "datasets": {
+            "type": "object",
+            "description": "Map of dataset alias \u2192 metadata. Key \"default\" is always the run's primary dataset.",
+            "properties": {
+              "default": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Dataset ID"
+                  },
+                  "apifyConsoleUrl": {
+                    "type": "string",
+                    "description": "Personalized Apify Console link to the dataset; present only for Console sessions"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "itemCount": {
+                    "type": "number"
+                  },
+                  "inflatedBytes": {
+                    "type": "number",
+                    "description": "Approximate uncompressed byte size of the dataset. Use with itemCount to pick limit/fields before fetching."
+                  },
+                  "fields": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Paths that work as a fields selection (e.g. [\"results\", \"metadata.url\"]); an array field appears by its top-level name."
+                  },
+                  "itemsSchema": {
+                    "type": "object",
+                    "description": "JSON Schema for rows in the dataset at `storages.datasets.default.id`: the field names and types the Actor declares. It describes the row shape and is not part of the response, which does not include the rows either. Its top-level field names work in the `fields` selection of `get-dataset-items`.",
+                    "properties": {
+                      "record_type": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "username": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "error": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "followers": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "following": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "is_verified": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "sample_source": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "sample_size": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "suspicious_accounts": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "suspicious_share_pct": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "audience_quality_score": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "grade": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "estimated_real_followers": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "private_share_pct": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "verified_in_sample": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "generic_comment_share_pct": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "signal_counts": {
+                        "type": [
+                          "object",
+                          "null"
+                        ]
+                      },
+                      "top_reasons": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "signal_breakdown": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "flagged_usernames": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "method": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "note": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "sample": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "scraped_at": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            "required": [
+              "default"
+            ],
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Dataset ID"
+                },
+                "apifyConsoleUrl": {
+                  "type": "string",
+                  "description": "Personalized Apify Console link to the dataset; present only for Console sessions"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "itemCount": {
+                  "type": "number"
+                },
+                "inflatedBytes": {
+                  "type": "number",
+                  "description": "Approximate uncompressed byte size of the dataset. Use with itemCount to pick limit/fields before fetching."
+                },
+                "fields": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Paths that work as a fields selection (e.g. [\"results\", \"metadata.url\"]); an array field appears by its top-level name."
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "keyValueStores": {
+            "type": "object",
+            "description": "Map of key-value store alias \u2192 metadata. Key \"default\" is always the run's primary store.",
+            "properties": {
+              "default": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Key-value store ID"
+                  },
+                  "apifyConsoleUrl": {
+                    "type": "string",
+                    "description": "Personalized Apify Console link to the store; present only for Console sessions"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "keyCount": {
+                    "type": "number",
+                    "description": "Total number of keys (omitted when truncated)"
+                  },
+                  "keys": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Up to 50 key names"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            "required": [
+              "default"
+            ],
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Key-value store ID"
+                },
+                "apifyConsoleUrl": {
+                  "type": "string",
+                  "description": "Personalized Apify Console link to the store; present only for Console sessions"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "keyCount": {
+                  "type": "number",
+                  "description": "Total number of keys (omitted when truncated)"
+                },
+                "keys": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Up to 50 key names"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          }
+        }
+      },
+      "output": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "description": "Links to the run's results, keyed by the names the Actor gives its outputs. Links to the default dataset and key-value store open without a token. Absent when the Actor defines no outputs, and in abort responses."
+      },
+      "tip": {
+        "type": "object",
+        "description": "Advisory guidance RAG Web Browser wrote to its key-value store under the reserved \"TIP\" key",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "Truncated to 300 characters, with a trailing ellipsis if the Actor's message was longer"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "info",
+              "warning"
+            ],
+            "description": "Omitted when the Actor wrote an unrecognized level"
+          },
+          "recommendedActorId": {
+            "type": "string",
+            "description": "Apify Actor ID the tip recommends, when it names one"
+          },
+          "caveat": {
+            "type": "string",
+            "description": "Present when this session cannot run the Actor the tip recommends"
+          }
+        },
+        "required": [
+          "message"
+        ]
+      },
+      "summary": {
+        "type": "string",
+        "description": "Past-tense summary of the run state"
+      },
+      "nextStep": {
+        "type": "string",
+        "description": "One primary follow-up action with identifiers interpolated"
+      },
+      "usageNotice": {
+        "type": "string",
+        "description": "Present when the account is close to its monthly usage limit: what the user can do before runs get blocked. Pass it on to the user."
+      }
+    },
+    "required": [
+      "runId",
+      "actorId",
+      "status",
+      "storages",
+      "summary",
+      "nextStep"
+    ]
+  },
+  "annotations": {
+    "title": "benthepythondev/instagram-audience-quality-score",
+    "readOnlyHint": false,
+    "destructiveHint": true,
+    "openWorldHint": true
+  },
+  "execution": {
+    "taskSupport": "optional"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "instagram-audience-quality": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=benthepythondev/instagram-audience-quality-score",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# Instagram Audience Quality MCP
+
+> Hosted Streamable HTTP MCP server for the Apify Actor benthepythondev/instagram-audience-quality-score. Audit a public Instagram account's audience: fake-follower share, 0 to 100 quality score, A to F grade, top reasons and every sampled account. $0.30 per audited account on Free ($0.255 on Gold and above), no Instagram login needed.
+
+- Endpoint: https://mcp.apify.com/?tools=benthepythondev/instagram-audience-quality-score
+- Tool: `benthepythondev--instagram-audience-quality-score` plus `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`
+- Auth: Apify OAuth on first connect, or `Authorization: Bearer <APIFY_TOKEN>`
+- Apify Actor: https://apify.com/benthepythondev/instagram-audience-quality-score
+- Owned setup page: https://listingrail.com/tools/instagram-audience-quality-score/
+- Glama connector: https://glama.ai/mcp/connectors/io.github.benthepythondev00/instagram-audience-quality
+- Official MCP Registry: io.github.benthepythondev00/instagram-audience-quality version 1.0.0
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/README.md): overview, copy-paste configs for Claude, ChatGPT and Cursor, pricing, limits and FAQ.
+- [Client setup](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/mcp/README.md): exact configs for Claude Desktop, Claude Code, Cursor, ChatGPT and Responses API.
+- [Prompt examples](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/prompts.md): natural-language prompts with expected tool calls and agent guardrails.
+
+## Machine-readable files
+
+- [mcp.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/mcp.json): generic remote server config.
+- [input-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/input-schema.json): clean JSON Schema for tool inputs.
+- [dataset-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/dataset-schema.json): clean JSON Schema for one audit row.
+- [tool-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/tool-schema.json): live MCP tool descriptor captured on 2026-12-21.
+- [sample-output.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/examples/sample-output.json): three real rows from run uucxxm2biZHYaiyFr (2026-12-21).
+
+## Key facts
+
+- Cost: $0.30 per audited account on Free, $0.285 Bronze, $0.27 Silver, $0.255 Gold and above; $0.00005 start event on Free. One audit covers 10 to 200 sampled accounts.
+- Free outcomes: missing, private or unreadable accounts are listed in the run summary and not charged.
+- Inputs: usernames, sampleSize (10 to 200, default 100), includeSample (default true), sessionCookie (optional secret), waitSecs (0 to 45, default 30).
+- Grades: A from 85, B from 70, C from 55, D from 40, F below 40. Under 50 sampled accounts returns not enough sample.
+- The score is a heuristic screen, not proof that an account is fake. Independent product, not affiliated with Instagram or Meta.

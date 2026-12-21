@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instagram audience quality audit dataset row",
+  "description": "One row per audited Instagram account (record_type audit) or per account that could not be audited (record_type error, not charged).",
+  "type": "object",
+  "properties": {
+    "record_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "audit (charged) or error (account not audited, not charged)"
+    },
+    "username": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Audited account"
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Profile link"
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Error rows only: missing, private or unread"
+    },
+    "followers": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Follower count of the audited account"
+    },
+    "following": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Accounts it follows"
+    },
+    "is_verified": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Audited account is verified"
+    },
+    "sample_source": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "commenters (no login) or followers (your session)"
+    },
+    "sample_size": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Sampled accounts that were looked up"
+    },
+    "suspicious_accounts": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Sampled accounts scoring 50+ suspicion points"
+    },
+    "suspicious_share_pct": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Share of the sample that looks fake or bot-like, percent"
+    },
+    "audience_quality_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "100 minus the suspicious share"
+    },
+    "grade": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "A to F, or 'not enough sample' when fewer than 50 accounts could be sampled"
+    },
+    "estimated_real_followers": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Followers times the real share; follower samples only"
+    },
+    "private_share_pct": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Share of private accounts in the sample"
+    },
+    "verified_in_sample": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Verified accounts in the sample"
+    },
+    "generic_comment_share_pct": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Share of read comments that are emoji-only or stock praise; commenter samples only"
+    },
+    "signal_counts": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "How many sampled accounts show each signal"
+    },
+    "top_reasons": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "The three most common signals in plain words"
+    },
+    "signal_breakdown": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Every signal: its meaning, points, how many sampled accounts show it, their share in percent and their usernames"
+    },
+    "flagged_usernames": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Sampled accounts counted as suspicious (50+ points), so you can open a few and check"
+    },
+    "method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "How the sample was drawn"
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Confidence: accounts sampled against the follower count shown, and how far to trust the score"
+    },
+    "sample": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Each sampled account: username, counts, signals and suspicion points"
+    },
+    "scraped_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Time of the audit, UTC"
+    }
+  }
+}
