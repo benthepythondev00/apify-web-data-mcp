@@ -1,0 +1,32 @@
+mcp.tc premise and duplicate checks for SocialBlade Creator Stats
+Date: 2026-12-21 (UTC)
+Job: job_ee68cade73c34ca8
+Store key: mcp-tc-socialblade-creator-stats
+
+Public directory data (anonymous, no cookies):
+- GET https://mcp.tc/directory?q=socialblade HTTP 200, "Showing 0 of 2,657", "No servers match. Try a vendor name such as Cloudflare, or clear the filters."
+- GET https://mcp.tc/directory?q=creator%20stats HTTP 200, 1 result (/i/fchq, Fortnite islands), not this server.
+- GET https://mcp.tc/directory?q=influencer HTTP 200, 5 results (b2b-influencers, handlehaul, hypeauditor, onbriefing, transformer), none is this server.
+- GET https://mcp.tc/directory?q=youtube HTTP 200, 29 results, none is this server.
+- GET https://mcp.tc/i/socialblade-creator-stats HTTP 404.
+- GET https://mcp.tc/i/mcp-tc-socialblade-creator-stats HTTP 404.
+- GET https://mcp.tc/search?q=socialblade HTTP 404 (no such route; directory search is /directory?q=).
+
+Submit form:
+- GET https://mcp.tc/submit HTTP 200. Form fields: url (required), note (maxlength 500), notify (optional email), website (hidden honeypot, tabindex -1), t (hidden token).
+- Page text: "No account needed", "usually within minutes, or after a person's review when we can't tell who makes it", "One listing per server. If it's already here, you go straight to its page."
+- Terms https://mcp.tc/terms HTTP 200: automatic listing needs a known maker (domain or maker's own repository or independent public sources), a name and description, and a hosted server that answered over Streamable HTTP with a known sign-in method. Our server card names the publisher repository and websiteUrl https://mcpize.com/mcp/socialblade-creator-stats.
+
+Rival mcp.tc pages opened (HTTP 200):
+- https://mcp.tc/i/hypeauditor (HypeAuditor: OAuth sign-in, vendor plan)
+- https://mcp.tc/i/b2b-influencers (B2B Influencers by CreatorCrawl: no sign-in)
+- https://mcp.tc/i/handlehaul (HandleHaul: needs an API key, credits; pricing page https://handlehaul.com/pricing shows $49/mo entry plans read 2026-12-21)
+
+Product live checks:
+- POST https://socialblade-creator-stats.mcpize.run/mcp initialize: HTTP 200, serverInfo {name: "SocialBlade Creator Stats", version: "2.14.7", websiteUrl: "https://mcpize.com/mcp/socialblade-creator-stats"}.
+- POST tools/list: HTTP 200, 18 tools (get_creator_stats, get_top_creators, get_instagram_videos, get_snapchat_profile, get_snapchat_stories, get_x_profile, get_x_post, search_pinterest, get_pinterest_pins, get_pinterest_profile, get_devto_latest_articles, get_devto_top_articles, get_devto_top_articles_by_org, search_europeana, list_metmuseum_departments, search_nasa_images, search_peertube_videos, search_mangadex_titles).
+- POST tools/call get_creator_stats {@mkbhd} keyless: HTTP 402, x402 challenge network base, maxAmountRequired "10000" ($0.01 USDC). No payment sent.
+- Icon: socialblade-creator-stats/icon.png, 512x512 RGBA PNG, 10088 bytes.
+
+Preparation PR:
+- https://github.com/benthepythondev00/api-selling/pull/3262 (job_07ece77bb0504b6d): state closed, title "docs(marketing): research untested marketplaces for SocialBlade Creator Stats".
