@@ -1,0 +1,2 @@
+Submit form https://mcp.directory/submit -> "Server Submitted! We'll review your server and publish it within 24 hours." (2026-12-21)
+Read-back https://mcp.directory/servers/socialblade-creator-stats -> HTTP 404 immediately after submission (pending_review)
