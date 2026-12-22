@@ -26,11 +26,11 @@ Tool call:
 
 Expected answer shape: one `audit` row for humansofny. A real run on 2026-12-21 returned score 74, grade B, 26 of 100 sampled commenters suspicious.
 
-## 2. Rank a shortlist cheaply
+## 2. Audit one account cheaply
 
 Prompt:
 
-> Audit @natgeo and @nasa in one run without the full per-account sample, then rank them by audience quality score.
+> Audit @natgeo without the full per-account sample, and report the score, grade and suspicious share.
 
 Tool call:
 
@@ -38,7 +38,7 @@ Tool call:
 {
   "name": "benthepythondev--instagram-audience-quality-score",
   "arguments": {
-    "usernames": ["natgeo", "nasa"],
+    "usernames": ["natgeo"],
     "sampleSize": 100,
     "includeSample": false,
     "waitSecs": 45
@@ -46,7 +46,7 @@ Tool call:
 }
 ```
 
-Expected answer shape: two `audit` rows. `includeSample: false` keeps the response smaller; the price is the same per audited account. The same 2026-12-21 run returned natgeo 96 (A, 4% suspicious) and nasa 91 (A, 9%).
+Expected answer shape: one `audit` row. `includeSample: false` keeps the response smaller; the price is the same per audited account. The 2026-12-21 run returned natgeo 96 (A, 4% suspicious) and nasa 91 (A, 9%). The live schema caps `usernames` at one item, so a shortlist needs one call per handle.
 
 ## 3. Vetting rule before a sponsorship
 
@@ -73,15 +73,26 @@ The tool accepts bare handles, `@handles` and profile links. Follow-up answers s
 
 Prompt:
 
-> Compare the engaged audiences of @natgeo and @nasa by running one audience quality audit with 100 commenters each. Explain which account has the higher suspicious share and name the signal that drives the difference.
+> Compare the engaged audiences of @natgeo and @nasa by running one audience quality audit with 100 commenters for each account. Explain which account has the higher suspicious share and name the signal that drives the difference.
 
-Tool call:
+Tool calls (one per account):
 
 ```json
 {
   "name": "benthepythondev--instagram-audience-quality-score",
   "arguments": {
-    "usernames": ["natgeo", "nasa"],
+    "usernames": ["natgeo"],
+    "sampleSize": 100,
+    "includeSample": false
+  }
+}
+```
+
+```json
+{
+  "name": "benthepythondev--instagram-audience-quality-score",
+  "arguments": {
+    "usernames": ["nasa"],
     "sampleSize": 100,
     "includeSample": false
   }
@@ -113,7 +124,7 @@ Tool call:
 Guardrails for agents:
 
 - Show the expected cost before the first paid run: $0.30 per audited account on Free, $0.255 on Gold and above.
-- Keep `usernames` bounded and deduplicated; each distinct account is one audit charge.
+- Send one username per call: the live schema caps `usernames` at one item. For a shortlist, call the tool once per handle; each audited account is one audit charge.
 - Use `sampleSize: 100` for screening. The price is the same from 10 to 200.
 - Treat the score as a screening heuristic, not proof that an account is fake.
 - Read the `SUMMARY` key-value record or the `record_type: "error"` rows for accounts that were missing, private or unreadable; those are not charged.

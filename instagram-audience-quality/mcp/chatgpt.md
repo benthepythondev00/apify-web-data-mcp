@@ -15,7 +15,7 @@ The connector exposes the same 5 tools as the other clients: `benthepythondev--i
 Prompt examples:
 
 - "Use the Instagram audience quality tool to audit @humansofny with 100 sampled accounts and tell me the grade, score and top reasons."
-- "Audit @natgeo and @nasa in one run, skip the full sample list, and rank them by audience quality score."
+- "Audit @natgeo and @nasa in separate calls (one account per call), skip the full sample list, and rank them by audience quality score."
 - "Compare two Instagram accounts' engaged audiences using the audience quality audit and explain which one has a higher suspicious share."
 
 ## Responses API MCP tool

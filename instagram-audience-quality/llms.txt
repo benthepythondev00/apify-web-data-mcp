@@ -21,13 +21,13 @@
 - [mcp.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/mcp.json): generic remote server config.
 - [input-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/input-schema.json): clean JSON Schema for tool inputs.
 - [dataset-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/dataset-schema.json): clean JSON Schema for one audit row.
-- [tool-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/tool-schema.json): live MCP tool descriptor captured on 2026-12-21.
+- [tool-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/schema/tool-schema.json): live MCP tool descriptor captured on 2026-12-22.
 - [sample-output.json](https://raw.githubusercontent.com/benthepythondev00/instagram-audience-quality-mcp/main/examples/sample-output.json): three real rows from run uucxxm2biZHYaiyFr (2026-12-21).
 
 ## Key facts
 
 - Cost: $0.30 per audited account on Free, $0.285 Bronze, $0.27 Silver, $0.255 Gold and above; $0.00005 start event on Free. One audit covers 10 to 200 sampled accounts.
 - Free outcomes: missing, private or unreadable accounts are listed in the run summary and not charged.
-- Inputs: usernames, sampleSize (10 to 200, default 100), includeSample (default true), sessionCookie (optional secret), waitSecs (0 to 45, default 30).
+- Inputs: usernames (one account per call, max 1 item), sampleSize (10 to 200, default 100), includeSample (default true), sessionCookie (optional secret), waitSecs (0 to 45, default 30).
 - Grades: A from 85, B from 70, C from 55, D from 40, F below 40. Under 50 sampled accounts returns not enough sample.
 - The score is a heuristic screen, not proof that an account is fake. Independent product, not affiliated with Instagram or Meta.

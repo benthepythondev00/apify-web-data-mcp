@@ -2,7 +2,7 @@
 
 [![Instagram Audience Quality MCP connector](https://glama.ai/mcp/connectors/io.github.benthepythondev00/instagram-audience-quality/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.benthepythondev00/instagram-audience-quality)
 
-Audit a public Instagram account's audience from an AI client. This hosted MCP server exposes the Apify Actor `benthepythondev/instagram-audience-quality-score` as the tool `benthepythondev--instagram-audience-quality-score`, plus Apify's four run helpers. It samples 100 audience profiles, looks up each one and returns a 0 to 100 audience quality score, an A to F grade, the suspicious share, the top reasons and every sampled account. One audit costs $0.30 per audited account on the Free plan ($0.255 on Gold and above) and needs no Instagram login.
+Audit a public Instagram account's audience from an AI client. This hosted MCP server exposes the Apify Actor `benthepythondev/instagram-audience-quality-score` as the tool `benthepythondev--instagram-audience-quality-score`, plus Apify's four run helpers. It samples 100 audience profiles, looks up each one and returns a 0 to 100 audience quality score, an A to F grade, the suspicious share, the top reasons and every sampled account. One audit costs $0.30 per audited account on the Free plan ($0.255 on Gold and above) and needs no Instagram login. Each call audits one account; the live input schema caps `usernames` at one item.
 
 - **Hosted MCP endpoint:** `https://mcp.apify.com/?tools=benthepythondev/instagram-audience-quality-score`
 - **Apify Actor page:** https://apify.com/benthepythondev/instagram-audience-quality-score
@@ -83,9 +83,9 @@ Details: `mcp/chatgpt.md`. Client overview: `mcp/README.md`.
 Full prompts with expected tool calls are in `prompts.md`. Short versions:
 
 - "Audit @humansofny's Instagram audience with 100 sampled accounts and include the scored sample. Report the grade, score, suspicious share and top three reasons."
-- "Audit @natgeo and @nasa in one run without the full sample, then rank them by audience quality score."
+- "Audit @natgeo, then @nasa, without the full sample, then rank them by audience quality score."
 - "Before I sponsor this creator, audit their audience with 100 sampled commenters. If the grade is C or lower, show the flagged usernames and the reasons."
-- "Compare the engaged audiences of @natgeo and @nasa and explain which signal drives the difference in suspicious share."
+- "Audit @natgeo and @nasa in separate calls with 100 sampled commenters each, then explain which signal drives the difference in suspicious share."
 
 Example tool call:
 
@@ -103,11 +103,11 @@ Example tool call:
 
 ## Tools exposed
 
-The hosted server returned 5 tools on 2026-12-21 (`apify-mcp-server` 0.25.1, protocol 2025-06-18):
+The hosted server returned 5 tools on 2026-12-22 (`apify-mcp-server` 0.25.2, protocol 2025-06-18):
 
 | Tool | What it does |
 | --- | --- |
-| `benthepythondev--instagram-audience-quality-score` | Runs the audit for one or more accounts and returns the run record with the dataset id. Read rows with `get-dataset-items`. |
+| `benthepythondev--instagram-audience-quality-score` | Runs the audit for one account and returns the run record with the dataset id. Read the audit row with `get-dataset-items`. For a shortlist, call the tool once per handle. |
 | `get-actor-run` | Reads the status and metadata of a run when `waitSecs` was too short. |
 | `get-dataset-items` | Reads the audit rows from the run's dataset. Filter on `record_type === "audit"`. |
 | `get-key-value-store-record` | Reads the run `SUMMARY` record, which lists accounts that were not found, private or unreadable. |
@@ -119,17 +119,17 @@ Clean JSON Schema: [`schema/input-schema.json`](schema/input-schema.json). Live 
 
 | Field | Type | Default | Notes |
 | --- | --- | --- | --- |
-| `usernames` | array of strings | `["humansofny"]` | Bare handles, `@handles` or profile links. One audit (one charge) per distinct account. |
+| `usernames` | array of strings, max 1 item | `["humansofny"]` | Bare handles, `@handles` or profile links. One account per call, one audit charge per audited account. |
 | `sampleSize` | integer | `100` | 10 to 200 profiles looked up per audit. 100 gives a score within about 10 points; the price is the same. |
 | `includeSample` | boolean | `true` | Adds every sampled account with follower counts, signals and suspicion points to the row. |
 | `sessionCookie` | string | none | Optional secret Instagram `sessionid` cookie. With it, the sample switches from recent commenters to the account's newest followers and the row adds `estimated_real_followers`. Use a spare account. |
 | `waitSecs` | integer | `30` | 0 to 45 seconds the hosted MCP server waits for the run before returning the current status. |
 
-No field is required. Calling the tool with `{}` audits `humansofny` with `sampleSize: 100` and `includeSample: true`.
+No field is required by the schema. The default `usernames` value is `["humansofny"]`; pass one handle to audit that account with `sampleSize: 100` and `includeSample: true`.
 
 ## Output rows
 
-Clean dataset JSON Schema: [`schema/dataset-schema.json`](schema/dataset-schema.json). Full example rows from a live run: [`examples/sample-output.json`](examples/sample-output.json). Input for that run: [`examples/input.json`](examples/input.json).
+Clean dataset JSON Schema: [`schema/dataset-schema.json`](schema/dataset-schema.json). Full example rows from a live run: [`examples/sample-output.json`](examples/sample-output.json). Single-account example input: [`examples/input.json`](examples/input.json).
 
 Each audited account returns one row with `record_type: "audit"`:
 
@@ -152,7 +152,7 @@ Signals and points: `gone` 60, `no_posts` 30, `follow_farm` 30, `default_avatar`
 
 ## One real run
 
-Live run `uucxxm2biZHYaiyFr` (build 0.1.4, dataset `20a5zT2AfK5we3Vix`, 25.8 seconds, 2026-12-21T08:28:49Z to 2026-12-21T08:29:15Z) used `{"usernames": ["humansofny", "natgeo", "nasa"], "sampleSize": 100, "includeSample": false}` and returned three audit rows:
+Live run `uucxxm2biZHYaiyFr` (build 0.1.4, dataset `20a5zT2AfK5we3Vix`, 25.8 seconds, 2026-12-21T08:28:49Z to 2026-12-21T08:29:15Z) used `{"usernames": ["humansofny", "natgeo", "nasa"], "sampleSize": 100, "includeSample": false}` under build 0.1.4, before build 0.1.7 capped `usernames` at one item per call, and returned three audit rows:
 
 | Account | Score | Grade | Sampled | Suspicious | Suspicious share |
 | --- | --- | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ The full rows, including `signal_counts`, `top_reasons`, `signal_breakdown` and 
 
 ## Pricing and limits
 
-Pay-per-event on the caller's own Apify account. Prices active on 2026-12-21:
+Pay-per-event on the caller's own Apify account. Prices active on 2026-12-22:
 
 | Event | Free | Bronze | Silver | Gold and above |
 | --- | --- | --- | --- | --- |
@@ -173,7 +173,7 @@ Pay-per-event on the caller's own Apify account. Prices active on 2026-12-21:
 
 The Store line is from $255.00 per 1,000 audience audits. One audit charge covers any `sampleSize` from 10 to 200, so there is no per-follower fee. Missing, private and unreadable accounts are listed in the summary and never charged. Apify's Free plan includes $5 of usage a month.
 
-Limits to state plainly: without a session cookie the sample is the people who comment on the latest 12 posts, not the full follower list; a rerun can score a little differently as new comments arrive. Private accounts are not audited. The result is a screening signal, not a forensic proof of fake followers.
+Limits to state plainly: the live `usernames` input takes one account per call (max 1 item), so a shortlist is one call per handle and one audit charge each. Without a session cookie the sample is the people who comment on the latest 12 posts, not the full follower list; a rerun can score a little differently as new comments arrive. Private accounts are not audited. The result is a screening signal, not a forensic proof of fake followers.
 
 ## Clean JSON schemas
 
@@ -181,7 +181,7 @@ Limits to state plainly: without a session cookie the sample is the people who c
 | --- | --- |
 | [`schema/input-schema.json`](schema/input-schema.json) | Clean JSON Schema (draft 2020-12) for the Actor and MCP tool inputs. |
 | [`schema/dataset-schema.json`](schema/dataset-schema.json) | Clean JSON Schema for one dataset row, including audit and error fields. |
-| [`schema/tool-schema.json`](schema/tool-schema.json) | Exact MCP tool descriptor captured from the hosted server's `tools/list` on 2026-12-21, including the tool input and output schemas. |
+| [`schema/tool-schema.json`](schema/tool-schema.json) | Exact MCP tool descriptor captured from the hosted server's `tools/list` on 2026-12-22, including the tool input and output schemas. |
 
 ## Questions
 

@@ -10,11 +10,12 @@
       "default": [
         "humansofny"
       ],
-      "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One audit (one charge) per account.",
+      "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One account per call (one audit, one charge).",
       "items": {
         "type": "string",
-        "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One audit (one charge) per account."
-      }
+        "description": "Usernames, @handles or profile links, such as humansofny or https://www.instagram.com/natgeo/. One account per call (one audit, one charge)."
+      },
+      "maxItems": 1
     },
     "sampleSize": {
       "title": "Accounts sampled per audit",

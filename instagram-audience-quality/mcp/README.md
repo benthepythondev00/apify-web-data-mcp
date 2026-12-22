@@ -7,8 +7,8 @@ The Instagram Audience Quality MCP server is hosted by Apify at `https://mcp.api
 - URL: `https://mcp.apify.com/?tools=benthepythondev/instagram-audience-quality-score`
 - Transport: Streamable HTTP
 - Auth: Apify OAuth on first connect in OAuth-capable clients, or `Authorization: Bearer <APIFY_TOKEN>` for headless clients
-- Server identity on 2026-12-21: `apify-mcp-server` 0.25.1, protocol 2025-06-18
-- Tools returned on 2026-12-21: 5
+- Server identity on 2026-12-22: `apify-mcp-server` 0.25.2, protocol 2025-06-18
+- Tools returned on 2026-12-22: 5
   - `benthepythondev--instagram-audience-quality-score`: runs the Actor with the four input fields below plus the helper `waitSecs`.
   - `get-actor-run`, `get-dataset-items`, `get-key-value-store-record`, `abort-actor-run`: Apify run helpers.
 
@@ -39,13 +39,13 @@ The Actor tool returns the run record and the default dataset id. Call `get-data
 }
 ```
 
-A successful run writes one audit row per account. Missing, private or unreadable accounts are listed in the run `SUMMARY` record and are not charged. A run needs no Instagram login; the optional `sessionCookie` switches the sample from recent commenters to the account's newest followers.
+A successful run writes one `audit` row for the single account in the call. Missing, private or unreadable accounts are listed in the run `SUMMARY` record and are not charged. A run needs no Instagram login; the optional `sessionCookie` switches the sample from recent commenters to the account's newest followers.
 
 ## Input fields
 
 | Field | Type | Default | Range or notes |
 | --- | --- | --- | --- |
-| `usernames` | array of strings | `["humansofny"]` | Bare handles, `@handles` or profile links. One audit (one charge) per account. |
+| `usernames` | array of strings, max 1 item | `["humansofny"]` | Bare handles, `@handles` or profile links. One account per call, one audit charge per audited account. |
 | `sampleSize` | integer | `100` | 10 to 200 accounts looked up per audit. Price is the same across the range. |
 | `includeSample` | boolean | `true` | Adds every sampled account with signals and suspicion points to the row. |
 | `sessionCookie` | string | none | Optional secret `sessionid` cookie. With it, the sample is the newest followers and the row adds `estimated_real_followers`. |
