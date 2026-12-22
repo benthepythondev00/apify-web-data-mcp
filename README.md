@@ -842,7 +842,7 @@ https://mcp.apify.com/?tools=benthepythondev/lamudi-property-scraper
 
 ## Hosted servers
 
-Thirteen hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
+Fourteen hosted servers run on our side behind [MCPize](https://mcpize.com), which handles keys and billing: a free plan with 25 to 100 calls a month, then Pro $9 and Business $29 tiers for higher volume. SocialBlade Creator Stats, Ad Library Intelligence, Business Data and Reddit Buying-Intent also take keyless x402 pay-per-call at $0.01 USDC on Base per tool call (no account or API key). Other servers need a key from the server's page, sent as `Authorization: Bearer <key>`.
 
 ### [SocialBlade Creator Stats](https://mcpize.com/mcp/socialblade-creator-stats)
 
@@ -946,6 +946,14 @@ Public Meta Threads posts, replies and reposts by UTC date. No login.
 
 ```
 https://threads-user-posts-history.mcpize.run/mcp
+```
+
+### [Instagram Video & Reels Downloader MCP](https://mcpize.com/mcp/instagram-video-downloader-mcp)
+
+Instagram post and reel details by URL, MP4 links and 19 more public data tools. Free 50/mo.
+
+```
+https://instagram-video-downloader-mcp.mcpize.run/mcp
 ```
 
 ## Other hosted servers
