@@ -187,15 +187,17 @@ https://mcp.apify.com/?tools=benthepythondev/yelp-intelligence-scraper
 
 - [Yelp Business & Reviews Scraper](https://apify.com/benthepythondev/yelp-intelligence-scraper)
 
-### Redfin Rental Scraper & Rent Change Monitor
+### Redfin Rental Scraper: Rent Change Monitor & Value Score
 
-Redfin rentals by city or ZIP as JSON: rent, beds, baths, sqft, amenities, photos and rent changes.
+Redfin rentals by city or ZIP: 0-100 value score, rent changes, 1-500 listings/run, from $4/1k.
 
 ```
 https://mcp.apify.com/?tools=benthepythondev/redfin-rental-scraper
 ```
 
 - [Redfin Rental Scraper + Rent Change Monitor](https://apify.com/benthepythondev/redfin-rental-scraper)
+
+Tested storefront schema and limits: rows carry rent, beds, baths, sqft, address, phone, amenities, photos and a 0-100 value score; `onlyChanges` returns new listings and rent changes with the previous rent. `maxListings` is 1-500 (default 100), `listingUrls` up to 50, the monitor keeps up to 5,000 listings for 90 days, and Redfin returns up to 350 rentals per response. From $4 per 1,000 results; no Redfin login.
 
 ### Zumper Rental Scraper & Rent Change Monitor
 

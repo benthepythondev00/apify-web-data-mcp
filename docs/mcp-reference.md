@@ -199,13 +199,13 @@ Endpoint: `https://mcp.apify.com/?tools=benthepythondev/yelp-intelligence-scrape
 |---|---|---|
 | `benthepythondev--yelp-intelligence-scraper` | `mode`, `searchQuery`, `location`, `businessUrls`, `maxBusinesses`, `maxReviewsPerBusiness`, `minRating`, `maxRating`, `includeSentiment`, `includeLeadScore`, `proxyConfiguration`, `waitSecs` | Yelp business names, ratings, exact review counts, addresses, phones, websites and up to 100 unique reviews per business. Optional rule-based sentiment and lead scores. |
 
-### Redfin Rental Scraper & Rent Change Monitor
+### Redfin Rental Scraper: Rent Change Monitor & Value Score
 
 Endpoint: `https://mcp.apify.com/?tools=benthepythondev/redfin-rental-scraper`
 
 | Tool | Inputs | Returns |
 |---|---|---|
-| `benthepythondev--redfin-rental-scraper` | `mode`, `location`, `propertyType`, `minPrice`, `maxPrice`, `minBeds`, `maxBeds`, `minBaths`, `petsAllowed`, `listingUrls`, `maxListings`, `includePhotos`, `includeAmenities`, `onlyChanges`, `monitorId`, `firstRunMode`, `resetState`, `waitSecs` | Redfin rentals for a US city: rent, beds, baths, sqft, address, amenities, photos and a 0 to 100 value score. `onlyChanges` returns new listings and rent changes with the previous rent. |
+| `benthepythondev--redfin-rental-scraper` | `mode`, `location`, `propertyType`, `minPrice`, `maxPrice`, `minBeds`, `maxBeds`, `minBaths`, `petsAllowed`, `listingUrls`, `maxListings`, `includePhotos`, `includeAmenities`, `onlyChanges`, `monitorId`, `firstRunMode`, `resetState`, `waitSecs` | Redfin rentals by city, ZIP or search link: rent, beds, baths, sqft, address, phone, amenities, photos and a 0-100 value score. `onlyChanges` returns new listings and rent changes with the previous rent. Limits: `maxListings` 1-500 (default 100), `listingUrls` up to 50, monitor state 5,000 listings for 90 days, up to 350 rentals per Redfin response. From $4 per 1,000 results; no Redfin login. |
 
 ### Zumper Rental Scraper & Rent Change Monitor
 
