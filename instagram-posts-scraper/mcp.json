@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "instagram-posts-scraper": {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=benthepythondev/instagram-posts-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

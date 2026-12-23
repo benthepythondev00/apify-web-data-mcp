@@ -1,0 +1,545 @@
+{
+  "name": "benthepythondev--instagram-posts-scraper",
+  "title": "benthepythondev/instagram-posts-scraper",
+  "description": "This tool calls the Actor \"benthepythondev/instagram-posts-scraper\" and retrieves its output results.\nActor description: Scrape public Instagram accounts for posts, reels, carousels, captions, dates, likes, comments, hashtags, locations, and media links. Extract structured JSON data without an Instagram login, session cookies, or proxy setup.",
+  "inputSchema": {
+    "title": "Instagram Posts Scraper input",
+    "description": "Add usernames. No login or cookies are needed.",
+    "type": "object",
+    "properties": {
+      "usernames": {
+        "title": "Instagram usernames",
+        "type": "array",
+        "default": [
+          "natgeo"
+        ],
+        "description": "Usernames, @handles or profile links, for example natgeo, @nasa or https://www.instagram.com/nike/.\nExample values: [\"natgeo\"]",
+        "maxItems": 50,
+        "items": {
+          "title": "Instagram usernames",
+          "description": "Usernames, @handles or profile links, for example natgeo, @nasa or https://www.instagram.com/nike/.",
+          "type": "string"
+        },
+        "examples": [
+          "natgeo"
+        ]
+      },
+      "maxResults": {
+        "title": "Maximum posts per username",
+        "type": "integer",
+        "default": 20,
+        "minimum": 1,
+        "maximum": 100000,
+        "description": "Posts to save for each account, newest first. Raise it to go further back.\nExample values: 20",
+        "examples": [
+          20
+        ]
+      },
+      "postedAfter": {
+        "title": "Posted on or after",
+        "type": "string",
+        "description": "Only rows from this UTC date on (YYYY-MM-DD). Reading stops once older posts are reached."
+      },
+      "postedBefore": {
+        "title": "Posted on or before",
+        "type": "string",
+        "description": "Only rows up to this UTC date (YYYY-MM-DD)."
+      },
+      "waitSecs": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 45,
+        "default": 30,
+        "description": "Max seconds (0\u201345, default 30) to cap the wait for the Actor run to reach terminal state. For long-running Actors the response returns at the cap with the current run status; follow `nextStep` to poll via get-actor-run. Set to 0 to fire-and-forget."
+      }
+    },
+    "$id": "https://apify.com/mcp/benthepythondev--instagram-posts-scraper/schema.json"
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "runId": {
+        "type": "string",
+        "description": "Actor run ID"
+      },
+      "apifyConsoleUrl": {
+        "type": "string",
+        "description": "Personalized Apify Console link to the run; present only for Console sessions"
+      },
+      "actorId": {
+        "type": "string",
+        "description": "Stable Apify Actor ID from the run record"
+      },
+      "actorName": {
+        "type": "string",
+        "description": "\"username/actor-name\""
+      },
+      "status": {
+        "type": "string",
+        "description": "Run status: READY | RUNNING | TIMING-OUT | TIMED-OUT | ABORTING | ABORTED | SUCCEEDED | FAILED"
+      },
+      "statusMessage": {
+        "type": "string",
+        "description": "Pass-through from Apify run.statusMessage"
+      },
+      "exitCode": {
+        "type": "number",
+        "description": "Actor process exit code; populated for terminal states (especially FAILED)"
+      },
+      "startedAt": {
+        "type": "string",
+        "description": "ISO timestamp when the run started"
+      },
+      "finishedAt": {
+        "type": "string",
+        "description": "ISO timestamp when the run finished (terminal states only)"
+      },
+      "stats": {
+        "type": "object",
+        "description": "Run statistics",
+        "properties": {
+          "runTimeSecs": {
+            "type": "number"
+          },
+          "computeUnits": {
+            "type": "number"
+          },
+          "memMaxBytes": {
+            "type": "number"
+          }
+        }
+      },
+      "storages": {
+        "type": "object",
+        "description": "Dataset and key-value store metadata, keyed by alias. \"default\" is always the primary entry.",
+        "properties": {
+          "datasets": {
+            "type": "object",
+            "description": "Map of dataset alias \u2192 metadata. Key \"default\" is always the run's primary dataset.",
+            "properties": {
+              "default": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Dataset ID"
+                  },
+                  "apifyConsoleUrl": {
+                    "type": "string",
+                    "description": "Personalized Apify Console link to the dataset; present only for Console sessions"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "itemCount": {
+                    "type": "number"
+                  },
+                  "inflatedBytes": {
+                    "type": "number",
+                    "description": "Approximate uncompressed byte size of the dataset. Use with itemCount to pick limit/fields before fetching."
+                  },
+                  "fields": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Paths that work as a fields selection (e.g. [\"results\", \"metadata.url\"]); an array field appears by its top-level name."
+                  },
+                  "itemsSchema": {
+                    "type": "object",
+                    "description": "JSON Schema for rows in the dataset at `storages.datasets.default.id`: the field names and types the Actor declares. It describes the row shape and is not part of the response, which does not include the rows either. Its top-level field names work in the `fields` selection of `get-dataset-items`.",
+                    "properties": {
+                      "record_type": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "id": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "code": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "username": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "full_name": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "author_id": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_verified": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "caption": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "posted_at": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "likes": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "comments": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "plays": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "media_type": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "image_url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "video_url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "slide_urls": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "hashtags": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "mentions": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "tagged_users": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "coauthors": {
+                        "type": [
+                          "array",
+                          "null"
+                        ]
+                      },
+                      "location_name": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "location_id": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "music_title": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "music_artist": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "alt_text": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "is_edited": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "likes_hidden": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "is_pinned": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "is_paid_partnership": {
+                        "type": [
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      "from_profile": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "scraped_at": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            "required": [
+              "default"
+            ],
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Dataset ID"
+                },
+                "apifyConsoleUrl": {
+                  "type": "string",
+                  "description": "Personalized Apify Console link to the dataset; present only for Console sessions"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "itemCount": {
+                  "type": "number"
+                },
+                "inflatedBytes": {
+                  "type": "number",
+                  "description": "Approximate uncompressed byte size of the dataset. Use with itemCount to pick limit/fields before fetching."
+                },
+                "fields": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Paths that work as a fields selection (e.g. [\"results\", \"metadata.url\"]); an array field appears by its top-level name."
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "keyValueStores": {
+            "type": "object",
+            "description": "Map of key-value store alias \u2192 metadata. Key \"default\" is always the run's primary store.",
+            "properties": {
+              "default": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "description": "Key-value store ID"
+                  },
+                  "apifyConsoleUrl": {
+                    "type": "string",
+                    "description": "Personalized Apify Console link to the store; present only for Console sessions"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "keyCount": {
+                    "type": "number",
+                    "description": "Total number of keys (omitted when truncated)"
+                  },
+                  "keys": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Up to 50 key names"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            "required": [
+              "default"
+            ],
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Key-value store ID"
+                },
+                "apifyConsoleUrl": {
+                  "type": "string",
+                  "description": "Personalized Apify Console link to the store; present only for Console sessions"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "keyCount": {
+                  "type": "number",
+                  "description": "Total number of keys (omitted when truncated)"
+                },
+                "keys": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Up to 50 key names"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          }
+        }
+      },
+      "output": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "description": "Links to the run's results, keyed by the names the Actor gives its outputs. Links to the default dataset and key-value store open without a token. Absent when the Actor defines no outputs, and in abort responses."
+      },
+      "tip": {
+        "type": "object",
+        "description": "Advisory guidance RAG Web Browser wrote to its key-value store under the reserved \"TIP\" key",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "Truncated to 300 characters, with a trailing ellipsis if the Actor's message was longer"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "info",
+              "warning"
+            ],
+            "description": "Omitted when the Actor wrote an unrecognized level"
+          },
+          "recommendedActorId": {
+            "type": "string",
+            "description": "Apify Actor ID the tip recommends, when it names one"
+          },
+          "caveat": {
+            "type": "string",
+            "description": "Present when this session cannot run the Actor the tip recommends"
+          }
+        },
+        "required": [
+          "message"
+        ]
+      },
+      "summary": {
+        "type": "string",
+        "description": "Past-tense summary of the run state"
+      },
+      "nextStep": {
+        "type": "string",
+        "description": "One primary follow-up action with identifiers interpolated"
+      },
+      "usageNotice": {
+        "type": "string",
+        "description": "Present when the account is close to its monthly usage limit: what the user can do before current runs are aborted and new ones fail. Pass it on to the user."
+      }
+    },
+    "required": [
+      "runId",
+      "actorId",
+      "status",
+      "storages",
+      "summary",
+      "nextStep"
+    ]
+  },
+  "annotations": {
+    "title": "benthepythondev/instagram-posts-scraper",
+    "readOnlyHint": false,
+    "destructiveHint": true,
+    "openWorldHint": true
+  },
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/OrNCCV6o1j55LyOTZ-actor-RnjBkfhUrNrDD8Ig5-YR81J0YEcs-instagram-posts-scraper.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "execution": {
+    "taskSupport": "optional"
+  }
+}

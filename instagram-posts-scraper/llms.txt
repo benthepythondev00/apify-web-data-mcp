@@ -1,0 +1,24 @@
+# Instagram Posts Scraper MCP Wrapper and n8n/Make Workflow Kit
+
+> Open-source MIT-licensed MCP wrapper server, copy-paste AI client configs (Claude, ChatGPT, Cursor) and importable n8n and Make workflow templates for the public Apify Actor benthepythondev/instagram-posts-scraper.
+
+## Primary links
+- [Apify Actor page](https://apify.com/benthepythondev/instagram-posts-scraper): Instagram Posts Scraper - Captions, Likes, Media, No Login (id RnjBkfhUrNrDD8Ig5, build 1.0.21)
+- [Hosted MCP endpoint](https://mcp.apify.com/?tools=benthepythondev/instagram-posts-scraper): Streamable HTTP MCP server exposing benthepythondev--instagram-posts-scraper
+- [GitHub repository](https://github.com/benthepythondev00/instagram-posts-scraper-mcp-n8n): MIT-licensed source, workflows, schemas and live sample output
+
+## Key files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/README.md): Full setup guide, pricing table, input/output reference and FAQ
+- [mcp.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/mcp.json): Hosted Streamable HTTP MCP config
+- [mcp-wrapper/server.mjs](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/mcp-wrapper/server.mjs): Zero-dependency Node.js 18+ stdio MCP wrapper server
+- [workflows/n8n-instagram-posts-monitor.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/workflows/n8n-instagram-posts-monitor.json): Importable n8n workflow template
+- [workflows/make-instagram-posts-blueprint.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/workflows/make-instagram-posts-blueprint.json): Importable Make scenario blueprint
+- [schema/input-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/schema/input-schema.json): Live build 1.0.21 input schema
+- [schema/dataset-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/schema/dataset-schema.json): Dataset output schema
+- [schema/tool-schema.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/schema/tool-schema.json): Live hosted MCP tool descriptor
+- [examples/sample-output.json](https://raw.githubusercontent.com/benthepythondev00/instagram-posts-scraper-mcp-n8n/main/examples/sample-output.json): Three live rows from Apify run FUbFaaja5i60UnRYR (dataset w1W7wKzOwwHeS2QjL)
+
+## Verified facts (2026-12-23)
+- Login required: No Instagram login, cookies or proxy setup required.
+- Live pricing (Apify Pay Per Event): $0.0015 per post on Free ($0.0014 Bronze, $0.0013 Silver, $0.0012 Gold) plus $0.00005 actor start on Free.
+- Verified sample run: FUbFaaja5i60UnRYR on build 1.0.21 (input: usernames=["natgeo"], maxResults=20).

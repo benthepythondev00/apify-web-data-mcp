@@ -1,0 +1,41 @@
+{
+  "title": "Instagram Posts Scraper input",
+  "description": "Add usernames. No login or cookies are needed.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "usernames": {
+      "title": "Instagram usernames",
+      "type": "array",
+      "editor": "stringList",
+      "default": [
+        "natgeo"
+      ],
+      "prefill": [
+        "natgeo"
+      ],
+      "description": "Usernames, @handles or profile links, for example natgeo, @nasa or https://www.instagram.com/nike/.",
+      "maxItems": 50
+    },
+    "maxResults": {
+      "title": "Maximum posts per username",
+      "type": "integer",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 100000,
+      "description": "Posts to save for each account, newest first. Raise it to go further back."
+    },
+    "postedAfter": {
+      "title": "Posted on or after",
+      "type": "string",
+      "editor": "datepicker",
+      "description": "Only rows from this UTC date on (YYYY-MM-DD). Reading stops once older posts are reached."
+    },
+    "postedBefore": {
+      "title": "Posted on or before",
+      "type": "string",
+      "editor": "datepicker",
+      "description": "Only rows up to this UTC date (YYYY-MM-DD)."
+    }
+  }
+}

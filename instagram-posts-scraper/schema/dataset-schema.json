@@ -1,0 +1,289 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "record_type": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "profile, post, reel or comment"
+      },
+      "id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Instagram id of the post, comment or account"
+      },
+      "code": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Shortcode from the post link"
+      },
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Link to the post, reel or profile"
+      },
+      "username": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Author's username"
+      },
+      "full_name": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Author's display name"
+      },
+      "author_id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Author's account id"
+      },
+      "is_verified": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "Author has the verified badge"
+      },
+      "caption": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Full caption"
+      },
+      "posted_at": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Publication time, UTC"
+      },
+      "likes": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Like count"
+      },
+      "comments": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Comment count"
+      },
+      "plays": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Play count (reels)"
+      },
+      "media_type": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "image, video or carousel"
+      },
+      "image_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Cover picture"
+      },
+      "video_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Video file link (expires after some hours)"
+      },
+      "slide_urls": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "Pictures and videos of a carousel"
+      },
+      "hashtags": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "Hashtags in the caption"
+      },
+      "mentions": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "Usernames mentioned in the caption"
+      },
+      "tagged_users": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "Usernames tagged in the post"
+      },
+      "coauthors": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "Collaborating accounts"
+      },
+      "location_name": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Tagged place"
+      },
+      "location_id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Instagram id of the tagged place"
+      },
+      "music_title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Audio title"
+      },
+      "music_artist": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Audio artist or owner"
+      },
+      "alt_text": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Instagram's own description of the picture or video"
+      },
+      "is_edited": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "Caption was edited"
+      },
+      "likes_hidden": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "The author hides like counts"
+      },
+      "is_pinned": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "Pinned to the top of the profile (posts job)"
+      },
+      "is_paid_partnership": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "Marked as a paid partnership (posts job)"
+      },
+      "from_profile": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Account whose grid the post came from"
+      },
+      "end_cursor": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Deterministic cursor for the next page of posts, or null when finished or loop-guarded"
+      },
+      "has_next_page": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "True when another page of posts is available via endCursor"
+      },
+      "scraped_at": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Time the row was read, UTC"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "username",
+          "caption",
+          "posted_at",
+          "likes",
+          "comments",
+          "media_type",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "username": {
+            "label": "Username"
+          },
+          "caption": {
+            "label": "Caption"
+          },
+          "posted_at": {
+            "label": "Posted at"
+          },
+          "likes": {
+            "label": "Likes"
+          },
+          "comments": {
+            "label": "Comments"
+          },
+          "media_type": {
+            "label": "Media type"
+          },
+          "url": {
+            "label": "Url",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

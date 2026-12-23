@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/instagram-posts-scraper",
+  "title": "Instagram Posts Scraper",
+  "description": "Scrape public Instagram posts, reels, carousels, captions, likes, comments and media links without login.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/instagram-posts-scraper-mcp-n8n",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/instagram-posts-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=benthepythondev/instagram-posts-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "instagram-posts-scraper",
+      "server_url": "https://mcp.apify.com/?tools=benthepythondev/instagram-posts-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch the 5 most recent public Instagram posts from @natgeo using benthepythondev--instagram-posts-scraper and summarize the media type, likes, comments and hashtags for each post."
+}
