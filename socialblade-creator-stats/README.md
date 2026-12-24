@@ -56,7 +56,7 @@ Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-
 
 | Tool | What it returns | Price per call | Hard cap |
 |---|---|---|---|
-| `get_creator_stats` | SocialBlade grade, ranks, 15-day daily history, 7/30/90-day gains and spike dates for YouTube, TikTok, Instagram & Twitch | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
+| `get_creator_stats` | SocialBlade grade, ranks, ~15-day daily history for YouTube, TikTok and Twitch, current numbers only for Instagram (no daily history without SocialBlade login), 7/30-day gains and spike dates | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
 | `get_top_creators` | SocialBlade top creator rankings worldwide, by YouTube country or by category | $0.01 USDC (x402) or 1 MCPize call | 100 creators |
 | `get_instagram_videos` | Direct MP4 links, likes, comments and caption for public Instagram reels & video posts | $0.01 USDC (x402) or 1 MCPize call | 10 post links |
 | `get_snapchat_profile` | Public Snapchat creator profiles with subscriber count, bio, category, snapcode and highlight counts | $0.01 USDC (x402) or 1 MCPize call | 10 profiles |
@@ -84,6 +84,12 @@ Browse the server's tools and quality score on [Glama (`benthepythondev00/apify-
 | Pro | 1,111 calls / month ($9/mo) | $0.0081 |
 | Business | 3,580 calls / month ($29/mo) | $0.0081 |
 
+## Limits and caveats
+
+- **Tool limits:** 10 profiles per `get_creator_stats` call; 100 creators per `get_top_creators` call; `get_instagram_videos` takes up to 10 post links and 10 usernames per call with `max_posts_per_profile` 1-50 (default 10), and Instagram links expire at `expiresAt` in about 32 to 36 hours; content-search tools return up to 50 records per call.
+- **History:** YouTube, TikTok and Twitch include about 15 days of daily history, which is what SocialBlade shows logged-out visitors, so 30 and 90-day gains are often `null`. Instagram returns current numbers and engagement rate without daily history because SocialBlade requires login for Instagram history.
+- **Fake followers and demographics:** the server does not detect fake followers. `spike_summary` flags days whose gain was over 3 times the creator's median daily gain; a spike can come from a viral video or from bought followers, so treat it as a reason to look closer, not a verdict. It has no fake-follower score and no audience demographics (age, gender or location of followers).
+
 ## FAQ
 
 ### Can an agent call SocialBlade Creator Stats without creating an account?
@@ -91,6 +97,12 @@ Yes. Calling `https://socialblade-creator-stats.mcpize.run/mcp` without an `Auth
 
 ### Does batching multiple creators cost more than one call?
 No. One tool call counts as 1 x402 payment ($0.01 USDC) or 1 MCPize subscription call regardless of batch size (up to 10 profiles in `get_creator_stats` or 100 ranked creators in `get_top_creators`).
+
+### Does it detect fake followers?
+No. `spike_summary` flags days whose gain was over 3 times the creator's median daily gain; a spike can be a viral video or bought followers, so use it as a reason to look closer, not a verdict. The server does not return a fake-follower score or audience demographics.
+
+### Which platforms include daily history, and what are the tool limits?
+YouTube, TikTok and Twitch include about 15 days of daily history; 30 and 90-day gains are often `null`. Instagram returns current numbers and engagement rate without daily history because SocialBlade requires login for Instagram history. Hard caps: 10 profiles per `get_creator_stats` call, 100 creators per `get_top_creators` call, 10 post links and 10 usernames per `get_instagram_videos` call (`max_posts_per_profile` 1-50, default 10), and 50 records per content-search call.
 
 ## Data attribution
 

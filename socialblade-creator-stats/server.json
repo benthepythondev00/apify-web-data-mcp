@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "version": "1.0.7",
+  "version": "1.0.12",
   "remotes": [
     {
       "type": "streamable-http",
@@ -60,7 +60,7 @@
         },
         {
           "name": "get_instagram_videos",
-          "description": "Direct MP4 links, likes, comments and caption for public Instagram reels and video posts (max."
+          "description": "MP4 links for public Instagram reels and posts by link or from creator usernames (10 max)."
         },
         {
           "name": "get_snapchat_profile",
@@ -68,7 +68,7 @@
         },
         {
           "name": "get_snapchat_stories",
-          "description": "Active public Snapchat stories and curated highlights with media URLs, publish time and creator."
+          "description": "Active public Snapchat stories and curated highlights with media URLs, publish time, 39 fields."
         },
         {
           "name": "get_x_profile",
@@ -108,7 +108,7 @@
         },
         {
           "name": "list_metmuseum_departments",
-          "description": "Metropolitan Museum of Art departments and department ids (up to 50/call, 19 exist)."
+          "description": "All 19 Metropolitan Museum of Art departments with IDs 1, 3 through 19 and 21 (2 and 20."
         },
         {
           "name": "search_nasa_images",
