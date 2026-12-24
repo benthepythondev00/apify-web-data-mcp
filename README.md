@@ -800,6 +800,19 @@ https://mcp.apify.com/?tools=benthepythondev/inaturalist-places-search-scraper
 
 - [Inaturalist Places Search Scraper](https://apify.com/benthepythondev/inaturalist-places-search-scraper)
 
+
+### Idealista API: Spain, Italy & Portugal Property Listings
+
+Idealista Spain, Italy and Portugal rent and sale listings as JSON: price, beds, photos, GPS.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/idealista-api
+```
+
+- [Idealista API: Listings as JSON](https://apify.com/benthepythondev/idealista-api)
+
+Live searches need a provider API key in the `apiKey` input (250 free listings a month). Without a key the Actor returns its bundled 10-listing Madrid rent sample snapshot. Spain, Italy and Portugal only; Italy and Portugal use the `milano, it` / `lisboa, pt` suffix.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
