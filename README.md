@@ -825,6 +825,18 @@ https://mcp.apify.com/?tools=benthepythondev/dockerhub-library-list2-scraper
 
 Official Docker Hub library images from the public hub.docker.com API with 16 fields: name, description, namespace, pull count, star count, media types, storage size and dates. No Docker Hub login or API key. `maxResults` is 1 to 1000 and Docker Hub caps one page at 100 rows, so a run returns at most 100 images. From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 run start.
 
+### Hex.pm Packages Scraper: Elixir Package Metadata & Downloads
+
+Search Hex.pm Elixir packages: versions, downloads, licenses and links as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hex-pm-packages-list2-scraper
+```
+
+- [Hex Pm Packages List2 Scraper](https://apify.com/benthepythondev/hex-pm-packages-list2-scraper)
+
+Keyword search over the public Hex.pm package API (`/api/packages?search=<query>&sort=downloads`), first 100 matches: 16 fields per package including name, description, latest and latest stable version, all-time and daily downloads, licenses, releases URL, docs URL and repository. No API key or login. From $2.00 per 1,000 results; `query` defaults to `phoenix` and `maxResults` to 3.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
