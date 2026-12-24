@@ -13,7 +13,7 @@ Store: Official MCP Registry (io.github.benthepythondev00/tarifaoficio)
 
 ## Rivals
 - [EstimateKit](https://registry.modelcontextprotocol.io/v0.1/servers/com.estimatekit%2Festimatekit/versions/latest): "Quotes, jobs and invoices for HVAC, plumbing and electrical shops. Drafts good-better-best quotes."; price: not shown on registry; leads with HVAC, plumbing and electrical quoting flows.
-- [MyAIContractor](https://registry.modelcontextprotocol.io/v0.1/servers/org.myaicontractor%2Fmyaicontractor/versions/latest): "Describe your project -> starter budget and shopping list -> optional photo refinements. Free / Starter."; price: free tier named in description; leads with consumer remodel budgets.
+- [MyAIContractor](https://registry.modelcontextprotocol.io/v0.1/servers/org.myaicontractor%2Fmyaicontractor/versions/latest): "Describe your project -> starter budget and shopping list -> optional photo refinements. Free / Starte" (registry text truncated); price: free tier named in description; leads with consumer remodel budgets.
 - [AI Front Desk Helper: home service pros](https://registry.modelcontextprotocol.io/v0.1/servers/com.aifrontdeskhelper%2Fhome-services/versions/latest): "Find and book local home-service pros: starting prices and open estimate times."; price: not shown on registry; leads with booking local pros.
 - [Contractor Quote Check](https://registry.modelcontextprotocol.io/v0.1/servers/com.checkmycontractorquote%2Fcontractor-quote-check/versions/latest): "Check contractor quotes for red flags and pricing risks. Free scan, paid reports, RFP tools."; price: free scan, paid reports; leads with homeowner quote-risk review.
 
