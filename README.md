@@ -790,6 +790,16 @@ https://mcp.apify.com/?tools=benthepythondev/instagram-intelligence-scraper
 
 - [Instagram Scraper - Profiles, Posts & Reels](https://apify.com/benthepythondev/instagram-intelligence-scraper)
 
+### iNaturalist Places Search Scraper: Place IDs & Bounding Boxes
+
+Search iNaturalist places by name: place IDs, slugs, coordinates and bounding boxes as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/inaturalist-places-search-scraper
+```
+
+- [Inaturalist Places Search Scraper](https://apify.com/benthepythondev/inaturalist-places-search-scraper)
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
