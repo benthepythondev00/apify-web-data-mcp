@@ -1,0 +1,26 @@
+# Cars.com Scraper MCP Wrapper Kit
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for the Cars.com Scraper - Vehicle Data & Deal Finder Actor on Apify. Extracts used, new, and certified pre-owned Cars.com listings with deal rating, price vs. market, price drop history, 0-100 flip score, VIN, specs, CARFAX flags, dealer info, and photos.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/cars-com-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/cars-com-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/cars-com-scraper-mcp/blob/main/python/cars_com_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/cars-com-scraper-mcp/blob/main/examples/live-sample-vehicles.json): Verified live Apify dataset output from run ixpvdYzkVLotUB0r7 (dataset OC7loDtIUvzRrjhBP, 3 Toyota listings near ZIP 10001).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/cars-com-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/cars-com-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/cars-com-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_cars_com_listings`: Search Cars.com vehicles by ZIP code, radius (10-500 miles), stock type (all/new/used/cpo), make, model, year, price, mileage, and dealRating with optional incrementalMode and maxTotalChargeUsd.
+- `scrape_cars_com_urls`: Read up to 20 direct Cars.com vehicle detail URLs (/vehicledetail/...) or pasted browser-filtered search URLs (/shopping/results/?...).
+- `find_top_flip_deals`: Rank Cars.com listings by 0-100 flip_score descending with minimum flip score and under-market filters, price drop trail, CARFAX highlights, and dealer contact info.
+- `summarize_vehicle_market`: Aggregate listing counts, stock-type split, deal-rating distribution, median/min/max price and mileage, average flip_score, average days_on_market, and biggest price drop.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/cars-com-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/cars-com-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~cars-com-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-24

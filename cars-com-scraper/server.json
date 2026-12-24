@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/cars-com-scraper",
+  "title": "Cars.com Scraper - Vehicle Data & Deal Finder",
+  "description": "Scrape Cars.com used, new, and CPO listings with deal rating, price history, 0-100 flip score, VIN, CARFAX flags, and dealer info.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/cars-com-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/cars-com-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/cars-com-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
