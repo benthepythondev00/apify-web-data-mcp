@@ -1,0 +1,84 @@
+TarifaOficio Official MCP Registry update evidence (job_e52c7f33035a4b90)
+Captured: 2026-12-24T04:50:07Z
+
+LIVE PRE-STATE (registry latest):
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/tarifaoficio",
+  "description": "US home-service pricing (50 states x 10 trades, BLS/BEA) and bilingual ES/EN quotes. Free.",
+  "title": "TarifaOficio USA — Home Services Pricing & Bilingual Quotes MCP",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "tarifaoficio"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://tarifa.listingrail.com/mcp",
+  "icons": [
+    {
+      "src": "https://tarifa.listingrail.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tarifa.listingrail.com/mcp"
+    }
+  ]
+}
+Old description (90 chars): US home-service pricing (50 states x 10 trades, BLS/BEA) and bilingual ES/EN quotes. Free.
+
+NEW SERVER.JSON:
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/tarifaoficio",
+  "title": "TarifaOficio USA — Home Services Pricing & Bilingual Quotes MCP",
+  "description": "Free keyless MCP for US contractor rates and ES/EN quote drafts across 50 states and 10 trades.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "source": "github",
+    "subfolder": "tarifaoficio"
+  },
+  "websiteUrl": "https://tarifa.listingrail.com/mcp",
+  "icons": [
+    {
+      "src": "https://tarifa.listingrail.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tarifa.listingrail.com/mcp"
+    }
+  ]
+}
+
+MCP-PUBLISHER VALIDATE:
+Validating against https://registry.modelcontextprotocol.io...
+✅ server.json is valid
+
+exit=0
+
+TESTS:
+
+test_entry_valid_with_keyless_contractor_description (tests.test_tarifaoficio_registry.TarifaOficioRegistryTests.test_entry_valid_with_keyless_contractor_description) ... ok
+test_no_commercial_upsell_links_or_prices (tests.test_tarifaoficio_registry.TarifaOficioRegistryTests.test_no_commercial_upsell_links_or_prices) ... ok
+test_version_bumped_for_description_change (tests.test_tarifaoficio_registry.TarifaOficioRegistryTests.test_version_bumped_for_description_change) ... ok
+test_website_remote_and_repository_preserved (tests.test_tarifaoficio_registry.TarifaOficioRegistryTests.test_website_remote_and_repository_preserved) ... ok
+test_all_server_json_files_valid (tests.test_schema_validator.RegistryServerJsonTests.test_all_server_json_files_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+OK
+exit=0
+
+LIVE ENDPOINT (unauthenticated tools/list, HTTP 200, keyless):
+tools=4: list_trades_and_states, calculate_trade_price, generate_bilingual_quote_draft, compare_state_rates
