@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "instagram_highlights_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/instagram-highlights-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Scrape up to 3 public Instagram highlights for @nasa and list every link sticker URL and earliest mediaLinksExpireAt timestamp."
+}

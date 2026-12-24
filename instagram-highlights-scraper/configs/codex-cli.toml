@@ -1,0 +1,6 @@
+[mcp_servers.instagram-highlights-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/instagram-highlights-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.instagram-highlights-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"
