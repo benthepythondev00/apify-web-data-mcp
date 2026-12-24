@@ -2,14 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/real-estate-listings",
   "title": "Real Estate Listings",
-  "description": "17 real estate tools: Zillow, Realtor, Zumper, Airbnb, EU portals. 50 free/mo.",
+  "description": "20 real estate tools: Zillow, Realtor.com, Redfin, rentals, EU portals. 50 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
     "source": "github",
     "subfolder": "real-estate-listings"
   },
   "websiteUrl": "https://mcpize.com/mcp/real-estate-listings",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
@@ -17,7 +17,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "MCPize API key from https://mcpize.com/mcp/real-estate-listings, sent as 'Bearer <key>'. 17 tools. Plans: Free 50 calls/month ($0), Pay-as-you-go $0.01/call, Pro $9/1,111 calls, Business $29/3,580 calls.",
+          "description": "MCPize API key from https://mcpize.com/mcp/real-estate-listings, sent as 'Bearer <key>'. 20 tools. Plans: Free 50 calls/month ($0), Pay-as-you-go $0.013/call, Pro $9/1,063 calls, Business $29/3,427 calls.",
           "placeholder": "Bearer <key>",
           "isRequired": true,
           "isSecret": true
@@ -35,6 +35,10 @@
       },
       "tools": [
         {
+          "name": "get_zillow_property_details",
+          "description": "Full Zillow property records by URL, ZPID or street address, with optional comps and Zestimate."
+        },
+        {
           "name": "search_airbnb",
           "description": "Airbnb stays for a place and dates, with nightly and total prices."
         },
@@ -48,7 +52,7 @@
         },
         {
           "name": "search_craigslist_housing",
-          "description": "Housing posts from Craigslist US and Canada, with rent/price benchmarks and scam flag."
+          "description": "Craigslist housing posts with sqft, price benchmarks, scam flag and lead score."
         },
         {
           "name": "search_hotpads_rentals",
@@ -87,6 +91,14 @@
           "description": "Homes from Realtor.com (US): for sale, for rent, sold, pending or off market."
         },
         {
+          "name": "search_redfin_rentals",
+          "description": "Rental listings from Redfin, US: filters, direct listing URLs, amenities and a 0-100 value."
+        },
+        {
+          "name": "search_rentcafe_apartments",
+          "description": "US apartment listings from RentCafe with floor plans, rent specials, fees and pet policy."
+        },
+        {
           "name": "search_zillow_homes",
           "description": "Homes for sale or recently sold on Zillow, US."
         },
@@ -105,12 +117,35 @@
       ],
       "pricing": {
         "free": "50 calls/month ($0)",
-        "payg": "$0.01 per call (no monthly commitment)",
-        "pro": "$9/month for 1,111 calls",
-        "business": "$29/month for 3,580 calls"
+        "payg": "$0.013 per call (no monthly commitment)",
+        "pro": "$9/month for 1,063 calls",
+        "business": "$29/month for 3,427 calls"
       },
       "documentationUrl": "https://mcpize.com/mcp/real-estate-listings",
-      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/real-estate-listings"
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/real-estate-listings",
+      "examplePrompts": [
+        "Find 2-bedroom apartments for rent in Austin, TX from Zillow, HotPads and Apartments.com.",
+        "Get full Zillow property details and rent Zestimate for 7706 Cloudberry Cir, Austin, TX 78745.",
+        "Show homes for sale on Realtor.com and Zillow in 78704, Austin, TX with at least 3 bedrooms."
+      ],
+      "sampleResult": {
+        "source": "hotpads.com",
+        "listing_id": "skdua3",
+        "name": "Parmer Place",
+        "address": "12101 Dessau Rd, Austin, TX 78754",
+        "price_min": 1307,
+        "price_max": 6670,
+        "beds_min": 1,
+        "beds_max": 3,
+        "baths_min": 1,
+        "baths_max": 2,
+        "sqft_min": 667,
+        "sqft_max": 1521,
+        "property_type": "large",
+        "units_available": 5,
+        "lead_score": 60,
+        "url": "https://hotpads.com/parmer-place-austin-tx-78754-skdua3/pad"
+      }
     }
   }
 }

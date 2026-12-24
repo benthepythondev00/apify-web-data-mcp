@@ -935,11 +935,23 @@ https://jobs-data-intelligence.mcpize.run/mcp
 
 ### [Real Estate Listings](https://mcpize.com/mcp/real-estate-listings)
 
-17 real estate tools: Zillow, Realtor, Zumper, Airbnb, EU portals. 50 free/mo.
+20 real estate tools: Zillow, Realtor.com, Redfin, rentals, EU portals. 50 free/mo.
 
 ```
 https://real-estate-listings.mcpize.run/mcp
 ```
+
+20 tools: Zillow homes and property records, Realtor.com, Redfin, RentCafe, Zumper, PadMapper, HotPads, Apartments.com, Craigslist, Kijiji, Airbnb and 8 portals in Europe, the UAE and Argentina. Free 50 calls/month, pay-as-you-go $0.013/call, Pro $9/1,063 calls, Business $29/3,427 calls. No login.
+
+Config:
+
+```json
+{"mcpServers":{"real-estate-listings":{"type":"http","url":"https://real-estate-listings.mcpize.run/mcp","headers":{"Authorization":"Bearer YOUR_MCPIZE_KEY"}}}}
+```
+
+Example prompts: (1) Find 2-bedroom apartments for rent in Austin, TX from Zillow, HotPads and Apartments.com. (2) Get full Zillow property details and rent Zestimate for 7706 Cloudberry Cir, Austin, TX 78745. (3) Show homes for sale on Realtor.com and Zillow in 78704, Austin, TX with at least 3 bedrooms.
+
+Real sample result (2026-12-24, search_hotpads_rentals, first row, trimmed): `{"source":"hotpads.com","listing_id":"skdua3","name":"Parmer Place","address":"12101 Dessau Rd, Austin, TX 78754","price_min":1307,"price_max":6670,"beds_min":1,"beds_max":3,"baths_min":1,"baths_max":2,"property_type":"large","units_available":5,"lead_score":60}`
 
 ### [Reddit Archive: Historical Posts & Comments](https://mcpize.com/mcp/reddit-archive-history)
 
