@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "kijiji_scraper_apify",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/kijiji-scraper",
+      "headers": {
+        "Authorization": "Bearer <your-apify-api-token>"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch 10 Toronto apartment listings from https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273 and summarize median CAD rent and pet-friendly availability."
+}

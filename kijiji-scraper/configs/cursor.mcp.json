@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "kijiji-scraper-hosted": {
+      "url": "https://mcp.apify.com/?actors=benthepythondev/kijiji-scraper",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_TOKEN}"
+      }
+    },
+    "kijiji-scraper-local": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/apify-kijiji-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${env:APIFY_TOKEN}"
+      }
+    }
+  }
+}

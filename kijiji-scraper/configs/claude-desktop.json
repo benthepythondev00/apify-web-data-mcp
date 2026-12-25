@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kijiji-scraper-apify": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/apify-kijiji-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<your-apify-api-token>"
+      }
+    }
+  }
+}

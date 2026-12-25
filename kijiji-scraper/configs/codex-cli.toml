@@ -1,0 +1,10 @@
+# Add to ~/.codex/config.toml
+
+[mcp_servers.kijiji_scraper_hosted]
+url = "https://mcp.apify.com/?actors=benthepythondev/kijiji-scraper"
+bearer_token_env_var = "APIFY_TOKEN"
+
+[mcp_servers.kijiji_scraper_local]
+command = "node"
+args = ["/absolute/path/to/apify-kijiji-scraper-mcp/src/server.mjs"]
+env = { APIFY_TOKEN = "<your-apify-api-token>" }

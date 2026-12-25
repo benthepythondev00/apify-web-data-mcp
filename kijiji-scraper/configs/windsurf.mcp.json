@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kijiji-scraper-apify": {
+      "serverUrl": "https://mcp.apify.com/?actors=benthepythondev/kijiji-scraper",
+      "headers": {
+        "Authorization": "Bearer <your-apify-api-token>"
+      }
+    }
+  }
+}

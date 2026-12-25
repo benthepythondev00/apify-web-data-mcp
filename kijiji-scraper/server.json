@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/kijiji-scraper",
+  "title": "Kijiji Scraper - Canada Listings Data",
+  "description": "Scrape public Kijiji.ca listings from search-result URLs in Canada, including apartments, condos, rentals, prices in CAD, addresses, coordinates, bedrooms, bathrooms, utilities, amenities, poster signals, and images via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-kijiji-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/kijiji-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/kijiji-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

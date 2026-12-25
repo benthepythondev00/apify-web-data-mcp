@@ -1,0 +1,21 @@
+# Kijiji Scraper - Canada Listings Data MCP Wrapper Kit for Apify
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server for the `benthepythondev/kijiji-scraper` Apify Actor, plus Streamable HTTP configs for Apify Hosted MCP.
+
+## Primary Links
+- [Apify Actor Store Page](https://apify.com/benthepythondev/kijiji-scraper): Official pay-per-event Apify Actor for scraping Kijiji.ca Canada listings.
+- [Apify Hosted MCP Endpoint](https://mcp.apify.com/?actors=benthepythondev/kijiji-scraper): Managed Streamable HTTP MCP server exposing `benthepythondev--kijiji-scraper`.
+- [GitHub Repository](https://github.com/benthepythondev00/apify-kijiji-scraper-mcp): MIT-licensed Node.js + Python stdio wrapper, client configs, and offline tests.
+- [n8n & Make Workflow Templates](https://github.com/benthepythondev00/apify-kijiji-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## Tools Exposed (4 Read-Only MCP Tools)
+- `search_kijiji_listings`: Scrape one or more Kijiji.ca search-result URLs (up to 50 URLs, 1000 results, 20 pages/URL).
+- `filter_kijiji_rentals`: Filter Canadian rentals by CAD price range, minimum bedrooms, pet-friendly policy, included utilities (heat, hydro, water, internet, cable_tv), owner-only (FSBO), and organic-only.
+- `find_kijiji_fsbo_leads`: Isolate For-Rent-By-Owner (`ownr`) or professional (`reprofessional`) landlord leads with poster metadata and coordinates.
+- `summarize_kijiji_market`: Aggregate min/median/max CAD rent, FSBO share, pet-friendly share, utility inclusion counts, unit-type counts, and freshest organic listings.
+
+## Pricing (Apify Pay-per-Event, verified 2026-12-25)
+- Free plan: $0.003 per listing ($3.00 per 1,000 results) + $0.00005 per actor start.
+- Bronze plan: $0.0027 per listing ($2.70 per 1,000 results) + $0.000045 per actor start.
+- Silver plan: $0.00255 per listing ($2.55 per 1,000 results) + $0.0000425 per actor start.
+- Gold plan: $0.0024 per listing ($2.40 per 1,000 results) + $0.00004 per actor start.
