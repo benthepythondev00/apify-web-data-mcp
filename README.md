@@ -897,6 +897,19 @@ https://mcp.apify.com/?tools=benthepythondev/instahyre-jobs-scraper
 
 Reads Instahyre's public job search API and public job and company pages with no login, cookies, proxy or browser. Each row carries 53 fields including `jobId`, `title`, `companyName`, `jobUrl`, `postedDate` and `daysSincePosted` from the job page's JSON-LD `datePosted`, `locations`, `skills`, `experienceMinYears`, `experienceMaxYears`, `experienceText`, `recruiterName`, `recruiterTitle`, `description`, `companyRating`, `companyRatings` (overall, culture, work-life balance, compensation, career, diversity, recommend), `companyEmployees`, `companyFounded`, `companyWebsite`, `companyLinkedin`, `internshipStipend`, `isActive` and `isClosed`. No input is required: when no search filter is given, `skills` and `locations` (including "Work From Home") default to python and Bangalore, `postedWithin` filters from past24Hours to past3Months, `minCompanyRating` filters by Glassdoor overall rating, `onlyNew` stores seen job IDs under `monitorStateName` and skips billed repeats, and `maxJobs` is 1 to 25000 (default 20). From $0.60 per 1,000 job postings on Gold ($0.75 on Free) plus a $0.005 Actor start; duplicate, empty and invalid runs are not charged. Independent tool, not affiliated with Instahyre; Instahyre Terms of Use restrict automated collection and commercial use without written permission.
 
+### Frankfurter Latest List2 Scraper: EUR FX Rates JSON
+
+Frankfurter latest FX row as JSON: EUR base, 11 currency rates, date, source and scraped_at.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/frankfurter-latest-list2-scraper
+```
+
+- [Frankfurter Latest List2 Scraper](https://apify.com/benthepythondev/frankfurter-latest-list2-scraper)
+
+Reads the public Frankfurter latest endpoint (`https://api.frankfurter.app/latest`, which redirects to `https://api.frankfurter.dev/v1/latest`) once per run and saves one flat row with `date`, `base` (EUR), `amount` (1), 11 currency rates (`aud`, `brl`, `cad`, `chf`, `cny`, `czk`, `dkk`, `gbp`, `hkd`, `huf`, `idr`), `source` and `scraped_at`. No Frankfurter login or API key. `maxResults` is 1 to 1000 (default 3), but the latest endpoint returns one snapshot, so a run saves one row; the upstream snapshot carried 30 currencies on 2026-12-25 and the Actor keeps these 11. A live MCP call on 2026-12-25 returned 1 row with 16 fields in 2.7 seconds (run `1OJBbxCjZIKfF1a8a`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Frankfurter; the Frankfurter FAQ answers "Is the API free for commercial use?" with "Yes, including in paid products and the reports and exports they produce."
+
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
