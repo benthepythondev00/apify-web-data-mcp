@@ -1,0 +1,6 @@
+[mcp_servers.stepstone-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/stepstone-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.stepstone-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

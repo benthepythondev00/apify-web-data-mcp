@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/stepstone-scraper",
+  "title": "StepStone Scraper - Europe Jobs Data",
+  "description": "Scrape StepStone job listings from Germany, the UK, Austria, Belgium, and the Netherlands without login: title, company, location, posted date, work-from-home flag, salary where shown, and URL.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/stepstone-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/stepstone-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/stepstone-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

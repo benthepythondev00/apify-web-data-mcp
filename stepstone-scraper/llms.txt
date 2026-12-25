@@ -1,0 +1,27 @@
+# StepStone Scraper MCP Wrapper Kit
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server for StepStone Scraper - Europe Jobs Data on Apify (`benthepythondev/stepstone-scraper`, Actor ID `sKUkMFBAsBpkqo97z`).
+
+Note: `llms.txt` is an optional community convention for AI developer tools and non-Google crawlers; it is not a Google Search ranking mechanism.
+
+## Primary Links
+- [Apify Actor](https://apify.com/benthepythondev/stepstone-scraper): Live StepStone Scraper - Europe Jobs Data on Apify Store
+- [Hosted Apify MCP](https://mcp.apify.com/?actors=benthepythondev/stepstone-scraper): Streamable HTTP MCP endpoint for StepStone Scraper
+- [GitHub Repository](https://github.com/benthepythondev00/stepstone-scraper-mcp): Source code, Node.js and Python stdio servers, client configs, tests
+- [n8n and Make Templates](https://github.com/benthepythondev00/stepstone-scraper-n8n-make-templates): Companion workflow automation templates
+
+## Files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/README.md): Setup, pricing, live sample output, and FAQ
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js >= 18 MCP stdio server
+- [python/stepstone_scraper_mcp.py](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/python/stepstone_scraper_mcp.py): Zero-dependency Python >= 3.10 MCP stdio server
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/server.json): Official MCP Registry manifest (`io.github.benthepythondev00/stepstone-scraper`)
+- [glama.json](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/glama.json): Glama MCP directory ownership manifest
+- [schema.jsonld](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/schema.jsonld): Schema.org SoftwareSourceCode + SoftwareApplication metadata
+- [examples/live-sample-jobs.json](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/examples/live-sample-jobs.json): Live sample output from Apify run `a4kmFhTooMZCEjGbk`
+- [prompts.md](https://raw.githubusercontent.com/benthepythondev00/stepstone-scraper-mcp/main/prompts.md): Copy-paste agent prompts
+
+## Key Facts (verified 2026-12-25)
+- Supported domains: `www.stepstone.de`, `www.stepstone.co.uk`, `www.stepstone.at`, `www.stepstone.be`, `www.stepstone.nl`
+- MCP tools: `search_stepstone_jobs`, `scrape_stepstone_search_urls`, `find_remote_or_salary_jobs`, `summarize_stepstone_market`
+- Pricing (Pay per Event): `$0.003` Free, `$0.0027` Bronze, `$0.00255` Silver, `$0.0024` Gold+ per job result, plus `$0.00005` Free actor start per GB
+- Authentication: `APIFY_TOKEN` environment variable or `Authorization: Bearer <token>` on Hosted Apify MCP

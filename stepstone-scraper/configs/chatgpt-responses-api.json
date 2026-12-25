@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "stepstone_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/stepstone-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Search StepStone Germany (www.stepstone.de) for data engineer jobs in Berlin (maxResults=10) and list each job's title, hiring company, location, posted date, work_from_home flag, salary if shown, and direct URL."
+}

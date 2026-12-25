@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "stepstone-scraper": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/stepstone-scraper-mcp/src/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "${input:apify_token}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apify_token",
+      "description": "Apify API token",
+      "password": true
+    }
+  ]
+}
