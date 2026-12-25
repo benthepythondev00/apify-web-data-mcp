@@ -873,6 +873,18 @@ https://mcp.apify.com/?tools=benthepythondev/bitfinex-tickers-list-scraper
 
 Reads the public Bitfinex `https://api-pub.bitfinex.com/v2/tickers?symbols=ALL` feed once per run and writes one flat row per ticker with `value` (pair symbol, e.g. `tBTCUSD`), `value_2` (bid), `value_3` (bid size), `value_4` (ask), `value_5` (ask size), `value_6` (daily change), `value_7` (daily change relative, a fraction), `value_8` (last price), `source` and `scraped_at`. No Bitfinex account or API key. `maxResults` is 1 to 1000 (default 3); the feed returned 334 tickers on 2026-12-25 (290 trading pairs and 44 funding tickers with a different 18-value layout), so a larger limit also includes funding rows mapped to those same positional fields. From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Bitfinex; Bitfinex Market Data Terms restrict redistribution without written consent.
 
+### Hirist Jobs Scraper: India Tech Jobs, Skills & Monitor
+
+Scrape Hirist.tech India IT jobs: skills, salary LPA, applicants, ratings, monitor as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hirist-jobs-scraper
+```
+
+- [Hirist Jobs Scraper - India Tech Jobs, Skills & Monitor](https://apify.com/benthepythondev/hirist-jobs-scraper)
+
+Reads public hirist.tech job pages without login: one row per job with job id and URL, title, designation, company and domain, category, locations, work-from-home flag, experience range, salary LPA when disclosed, applicants, views, recruiter designation and action count, mandatory and optional skills, AmbitionBox rating, posted date, and description text and HTML. Inputs: `mode` (`search`, `skillTag`, `category`, `allJobs`, `urls`; default `search`), `keywords`, `categories`, `locations`, `searchUrls`, `jobUrls`, experience range, `postedWithinDays`, `remoteOnly`, `onlyWithSalary`, `maxApplicants`, `minCompanyRating`, `excludeAtsJobs`, `includeJobDetails`, `maxJobs` (1 to 10,000, default 25), `onlyNewJobs` and `monitorName`; no required fields. A live MCP call on 2026-12-25 returned 1 row with 44 fields in 4.7 seconds. Pay per saved job, with empty searches and already-seen monitor jobs not charged: the Store page shows the price in force; $1.10 per 1,000 jobs on Free ($0.88 on Gold) plus $0.005 per run start is scheduled to start 2027-01-08. Independent tool, not affiliated with Info Edge (India) Limited.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
