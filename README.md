@@ -849,6 +849,18 @@ https://mcp.apify.com/?tools=benthepythondev/circl-cve-last-api-scraper
 
 Collects the public CIRCL CVE last API feed into 12 fields per row: id, url, type, references type, CVSS vector, aliases, details, modified, published, affected versions, source and scraped_at. No source login or API key. `maxResults` is 1 to 1000 and the feed serves the 30 most recent records, so a run returns at most 30 rows (default 3). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 run start.
 
+### Website Screenshot Scraper: Full-Page, Element & PDF
+
+Capture public URLs or raw HTML as PNG, JPEG, WebP or PDF with element, mobile and dark mode.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/website-screenshot-scraper
+```
+
+- [Website Screenshot Scraper: Full-Page, Element & PDF](https://apify.com/benthepythondev/website-screenshot-scraper)
+
+Headless Chromium capture of any public HTTP/HTTPS URL or raw HTML string to PNG, JPEG, WebP or PDF with direct Apify Key-Value Store URLs and 15-field JSON metadata per capture (`url`, `finalUrl`, `title`, `statusCode`, `format`, `device`, `viewportWidth`, `viewportHeight`, `fullPage`, `colorScheme`, `sizeBytes`, `durationMs`, `screenshotKey`, `screenshotUrl`, `capturedAt`). Supports custom viewport height, CSS `selector` and `clip` region capture, desktop/mobile/tablet/custom presets, light/dark mode, default ad and cookie-banner blocking, full-page sticky-header neutralization (`unstickHeaders`), color emoji fonts and SSRF protection (blocks loopback, RFC1918 and cloud metadata IPs). Up to 200 captures per run (`maxItems`, default 50). From $1.20 per 1,000 captures on Gold ($1.50 on Free) plus $0.00005 per GB run start; $0 charged on invalid or failed URLs. No target-site login required.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
