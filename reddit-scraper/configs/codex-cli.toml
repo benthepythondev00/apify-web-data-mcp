@@ -1,0 +1,6 @@
+[mcp_servers.apify-reddit-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-reddit-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-reddit-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

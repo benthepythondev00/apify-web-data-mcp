@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_reddit_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/reddit-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch the top 5 posts from r/webdev this week using benthepythondev/reddit-scraper and list title, author, score, num_comments, and permalink."
+}

@@ -1,0 +1,34 @@
+# Reddit Scraper MCP Wrapper Kit for Apify (MIT)
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server plus copy-paste client configs for Reddit Scraper: Posts & Full Comment Threads, Excel Rows, MCP on Apify (`benthepythondev/reddit-scraper`).
+
+## Canonical Links
+
+- Apify Actor: https://apify.com/benthepythondev/reddit-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/reddit-scraper
+- Sync REST Endpoint: https://api.apify.com/v2/acts/benthepythondev~reddit-scraper/run-sync-get-dataset-items?clean=true&format=json
+- GitHub Repository: https://github.com/benthepythondev00/apify-reddit-scraper-mcp
+- Companion n8n & Make Templates: https://github.com/benthepythondev00/apify-reddit-scraper-n8n-make-templates
+- Official MCP Registry ID: io.github.benthepythondev00/reddit-scraper
+
+## Tools Exposed
+
+- `scrape_subreddit_posts`: Fetch public posts from a subreddit with optional full comment threads (`includeComments`, `commentRows`, `expandMoreComments`), `deepScrape`, `sinceDate`, and `onlyNew` RSS-replacement watch mode.
+- `get_reddit_post_thread`: Fetch a single Reddit post URL with its full comment hierarchy as nested JSON or Excel-ready flat rows (`commentRows: true` with `depth` and `path`).
+- `search_reddit_posts`: Search public Reddit posts across all subreddits or one subreddit with optional `strictMatch: true` so every query word must appear in the post.
+- `summarize_reddit_discussion`: Aggregate posts from a subreddit or search query into author, score, comment, flair, and domain statistics plus top posts.
+
+## Key Files
+
+- `src/server.mjs`: Node.js >= 18 zero-dependency MCP stdio server (protocol 2025-06-18).
+- `python/reddit_scraper_apify_mcp.py`: Python >= 3.10 zero-dependency MCP stdio server.
+- `configs/`: Ready-to-paste configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, Codex CLI, ChatGPT Responses API, and OpenAI Agents SDK.
+- `examples/live-sample-posts.json`: Verified 3-post live Apify dataset output from run `0pTt9Z2mvWaphXA6V` (dataset `q2ZkqA9wWD4P3YXYn`).
+- `server.json`, `glama.json`, `schema.jsonld`: Machine-readable registry and Schema.org metadata.
+
+## Pricing Snapshot (Verified 2026-12-25)
+
+- Free: $0.003 per dataset row ($3.00 per 1,000 results) + $0.005 run start (per GB).
+- Bronze: $0.0027 per dataset row + $0.0045 run start.
+- Silver: $0.00255 per dataset row + $0.00425 run start.
+- Gold / Platinum / Diamond: $0.0024 per dataset row ($2.40 per 1,000 results) + $0.004 run start.
