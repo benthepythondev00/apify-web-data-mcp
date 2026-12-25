@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/subito-scraper",
+  "title": "Subito Scraper - Italian Classifieds Data",
+  "description": "Scrape Italian classified listings from Subito.it by keyword for sale or wanted ads: title, EUR price, size, rooms, town, province, region, advertiser name, phone, and URL.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-subito-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/subito-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/subito-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Subito Scraper MCP Wrapper Kit for Apify
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server for Subito Scraper - Italian Classifieds Data on Apify (benthepythondev/subito-scraper).
+
+## Primary links
+
+- [Apify Actor page](https://apify.com/benthepythondev/subito-scraper): Pay-per-event Apify Actor for Subito.it Italian classifieds (real estate, cars, electronics, services).
+- [Hosted Apify MCP endpoint](https://mcp.apify.com/?actors=benthepythondev/subito-scraper): Managed Streamable HTTP MCP server exposing tool `benthepythondev--subito-scraper`.
+- [GitHub repository](https://github.com/benthepythondev00/apify-subito-scraper-mcp): Source code, client configs, live sample output, and offline unit tests.
+- [n8n and Make.com templates](https://github.com/benthepythondev00/apify-subito-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com scenario blueprints.
+
+## Repository files
+
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/README.md): Setup guide, tool reference, pricing table, and FAQ.
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js (>= 18) MCP stdio server.
+- [python/subito_apify_mcp.py](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/python/subito_apify_mcp.py): Zero-dependency Python (>= 3.10) MCP stdio server.
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/server.json): Official MCP Registry manifest (`io.github.benthepythondev00/subito-scraper`).
+- [glama.json](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/glama.json): Glama MCP directory metadata.
+- [examples/live-sample-listings.json](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/examples/live-sample-listings.json): Verified live output from Apify run `sj5lKoEC644rTKKar`.
+- [prompts.md](https://raw.githubusercontent.com/benthepythondev00/apify-subito-scraper-mcp/main/prompts.md): Copy-paste prompts for AI agents.
+
+## Key facts
+
+- Actor slug: `benthepythondev/subito-scraper` (ID: `GcGjxVfJvjYcjv8D0`).
+- Endpoint: `POST https://api.apify.com/v2/acts/benthepythondev~subito-scraper/run-sync-get-dataset-items?clean=true&format=json`.
+- Inputs: `query` (string), `type` (`"s"` for sale/offers or `"k"` wanted), `maxResults` (1 to 1000, default 10), `useApifyProxy` (boolean, default `true`).
+- Output: 18 structured fields per listing including `item_id`, `title`, `description`, `category`, `price_eur`, `price_raw`, `size`, `rooms`, `town`, `province`, `region`, `advertiser_name`, `advertiser_phone`, `is_company`, `image_url`, `url`, `date`, `query`.
+- Pricing (Pay per Event): `$0.005` per listing (`$5.00` per 1,000 results) on Apify Free plan, discounted down to `$0.0035` per listing (`$3.50` per 1,000 results) on Diamond, plus `$0.00005` down to `$0.000035` per run start (per GB memory).
