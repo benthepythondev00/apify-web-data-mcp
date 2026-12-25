@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apify-google-maps-email-scraper": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/apify-google-maps-email-scraper-mcp/src/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

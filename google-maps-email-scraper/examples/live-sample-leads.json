@@ -1,0 +1,312 @@
+[
+  {
+    "name": "South Austin Dentist",
+    "website": "http://southaustindentisttx.com/?utm_source=gbp&utm_medium=organic&utm_campaign=yext_listing",
+    "domain": "southaustindentisttx.com",
+    "phone": "+17374373801",
+    "phones": [
+      "+17374373801",
+      "+15124483131"
+    ],
+    "website_phones": [
+      "+15124483131"
+    ],
+    "address": "3901 S Lamar Blvd Ste 480, Austin, TX 78704",
+    "rating": 5,
+    "review_count": 181,
+    "categories": [
+      "Dentist",
+      "Emergency dental service"
+    ],
+    "primary_email": null,
+    "email_confidence": null,
+    "email_source": null,
+    "email_verified": null,
+    "emails": [],
+    "has_email": false,
+    "has_phone": true,
+    "socials": {},
+    "is_closed": false,
+    "closed_status": null,
+    "place_id": "ChIJf5afhV5LW4YRy--94BL_3jg",
+    "lead_score": 70,
+    "google_maps_url": "https://www.google.com/maps/place/South+Austin+Dentist/data=!4m7!3m6!1s0x865b4b5e859f967f:0x38deff12e0bdefcb!8m2!3d30.237298499999998!4d-97.7902045!16s%2Fg%2F11kh_3g55b!19sChIJf5afhV5LW4YRy--94BL_3jg",
+    "search_query": "dentist",
+    "search_location": "Austin, TX",
+    "cid": "4097993167498768331",
+    "feature_id": "0x865b4b5e859f967f:0x38deff12e0bdefcb",
+    "kgmid": "/g/11kh_3g55b",
+    "category": "Dentist",
+    "description": null,
+    "price": null,
+    "latitude": 30.237298499999998,
+    "longitude": -97.7902045,
+    "neighborhood": "South Lamar",
+    "street": "3901 S Lamar Blvd Ste 480",
+    "city": "Austin",
+    "state": "Texas",
+    "postal_code": "78704",
+    "country_code": "US",
+    "phone_international": "+1 737-437-3801",
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "8 AM–4 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8 AM–4 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8 AM–4 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8 AM–4 PM"
+      },
+      {
+        "day": "Friday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "timezone": "America/Chicago",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjIgh27kMJ9YlePknffmZ7pRo7xD9xaSdeXHpVcoHf8-HIGcVoF9G1JlTS2dWiM2aj6Y0YqLCpg7wZlHSenVgAOzBImXvoV5Mz1eZ4GlDsn2WIg50SYZm1tOzdq9Bxqu2kypcB1=w1200-h900-k-no",
+    "photo_count": 7,
+    "attributes": {
+      "Accessibility": [
+        "Assisted listening devices",
+        "Assistive hearing loop",
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot",
+        "Wheelchair accessible restroom",
+        "Wheelchair accessible seating"
+      ]
+    },
+    "query": "dentist Austin, TX",
+    "rank": 1,
+    "scraped_at": "2026-12-18T06:27:11.476589+00:00"
+  },
+  {
+    "name": "ATX Family Dental",
+    "website": "https://www.atxfamilydental.com/",
+    "domain": "atxfamilydental.com",
+    "phone": "+15127173147",
+    "phones": [
+      "+15127173147"
+    ],
+    "website_phones": [
+      "+15127173147"
+    ],
+    "address": "1700 S 1st St, Austin, TX 78704",
+    "rating": 4.9,
+    "review_count": 943,
+    "categories": [
+      "Dentist",
+      "Cosmetic dentist",
+      "Dental clinic",
+      "Emergency dental service",
+      "Pediatric dentist",
+      "Teeth whitening service"
+    ],
+    "primary_email": "info@atxfamilydental.com",
+    "email_confidence": 90,
+    "email_source": "website",
+    "email_verified": null,
+    "emails": [
+      {
+        "email": "info@atxfamilydental.com",
+        "confidence": 90,
+        "source": "website",
+        "verified": null
+      }
+    ],
+    "has_email": true,
+    "has_phone": true,
+    "socials": {
+      "instagram": "https://www.instagram.com/atxfamilydental/"
+    },
+    "is_closed": false,
+    "closed_status": null,
+    "place_id": "ChIJb5gBC-u0RIYRHkntaUcdJGs",
+    "lead_score": 100,
+    "google_maps_url": "https://www.google.com/maps/place/ATX+Family+Dental/data=!4m7!3m6!1s0x8644b4eb0b01986f:0x6b241d4769ed491e!8m2!3d30.2482229!4d-97.75597049999999!16s%2Fg%2F11cn2mvqwc!19sChIJb5gBC-u0RIYRHkntaUcdJGs",
+    "search_query": "dentist",
+    "search_location": "Austin, TX",
+    "cid": "7720327853776914718",
+    "feature_id": "0x8644b4eb0b01986f:0x6b241d4769ed491e",
+    "kgmid": "/g/11cn2mvqwc",
+    "category": "Dentist",
+    "description": null,
+    "price": null,
+    "latitude": 30.2482229,
+    "longitude": -97.75597049999999,
+    "neighborhood": "Bouldin Creek",
+    "street": "1700 S 1st St",
+    "city": "Austin",
+    "state": "Texas",
+    "postal_code": "78704",
+    "country_code": "US",
+    "phone_international": "+1 512-717-3147",
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "8 AM–5 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8 AM–5 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8 AM–5 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Friday",
+        "hours": "8 AM–4 PM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "timezone": "America/Chicago",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi700mIJyZOOjbg6h1CRt-fshjM7BXyxURgf6HoSjOH-Wrj_QizHvtP09FrgBklCn83TfOIcTDf1dFkuqLhvvQmu12_SByFTNf7-aJY4yBcqzmQwja7LwBYFt0bW3wZ5KX2y-h0=w1200-h900-k-no",
+    "photo_count": 127,
+    "attributes": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot",
+        "Wheelchair accessible restroom",
+        "Wheelchair accessible seating"
+      ]
+    },
+    "query": "dentist Austin, TX",
+    "rank": 2,
+    "scraped_at": "2026-12-18T06:27:11.476589+00:00"
+  },
+  {
+    "name": "Austin Dental Center, PC",
+    "website": "https://www.smileaustin.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=website",
+    "domain": "smileaustin.com",
+    "phone": "+15122336645",
+    "phones": [
+      "+15122336645",
+      "+15124540414"
+    ],
+    "website_phones": [
+      "+15124540414"
+    ],
+    "address": "2304 Hancock Dr #1, Austin, TX 78756",
+    "rating": 4.9,
+    "review_count": 175,
+    "categories": [
+      "Dentist",
+      "Cosmetic dentist",
+      "Dental clinic",
+      "Dental implants provider",
+      "Emergency dental service",
+      "Teeth whitening service"
+    ],
+    "primary_email": "info@smileaustin.com",
+    "email_confidence": 90,
+    "email_source": "contact_page",
+    "email_verified": null,
+    "emails": [
+      {
+        "email": "info@smileaustin.com",
+        "confidence": 90,
+        "source": "contact_page",
+        "verified": null
+      }
+    ],
+    "has_email": true,
+    "has_phone": true,
+    "socials": {
+      "facebook": "https://www.facebook.com/austindentalcenterpc/?fref=nf",
+      "youtube": "https://www.youtube.com/channel/UCgme-KdWk9bTMs9Rmn0uOPQ"
+    },
+    "is_closed": false,
+    "closed_status": null,
+    "place_id": "ChIJ74saePXKRIYR6KfRJiV3HJU",
+    "lead_score": 100,
+    "google_maps_url": "https://www.google.com/maps/place/Austin+Dental+Center%2C+PC/data=!4m7!3m6!1s0x8644caf5781a8bef:0x951c772526d1a7e8!8m2!3d30.3243224!4d-97.7424001!16s%2Fg%2F113h0721q!19sChIJ74saePXKRIYR6KfRJiV3HJU",
+    "search_query": "dentist",
+    "search_location": "Austin, TX",
+    "cid": "10744593812447930344",
+    "feature_id": "0x8644caf5781a8bef:0x951c772526d1a7e8",
+    "kgmid": "/g/113h0721q",
+    "category": "Dentist",
+    "description": null,
+    "price": null,
+    "latitude": 30.3243224,
+    "longitude": -97.7424001,
+    "neighborhood": "Rosedale",
+    "street": "2304 Hancock Dr #1",
+    "city": "Austin",
+    "state": "Texas",
+    "postal_code": "78756",
+    "country_code": "US",
+    "phone_international": "+1 512-233-6645",
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "7 AM–5 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "7 AM–5 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "7 AM–5 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Friday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "timezone": "America/Chicago",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkgwriRExMPzo1BxK0TBODjEklU_7lTQyyrLKPFyC966hgjmXCK7oymrTQAbsYbYK6HlvHZTGspxVL7lSwtkn9CgP6Yu0xjqILVOlWuX8d2vvm80eCufux55WLOsV-1R4VakYSRVRgyoE=w1200-h900-k-no",
+    "photo_count": 45,
+    "attributes": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot",
+        "Wheelchair accessible restroom",
+        "Wheelchair accessible seating"
+      ]
+    },
+    "query": "dentist Austin, TX",
+    "rank": 3,
+    "scraped_at": "2026-12-18T06:27:11.476589+00:00"
+  }
+]

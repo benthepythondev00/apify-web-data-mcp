@@ -1,0 +1,22 @@
+# Google Maps Email Extractor - Emails, Phones & Social Links (MCP Wrapper Kit)
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server for the Apify Actor `benthepythondev/google-maps-email-scraper` (Actor ID: `4MTxdHfGoKTLDoTrD`).
+
+## Primary URLs
+- [Apify Store Actor Page](https://apify.com/benthepythondev/google-maps-email-scraper): Official Apify Store listing, input schema, and live console runner
+- [Hosted Apify MCP Endpoint](https://mcp.apify.com/?actors=benthepythondev/google-maps-email-scraper): Remote Streamable HTTP MCP server requiring no local install
+- [GitHub Repository](https://github.com/benthepythondev00/apify-google-maps-email-scraper-mcp): Source code, client configs, tests, and live sample output
+- [n8n and Make.com Workflow Templates](https://github.com/benthepythondev00/apify-google-maps-email-scraper-n8n-make-templates): Ready-to-import automation templates for the same Actor
+
+## Key Repository Files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-email-scraper-mcp/main/README.md): Setup guide, pricing table, tool reference, and live sample output
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-email-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js >= 18 MCP stdio server
+- [python/google_maps_email_apify_mcp.py](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-email-scraper-mcp/main/python/google_maps_email_apify_mcp.py): Zero-dependency Python >= 3.10 MCP stdio server
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-email-scraper-mcp/main/server.json): Official MCP Registry manifest (`io.github.benthepythondev00/google-maps-email-scraper`)
+- [examples/live-sample-leads.json](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-email-scraper-mcp/main/examples/live-sample-leads.json): Verified live output from Apify run `LiKg7ulK2zrtnUFF8` (2026-12-18, build 1.0.31)
+
+## Verified Facts (2026-12-25)
+- Tools exposed: `search_google_maps_emails`, `enrich_places_contacts`, `extract_website_contacts`, `summarize_email_outreach_list`
+- Pricing (Pay per Event, live since 2026-10-19): $0.003/place ($3.00 per 1,000) on Apify Free down to $0.0024/place ($2.40 per 1,000) on Gold/Platinum/Diamond, plus $0.00005/GB ($0.0000425 Gold+) actor start event
+- Included at $0 extra: website crawling up to 10 pages per place (home, contact, imprint, about), primary email with source and confidence score, international phone numbers, 7 social networks, OpenStreetMap city boundary tiling, `requireEmail` filter, `onlyNew` monitor deduplication, `place_urls` mode, and `websites` mode
+- Note: `llms.txt` is an optional community discovery index for developer tools and non-Google AI clients; Google Search does not use `llms.txt` as a ranking or citation signal.

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/google-maps-email-scraper",
+  "title": "Google Maps Email Extractor - Emails, Phones & Social Links",
+  "description": "Extract Google Maps business places with published website emails, phone numbers, social links, ratings, and place IDs via Apify with no login or Maps API key.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-google-maps-email-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/google-maps-email-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/google-maps-email-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
