@@ -885,6 +885,18 @@ https://mcp.apify.com/?tools=benthepythondev/hirist-jobs-scraper
 
 Reads public hirist.tech job pages without login: one row per job with job id and URL, title, designation, company and domain, category, locations, work-from-home flag, experience range, salary LPA when disclosed, applicants, views, recruiter designation and action count, mandatory and optional skills, AmbitionBox rating, posted date, and description text and HTML. Inputs: `mode` (`search`, `skillTag`, `category`, `allJobs`, `urls`; default `search`), `keywords`, `categories`, `locations`, `searchUrls`, `jobUrls`, experience range, `postedWithinDays`, `remoteOnly`, `onlyWithSalary`, `maxApplicants`, `minCompanyRating`, `excludeAtsJobs`, `includeJobDetails`, `maxJobs` (1 to 10,000, default 25), `onlyNewJobs` and `monitorName`; no required fields. A live MCP call on 2026-12-25 returned 1 row with 44 fields in 4.7 seconds. Pay per saved job, with empty searches and already-seen monitor jobs not charged: the Store page shows the price in force; $1.10 per 1,000 jobs on Free ($0.88 on Gold) plus $0.005 per run start is scheduled to start 2027-01-08. Independent tool, not affiliated with Info Edge (India) Limited.
 
+### Instahyre Jobs Scraper: India Tech Jobs & Posted Dates
+
+India tech jobs from Instahyre as JSON: posting dates, descriptions, skills, experience, ratings.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/instahyre-jobs-scraper
+```
+
+- [Instahyre Jobs Scraper - India Tech Jobs & Posted Dates](https://apify.com/benthepythondev/instahyre-jobs-scraper)
+
+Reads Instahyre's public job search API and public job and company pages with no login, cookies, proxy or browser. Each row carries 53 fields including `jobId`, `title`, `companyName`, `jobUrl`, `postedDate` and `daysSincePosted` from the job page's JSON-LD `datePosted`, `locations`, `skills`, `experienceMinYears`, `experienceMaxYears`, `experienceText`, `recruiterName`, `recruiterTitle`, `description`, `companyRating`, `companyRatings` (overall, culture, work-life balance, compensation, career, diversity, recommend), `companyEmployees`, `companyFounded`, `companyWebsite`, `companyLinkedin`, `internshipStipend`, `isActive` and `isClosed`. No input is required: when no search filter is given, `skills` and `locations` (including "Work From Home") default to python and Bangalore, `postedWithin` filters from past24Hours to past3Months, `minCompanyRating` filters by Glassdoor overall rating, `onlyNew` stores seen job IDs under `monitorStateName` and skips billed repeats, and `maxJobs` is 1 to 25000 (default 20). From $0.60 per 1,000 job postings on Gold ($0.75 on Free) plus a $0.005 Actor start; duplicate, empty and invalid runs are not charged. Independent tool, not affiliated with Instahyre; Instahyre Terms of Use restrict automated collection and commercial use without written permission.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
