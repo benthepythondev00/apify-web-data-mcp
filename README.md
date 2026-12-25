@@ -970,6 +970,18 @@ https://mcp.apify.com/?tools=benthepythondev/opentree-taxonomy-scraper
 
 Reads the public Open Tree of Life TNRS `match_names` API with no login, cookie, API key or proxy. Each row carries 11 keys: `search_name`, `matched_name`, `unique_name`, `ott_id`, `rank`, `taxonomic_sources`, `is_synonym`, `is_approximate_match`, `nomenclature_code`, `source` and `scraped_at`; `nomenclature_code` was null in live rows because TNRS returns that code on the match object and the Actor reads it from the taxon object. Inputs: `names` (array of up to 100 scientific names, default `["wolf","oak","human"]`) and `maxResults` 1 to 1000 (default 3); no required fields. Scientific names return matched OTT IDs, for example a live MCP call on 2026-12-25 returned Canis lupus OTT 247341, Quercus robur OTT 239659 and Homo sapiens OTT 770315 in 3.756 s (run `1CwwClUZ7VB1MRG3i`), while the common-name defaults returned null match fields in 3 rows (run `ojdRJztulMBJXIUZf`). From $1.20 per 1,000 results on Gold ($1.50 on Free) plus a $0.00005 per GB Actor start. Independent tool, not affiliated with Open Tree of Life; Open Tree of Life data is published under a CC0 public domain dedication where not limited by pre-existing terms of use.
 
+### Colombia Datos Packages Scraper: datos.gov.co Catalog JSON
+
+datos.gov.co dataset catalog records as JSON: id, name, description, owner, table and type.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/colombia-datos-packages-scraper
+```
+
+- [Colombia Datos Packages Scraper](https://apify.com/benthepythondev/colombia-datos-packages-scraper)
+
+Reads the public datos.gov.co Socrata catalog endpoint `https://www.datos.gov.co/api/views.json` with no datos.gov.co login, cookie or API key and saves one flat row per catalog dataset with 16 fields: `id`, `owner_id`, `tableauthor_id`, `name`, `description`, `type`, `tableauthor_type`, `grants_type`, `category`, `oid`, `locked`, `tableid`, `source`, `scraped_at`, `flags` and `rights`. Inputs: `query` (optional case-insensitive filter on the fetched rows) and `maxResults` 1 to 1000 (default 3); the Actor requests `limit=maxResults` and filters those rows in memory, so a query only matches the first `maxResults` catalog entries. A live MCP call on 2026-12-25 returned 3 rows in 25.0 s (run `gWSTflYtlkWyaaeTG`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 Actor start (the 512 MB default charges one start event, $0.00005). datos.gov.co terms require the citation "Fuente: Portal de Datos Abiertos www.datos.gov.co" and the last update date when present; rows keep `source` and `scraped_at`. Independent tool, not affiliated with MinTIC or datos.gov.co.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
