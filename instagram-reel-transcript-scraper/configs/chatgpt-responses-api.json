@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_instagram_reel_transcript_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/instagram-reel-transcript-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Transcribe https://www.instagram.com/reel/DeCPVhERA8e/ and return shortCode, ownerUsername, language, durationSeconds, transcript, and the first two timed segments."
+}

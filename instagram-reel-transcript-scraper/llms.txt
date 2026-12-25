@@ -1,0 +1,31 @@
+# Instagram Reel Transcript Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Instagram Reel Transcript Scraper - Speech to Text, No Login on Apify. Transcribes public Instagram reels into text with timed segments, detected language, duration, caption, date, likes and comments, one row per reel, without an Instagram login or cookies.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, input limits, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-mcp/blob/main/python/instagram_reel_transcript_scraper_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-mcp/blob/main/examples/live-sample-transcripts.json): Verified live Apify dataset output from run LuF3hLnNCQ7EjOqkD (build 1.0.22, dataset MopDJW0euJOlp6Jvw, reel DeCPVhERA8e by astro_jessica, 27.56 seconds, 11 timed segments, language en).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/instagram-reel-transcript-scraper): Actor documentation, input schema, run API, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `transcribe_instagram_reels`: Transcribe 1-20 public Instagram reel, video post, or /tv/ links or bare shortcodes into text with timed segments, language, duration, caption, likes, and comments.
+- `transcribe_creator_reels`: Transcribe the newest public reels of 1-20 usernames or profile links with maxReelsPerUsername (1 to 20, default 3) and an optional language code.
+- `export_transcript_subtitles`: Run the Actor and format each transcribed reel's segments as SRT or WebVTT subtitles locally.
+- `summarize_instagram_transcripts`: Run a batch and aggregate status counts, language mix, total duration, billed minutes, word counts, creators, and first-line hooks.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/instagram-reel-transcript-scraper
+- Actor ID: qiRSgFARJPgPmjnr0
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/instagram-reel-transcript-scraper
+- Hosted tool name: benthepythondev--instagram-reel-transcript-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~instagram-reel-transcript-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- Inputs: reelUrls (max 20), usernames (max 20), maxReelsPerUsername (1 to 20, default 3), language (two-letter code), webhookUrl (optional finish call URL)
+- Output: one row per reel with status, statusReason, shortCode, postUrl, handle, ownerUsername, ownerFullName, caption, transcript, language, languageProbability, durationSeconds, segments, takenAt, isPinned, plays, likes, comments, thumbnailUrl, videoUrl, audioUrl, scrapedAt
+- Pricing on 2026-12-25 (pay per event): $0.00005 Actor start and $0.006 per started transcript minute on Free; $0.0000475 and $0.0057 Bronze; $0.000045 and $0.0054 Silver; $0.0000425 and $0.0051 Gold. Rows without a transcript are not charged.
+- License: MIT
+- Last verified: 2026-12-25

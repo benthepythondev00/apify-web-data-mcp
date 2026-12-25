@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/instagram-reel-transcript-scraper",
+  "title": "Instagram Reel Transcript Scraper - Speech to Text, No Login",
+  "description": "Transcribe public Instagram reels to text with timed segments and language.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-instagram-reel-transcript-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/instagram-reel-transcript-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
