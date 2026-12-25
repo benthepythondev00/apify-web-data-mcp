@@ -1,0 +1,6 @@
+[mcp_servers.apify-zumper-rental-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-zumper-rental-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-zumper-rental-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

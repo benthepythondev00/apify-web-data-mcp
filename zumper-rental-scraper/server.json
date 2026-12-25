@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/zumper-rental-scraper",
-  "title": "Zumper Rental Scraper & Rent Change Monitor",
-  "description": "Zumper rentals by city or ZIP as JSON: rent, beds, baths, amenities, photos and rent changes.",
+  "title": "Zumper Scraper: Rental Listings & Rent Drop Monitor",
+  "description": "Scrape US Zumper rentals (apartments, houses, condos, townhomes, rooms) with multi-city slugs, rent/bed and Airbnb-friendly filters, amenities, pet policy, phone numbers, 0-100 lead scores, and stateful rent-drop monitoring.",
   "repository": {
-    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "url": "https://github.com/benthepythondev00/apify-zumper-rental-scraper-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://apify.com/benthepythondev",
-  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/benthepythondev/zumper-rental-scraper",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=benthepythondev/zumper-rental-scraper",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/zumper-rental-scraper",
       "headers": [
         {
           "name": "Authorization",

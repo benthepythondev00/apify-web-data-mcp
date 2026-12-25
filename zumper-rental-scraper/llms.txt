@@ -1,0 +1,27 @@
+# Zumper Scraper: Rental Listings & Rent Drop Monitor MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Zumper Scraper: Rental Listings & Rent Drop Monitor on Apify. Extracts US apartment, house, condo, townhome, and room rentals from Zumper with rent ranges, beds, baths, coordinates, amenities, pet policy, leasing phone numbers, agent and brokerage names, 0-100 lead scores, Airbnb-friendly filtering, and stateful rent-drop monitoring.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-zumper-rental-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-zumper-rental-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-zumper-rental-scraper-mcp/blob/main/python/zumper_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-zumper-rental-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified live Apify dataset output from run ugdj6BcQmWxzlCWQa (dataset A3tnUpxhMBhvyusGD, build 1.1.80, 3 Austin, TX apartments).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-zumper-rental-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11 (version 1.1.0).
+- [Apify Actor Page](https://apify.com/benthepythondev/zumper-rental-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-zumper-rental-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_zumper_rentals`: Search US Zumper listings across one or more city slugs with propertyType, minPrice, maxPrice, minBeds, maxBeds, airbnbFriendly, maxListings, maxPages, includePhotos, useApifyProxy, and maxTotalChargeUsd.
+- `monitor_zumper_rent_drops`: Run Zumper in Rent Drop Monitor mode (`onlyChanges: true`, `onlyPriceDrops: true` by default) with a stable `monitorId` and `firstRunMode` (`emitAll` or `seedOnly`) to output only rent cuts, new listings, or detail changes (unchanged listings charge $0).
+- `find_top_zumper_leads`: Filter and rank Zumper listings by 0-100 `lead_score`, `requirePhone`, `petFriendlyOnly`, and `noFeesOnly`.
+- `summarize_zumper_market`: Aggregate listing counts, min/median/max rent, phone share, pet-friendly share, city and neighborhood breakdowns, and top 5 leads.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/zumper-rental-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/zumper-rental-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~zumper-rental-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Standby HTTP Endpoint: GET https://benthepythondev--zumper-rental-scraper.apify.actor/
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
