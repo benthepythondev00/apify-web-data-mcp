@@ -1,0 +1,26 @@
+# Best Buy Scraper + Price Change Monitor MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Best Buy Scraper + Price Change Monitor: Deals & Open-Box on Apify. Search Best Buy products, extract verified SKUs, prices, deals, and lowest open-box offers, or run stateful price-drop monitoring with previous price and percentage deltas without a Best Buy login or developer key.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-bestbuy-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-bestbuy-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-bestbuy-scraper-mcp/blob/main/python/bestbuy_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-bestbuy-scraper-mcp/blob/main/examples/live-sample-products.json): Verified live Apify dataset rows from run hcZ1qI8mRksW60Uev (2026-12-25, search results) and run kTdb4s8wN7MvNjZ4W (2026-12-21, open-box price-drop monitor delta).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-bestbuy-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/bestbuy-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-bestbuy-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_bestbuy_products`: Search Best Buy by keyword or browse a category URL with price bounds, brand filters, minimum rating, on-sale deals, open-box offers, and optional specifications.
+- `get_bestbuy_product_details`: Fetch full verified SKU details, prices, savings, ratings, specifications, and open-box offers for up to 50 direct Best Buy product URLs.
+- `monitor_bestbuy_price_changes`: Run stateful price-change monitoring (`onlyChanges: true`) with a stable `monitorId`; returns only new SKUs, price drops/increases (`previous_price`, `price_change_amount`, `price_change_percent`), or sale/open-box changes. Unchanged items are not charged.
+- `summarize_bestbuy_deals`: Fetch Best Buy products and compute price distribution (min, median, average, max), on-sale count, open-box count, average savings percent, brand breakdown, and top 5 biggest discounts.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/bestbuy-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/bestbuy-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~bestbuy-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

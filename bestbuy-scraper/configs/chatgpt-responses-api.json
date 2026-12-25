@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_bestbuy_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/bestbuy-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Search Best Buy for laptops on sale under $700 with rating at least 4.4 and return skuId, brand, title, price, originalPrice, savingsPercent, and url."
+}

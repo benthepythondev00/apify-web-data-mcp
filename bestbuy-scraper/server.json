@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/bestbuy-scraper",
+  "title": "Best Buy Scraper + Price Change Monitor: Deals & Open-Box",
+  "description": "Search Best Buy products, extract verified SKUs, prices, deals, and lowest open-box offers, or monitor price drops with previous price and percentage deltas via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-bestbuy-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/bestbuy-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/bestbuy-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
