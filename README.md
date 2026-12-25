@@ -922,6 +922,18 @@ https://mcp.apify.com/?tools=benthepythondev/hacker-news-newstories-scraper
 
 Reads the official Hacker News Firebase API newstories feed (`https://hacker-news.firebaseio.com/v0/newstories.json`) once per run and writes one flat row per story ID: `value` (the numeric HN story ID), `source` (`HN newstories`) and `scraped_at` (UTC ISO timestamp). No Hacker News login or API key. `maxResults` is 1 to 1000 (default 3); the feed returned 500 IDs on 2026-12-25 in newest-first order, so one run saves at most 500 rows. This Actor returns IDs only, not titles, scores or URLs: fetch details for an ID from `https://hacker-news.firebaseio.com/v0/item/<id>.json`. From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start; a default 3-row run costs about $0.00905 at Free list prices. A live MCP call on 2026-12-25 returned 3 rows in 3.7 s (run `D9yCIsJ0b3mGvuOvR`). Independent tool, not affiliated with Y Combinator or Hacker News; Hacker News' public API documentation is at https://github.com/HackerNews/API.
 
+### Hacker News Topstories Scraper: Front Page Story IDs
+
+Hacker News topstory IDs in front-page order as JSON: value, source, scraped_at. No API key.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hacker-news-topstories-scraper
+```
+
+- [Hacker News Topstories Scraper](https://apify.com/benthepythondev/hacker-news-topstories-scraper)
+
+Reads the official public Hacker News API endpoint `https://hacker-news.firebaseio.com/v0/topstories.json` once per run with no login, cookies or API key and saves one flat row per topstory ID in front-page rank order: `value` (the integer item ID), `source` (`HN topstories`) and `scraped_at` (ISO 8601 UTC). The feed held 500 IDs on 2026-12-25, so one run saves at most 500; `maxResults` is 1 to 1000 (default 3). Rows carry IDs only, not titles, URLs or scores; resolve each ID with `https://hacker-news.firebaseio.com/v0/item/<id>.json` or open `https://news.ycombinator.com/item?id=<id>`. A live MCP call on 2026-12-25 returned 3 rows in 2.8 seconds (run `dqaoknAnWmR6LeijY`). From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Y Combinator, Hacker News or Firebase; Hacker News content belongs to Y Combinator and the Hacker News community, and Y Combinator's Terms of Use restrict scraping and commercial use of Site Content without express authorization.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
