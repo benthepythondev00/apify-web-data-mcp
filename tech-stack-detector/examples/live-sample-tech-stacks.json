@@ -1,0 +1,584 @@
+[
+  {
+    "url": "https://stripe.com",
+    "domain": "stripe.com",
+    "success": true,
+    "technologies": [
+      {
+        "name": "Nginx",
+        "category": "Web Server",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "WooCommerce",
+        "category": "E-commerce",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Stripe",
+        "category": "Payment",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Font Awesome",
+        "category": "Fonts",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Google Workspace",
+        "category": "Email",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Google Search Console",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Atlassian",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Facebook",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Apple",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "OpenAI",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Canva",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      }
+    ],
+    "technology_count": 13,
+    "categories": {
+      "Web Server": [
+        "Nginx"
+      ],
+      "E-commerce": [
+        "WooCommerce"
+      ],
+      "Payment": [
+        "Stripe"
+      ],
+      "Fonts": [
+        "Font Awesome"
+      ],
+      "Email": [
+        "Google Workspace"
+      ],
+      "SaaS verification": [
+        "Google Search Console",
+        "Microsoft 365",
+        "Atlassian",
+        "Facebook",
+        "Apple",
+        "DocuSign",
+        "OpenAI",
+        "Canva"
+      ]
+    },
+    "server": "nginx",
+    "powered_by": null,
+    "meta_generator": null,
+    "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+    "status_code": 200,
+    "redirect_url": null,
+    "ssl": true,
+    "error": null,
+    "error_type": null,
+    "analyzed_at": "2026-12-23T02:43:03.408847",
+    "analysis_time_ms": 180
+  },
+  {
+    "url": "https://vercel.com",
+    "domain": "vercel.com",
+    "success": true,
+    "technologies": [
+      {
+        "name": "Next.js",
+        "category": "Frontend Framework",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "Nuxt.js",
+        "category": "Frontend Framework",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Svelte",
+        "category": "Frontend Framework",
+        "confidence": "medium",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Vercel",
+        "category": "Hosting",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "Font Awesome",
+        "category": "Fonts",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Google Workspace",
+        "category": "Email",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Amazon SES",
+        "category": "Email",
+        "confidence": "medium",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "SendGrid",
+        "category": "Email",
+        "confidence": "medium",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Postmark",
+        "category": "Email",
+        "confidence": "medium",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Salesforce",
+        "category": "Email",
+        "confidence": "medium",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Google Search Console",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Apple",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Stripe",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Zoom",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "OpenAI",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      }
+    ],
+    "technology_count": 17,
+    "categories": {
+      "Frontend Framework": [
+        "Next.js",
+        "Nuxt.js",
+        "Svelte"
+      ],
+      "Hosting": [
+        "Vercel"
+      ],
+      "Fonts": [
+        "Font Awesome"
+      ],
+      "Email": [
+        "Google Workspace",
+        "Amazon SES",
+        "SendGrid",
+        "Postmark",
+        "Salesforce"
+      ],
+      "SaaS verification": [
+        "Google Search Console",
+        "Microsoft 365",
+        "Apple",
+        "Stripe",
+        "DocuSign",
+        "Zoom",
+        "OpenAI"
+      ]
+    },
+    "server": "Vercel",
+    "powered_by": "Next.js, Payload",
+    "meta_generator": null,
+    "title": "Agentic Infrastructure - Vercel",
+    "description": "The autonomous stack for every app and agent.",
+    "status_code": 200,
+    "redirect_url": null,
+    "ssl": true,
+    "error": null,
+    "error_type": null,
+    "analyzed_at": "2026-12-23T02:43:03.424575",
+    "analysis_time_ms": 314
+  },
+  {
+    "url": "https://allbirds.com",
+    "domain": "allbirds.com",
+    "success": true,
+    "technologies": [
+      {
+        "name": "Shopify",
+        "category": "E-commerce",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Cloudflare",
+        "category": "CDN",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "Google Analytics",
+        "category": "Analytics",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Google Tag Manager",
+        "category": "Tag Manager",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Amplitude",
+        "category": "Analytics",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "PayPal",
+        "category": "Payment",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "reCAPTCHA",
+        "category": "Security",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "hCaptcha",
+        "category": "Security",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Microsoft 365",
+        "category": "Email",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Google Search Console",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Apple",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Miro",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      }
+    ],
+    "technology_count": 13,
+    "categories": {
+      "E-commerce": [
+        "Shopify"
+      ],
+      "CDN": [
+        "Cloudflare"
+      ],
+      "Analytics": [
+        "Google Analytics",
+        "Amplitude"
+      ],
+      "Tag Manager": [
+        "Google Tag Manager"
+      ],
+      "Payment": [
+        "PayPal"
+      ],
+      "Security": [
+        "reCAPTCHA",
+        "hCaptcha"
+      ],
+      "Email": [
+        "Microsoft 365"
+      ],
+      "SaaS verification": [
+        "Google Search Console",
+        "Apple",
+        "DocuSign",
+        "Miro"
+      ]
+    },
+    "server": "cloudflare",
+    "powered_by": null,
+    "meta_generator": null,
+    "title": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+    "description": "Allbirds: The world’s most comfortable shoes, flats, and clothing made with natural materials like merino wool and eucalyptus. FREE shipping & returns.",
+    "status_code": 200,
+    "redirect_url": "https://www.allbirds.com/",
+    "ssl": true,
+    "error": null,
+    "error_type": null,
+    "analyzed_at": "2026-12-23T02:42:59.904649",
+    "analysis_time_ms": 511
+  },
+  {
+    "url": "https://notion.so",
+    "domain": "notion.so",
+    "success": true,
+    "technologies": [
+      {
+        "name": "Contentful",
+        "category": "Headless CMS",
+        "confidence": "medium",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "React",
+        "category": "Frontend Framework",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "html"
+      },
+      {
+        "name": "Next.js",
+        "category": "Frontend Framework",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "Cloudflare",
+        "category": "CDN",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "Vercel",
+        "category": "Hosting",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "header"
+      },
+      {
+        "name": "Amplitude",
+        "category": "Analytics",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "HubSpot",
+        "category": "Marketing",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Intercom",
+        "category": "Customer Support",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Zendesk",
+        "category": "Customer Support",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Drift",
+        "category": "Customer Support",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "script"
+      },
+      {
+        "name": "Google Search Console",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      },
+      {
+        "name": "Facebook",
+        "category": "SaaS verification",
+        "confidence": "high",
+        "version": null,
+        "detectedBy": "dns"
+      }
+    ],
+    "technology_count": 12,
+    "categories": {
+      "Headless CMS": [
+        "Contentful"
+      ],
+      "Frontend Framework": [
+        "React",
+        "Next.js"
+      ],
+      "CDN": [
+        "Cloudflare"
+      ],
+      "Hosting": [
+        "Vercel"
+      ],
+      "Analytics": [
+        "Amplitude"
+      ],
+      "Marketing": [
+        "HubSpot"
+      ],
+      "Customer Support": [
+        "Intercom",
+        "Zendesk",
+        "Drift"
+      ],
+      "SaaS verification": [
+        "Google Search Console",
+        "Facebook"
+      ]
+    },
+    "server": "cloudflare",
+    "powered_by": "Next.js",
+    "meta_generator": null,
+    "title": "A shared brain for your team and agents | Notion",
+    "description": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+    "status_code": 200,
+    "redirect_url": "https://www.notion.com/",
+    "ssl": true,
+    "error": null,
+    "error_type": null,
+    "analyzed_at": "2026-12-23T02:42:59.944444",
+    "analysis_time_ms": 296
+  }
+]

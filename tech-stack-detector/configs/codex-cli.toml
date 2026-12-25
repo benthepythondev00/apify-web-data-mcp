@@ -1,0 +1,6 @@
+[mcp_servers.tech-stack-detector]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/tech-stack-detector-mcp/src/server.mjs"]
+
+[mcp_servers.tech-stack-detector.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

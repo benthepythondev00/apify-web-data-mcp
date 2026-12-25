@@ -1,0 +1,27 @@
+# Tech Stack Detector MCP Wrapper Kit
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for the Tech Stack Detector - Wappalyzer & BuiltWith Alternative Actor on Apify. Analyzes bulk website URLs via plain HTTP plus DNS MX, SPF, and TXT lookups to return each domain's email provider, verified SaaS tools, CMS, frameworks, analytics, payment stack, CDN, and stateful tech-stack changes.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/tech-stack-detector-mcp/blob/main/README.md): Overview, tool catalog, client configs, Wappalyzer/BuiltWith comparison, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/tech-stack-detector-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/tech-stack-detector-mcp/blob/main/python/tech_stack_detector_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/tech-stack-detector-mcp/blob/main/examples/live-sample-tech-stacks.json): Verified live Apify dataset rows from runs jH2Z62dmrp3SWfbHU (stripe.com, vercel.com) and 8KnYcbe8XA3rbYSZL (allbirds.com, notion.so).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/tech-stack-detector-mcp/blob/main/server.json): server.json schema 2025-12-11 (io.github.benthepythondev00/tech-stack-detector v1.1.0).
+- [Apify Actor Page](https://apify.com/benthepythondev/tech-stack-detector): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/tech-stack-detector-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `detect_tech_stack`: Analyze 1 to 10,000 domains via plain HTTP + optional DNS MX/SPF/TXT lookup (`urls`, `maxUrls`, `includeDns`, `maxTotalChargeUsd`).
+- `lookup_email_and_saas_dns`: Extract each domain's DNS-verified email providers, transactional senders, TXT SaaS verifications, CRM/marketing, support chat, and payment stack (`includeDns: true` enforced).
+- `filter_domains_by_tech`: Filter and rank domains matching required technologies or categories (`requiredTechnologies`, `requiredCategories`, `excludedTechnologies`, `matchMode: "any" | "all"`).
+- `monitor_tech_stack_changes`: Run stateful competitor or account tech-stack change detection (`onlyChanges: true`, `monitorId`, `firstRunMode: "emitAll" | "seedOnly"`, `resetState`) backed by Apify key-value store persistence.
+- `summarize_tech_adoption`: Aggregate technology adoption counts, category coverage, email provider share, hosting/CDN share, and average technologies per site across a batch of domains.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/tech-stack-detector
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/tech-stack-detector
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~tech-stack-detector/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

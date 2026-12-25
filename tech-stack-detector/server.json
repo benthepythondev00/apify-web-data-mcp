@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/tech-stack-detector",
-  "title": "Tech Stack Detector",
-  "description": "A website's CMS, frameworks, analytics, payments, CDN and DNS-verified email provider as JSON.",
+  "title": "Tech Stack Detector - Wappalyzer & BuiltWith Alternative",
+  "description": "Detect each website's DNS-verified email provider (Google Workspace, Microsoft 365, Zoho), TXT SaaS verifications, CMS, frameworks, analytics, payments, and CDN with change monitoring.",
   "repository": {
-    "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
+    "url": "https://github.com/benthepythondev00/tech-stack-detector-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://apify.com/benthepythondev",
-  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/benthepythondev/tech-stack-detector",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=benthepythondev/tech-stack-detector",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/tech-stack-detector",
       "headers": [
         {
           "name": "Authorization",
