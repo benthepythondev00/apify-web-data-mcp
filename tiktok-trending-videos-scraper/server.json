@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/tiktok-trending-videos-scraper",
   "title": "TikTok Trending Videos Scraper - Explore by Country, No Login",
-  "description": "Fetch trending TikTok videos from the Explore feed of any country and 21 categories without login or cookies: views, likes, comments, shares, saves, engagement rate, hashtags, sound, and creator followers.",
+  "description": "Trending TikTok Explore videos by country & category, no login: views, likes, sounds, hashtags.",
   "repository": {
     "url": "https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp",
     "source": "github"
