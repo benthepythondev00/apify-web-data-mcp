@@ -910,6 +910,18 @@ https://mcp.apify.com/?tools=benthepythondev/frankfurter-latest-list2-scraper
 Reads the public Frankfurter latest endpoint (`https://api.frankfurter.app/latest`, which redirects to `https://api.frankfurter.dev/v1/latest`) once per run and saves one flat row with `date`, `base` (EUR), `amount` (1), 11 currency rates (`aud`, `brl`, `cad`, `chf`, `cny`, `czk`, `dkk`, `gbp`, `hkd`, `huf`, `idr`), `source` and `scraped_at`. No Frankfurter login or API key. `maxResults` is 1 to 1000 (default 3), but the latest endpoint returns one snapshot, so a run saves one row; the upstream snapshot carried 30 currencies on 2026-12-25 and the Actor keeps these 11. A live MCP call on 2026-12-25 returned 1 row with 16 fields in 2.7 seconds (run `1OJBbxCjZIKfF1a8a`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Frankfurter; the Frankfurter FAQ answers "Is the API free for commercial use?" with "Yes, including in paid products and the reports and exports they produce."
 
 
+### Hacker News Newstories Scraper: New Story IDs JSON
+
+Hacker News newest story IDs in feed order as JSON: value, source, scraped_at.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/hacker-news-newstories-scraper
+```
+
+- [Hacker News Newstories Scraper](https://apify.com/benthepythondev/hacker-news-newstories-scraper)
+
+Reads the official Hacker News Firebase API newstories feed (`https://hacker-news.firebaseio.com/v0/newstories.json`) once per run and writes one flat row per story ID: `value` (the numeric HN story ID), `source` (`HN newstories`) and `scraped_at` (UTC ISO timestamp). No Hacker News login or API key. `maxResults` is 1 to 1000 (default 3); the feed returned 500 IDs on 2026-12-25 in newest-first order, so one run saves at most 500 rows. This Actor returns IDs only, not titles, scores or URLs: fetch details for an ID from `https://hacker-news.firebaseio.com/v0/item/<id>.json`. From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start; a default 3-row run costs about $0.00905 at Free list prices. A live MCP call on 2026-12-25 returned 3 rows in 3.7 s (run `D9yCIsJ0b3mGvuOvR`). Independent tool, not affiliated with Y Combinator or Hacker News; Hacker News' public API documentation is at https://github.com/HackerNews/API.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
