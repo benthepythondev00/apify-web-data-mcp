@@ -1,0 +1,26 @@
+# Hotpads Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Hotpads Scraper - Apartments & Rentals with Filters on Apify. Extracts US apartment, house, condo, townhome, and room rentals from HotPads with rent ranges, beds, baths, square footage, coordinates, verification badges, units available, phone numbers, ISO listed_at timestamps, 0-100 lead scores, and optional detail-page pet policy and school ratings.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-hotpads-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-hotpads-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-hotpads-scraper-mcp/blob/main/python/hotpads_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-hotpads-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified live Apify dataset output from run dfmex7pnZ0R8v9w7N (dataset BCjLqrjBNThGeE9Pe, build 1.0.36, 3 San Francisco apartments).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-hotpads-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/hotpads-rental-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-hotpads-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_hotpads_rentals`: Search US HotPads listings by city slug, city name, or ZIP code with propertyType, minPrice, maxPrice, minBeds, maxBeds, petsAllowed, sortBy, maxListings, includeDetails, includePhotos, and maxTotalChargeUsd.
+- `get_hotpads_listing_details`: Enrich up to 20 direct HotPads /pad or /building URLs in direct_urls mode for baths, sqft, amenities, description, phone, pet_policy, available_date, and nearby schools.
+- `find_top_hotpads_leads`: Filter and rank HotPads listings by 0-100 lead_score, verifiedOnly, requirePhone, specialOfferOnly, and minUnitsAvailable.
+- `summarize_hotpads_market`: Aggregate listing counts, min/median/max rent, verified share, phone share, total available units, ZIP breakdown, newest listed_at timestamp, and top 5 leads.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/hotpads-rental-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/hotpads-rental-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~hotpads-rental-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
