@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_casa_it_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/casa-it-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch 5 apartments for sale in milano on Casa.it and list title, EUR price, area_sqm, zone, agency name, agency phone, and URL."
+}

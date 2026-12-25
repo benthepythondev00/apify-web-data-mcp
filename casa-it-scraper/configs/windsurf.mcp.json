@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-casa-it-scraper": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-casa-it-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

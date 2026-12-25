@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apify-token",
+      "description": "Apify API Token (from https://console.apify.com/settings/integrations)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "apify-casa-it-scraper": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${input:apify-token}"
+      }
+    }
+  }
+}

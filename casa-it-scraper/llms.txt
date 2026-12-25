@@ -1,0 +1,26 @@
+# Casa.it Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Casa.it Scraper - Italy Real Estate on Apify. Extracts Italian residential property listings for sale (vendita) or to rent (affitto) from Casa.it with 47 structured fields per row including price in EUR, surface in square meters, rooms, bathrooms, floor, energy class, GPS coordinates, photos, and real estate agency name, phone number, office address, and website.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-casa-it-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-casa-it-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-casa-it-scraper-mcp/blob/main/python/casa_it_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-casa-it-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified live Apify dataset output from run QM1fbk9APsqjuzJ3b (dataset STqml6YtnfZ7gXWS1, build 1.0.34, 3 Milano sale listings).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-casa-it-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/casa-it-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-casa-it-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_casa_it_listings`: Search Italian Casa.it listings by city names (`locations`), `channel` (`sale` or `rent`), or custom filtered `searchUrls`, with `includeDetails`, `maxResults`, and `maxTotalChargeUsd`.
+- `get_casa_it_listing_details`: Enrich up to 20 direct Casa.it listing URLs (`https://www.casa.it/immobili/<id>/`) with `includeDetails: true` for price per sqm, condo fees, energy class, all photos, and agency contact details.
+- `find_casa_it_agency_leads`: Search Casa.it listings and filter/rank real estate agency leads by `requirePhone`, `excludeAuctions`, `minPrice`, `maxPrice`, `minRooms`, and `minAreaSqm`.
+- `summarize_casa_it_market`: Aggregate Casa.it listings into market benchmarks including listing count, auction share, phone share, min/median/max EUR price, median EUR per sqm, zone breakdown, and top 5 agencies.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/casa-it-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/casa-it-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~casa-it-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
