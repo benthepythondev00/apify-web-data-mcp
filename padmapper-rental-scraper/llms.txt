@@ -1,0 +1,26 @@
+# PadMapper Rental Scraper + Rent Change Monitor MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for PadMapper Rental Scraper + Rent Change Monitor on Apify. Extracts US and Canadian apartment, house, condo, townhouse, and room rentals from PadMapper with rent ranges, beds, baths, coordinates, amenities, pet policy, phone numbers, agent and brokerage names, 0-100 lead scores, and stateful rent-change monitoring.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-padmapper-rental-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-padmapper-rental-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-padmapper-rental-scraper-mcp/blob/main/python/padmapper_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-padmapper-rental-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified live Apify dataset output from run ciDgqnpH41U4ODWrf (dataset wrWvq0yuvcyslKogB, build 1.0.23, 3 San Francisco apartments).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-padmapper-rental-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11 (version 1.1.0).
+- [Apify Actor Page](https://apify.com/benthepythondev/padmapper-rental-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-padmapper-rental-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_padmapper_rentals`: Search US and Canadian PadMapper listings across one or more city slugs with propertyType, minPrice, maxPrice, minBeds, maxBeds, maxListings, maxPages, includePhotos, useApifyProxy, and maxTotalChargeUsd.
+- `monitor_padmapper_rent_changes`: Run PadMapper in Rent Change Monitor mode (`onlyChanges: true`) with a stable `monitorId` and `firstRunMode` (`emitAll` or `seedOnly`) to output only new listings, rent drops/hikes, or detail changes (unchanged listings are not charged).
+- `find_top_padmapper_leads`: Filter and rank PadMapper listings by 0-100 `lead_score`, `requirePhone`, `petFriendlyOnly`, and `noFeesOnly`.
+- `summarize_padmapper_market`: Aggregate listing counts, min/median/max rent, phone share, pet-friendly share, city and neighborhood breakdowns, and top 5 leads.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/padmapper-rental-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/padmapper-rental-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~padmapper-rental-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
