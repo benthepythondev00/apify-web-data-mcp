@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/ebay-scraper",
+  "title": "eBay Scraper - Listings, Prices & Sellers",
+  "description": "Search eBay listings across 8 marketplaces via the official eBay Browse API on Apify and return 19 structured fields including price, shipping, discounts, condition, and seller feedback.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-ebay-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/ebay-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/ebay-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

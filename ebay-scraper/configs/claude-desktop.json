@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apify-ebay-scraper": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/apify-ebay-scraper-mcp/src/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

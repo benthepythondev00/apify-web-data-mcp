@@ -1,0 +1,6 @@
+[mcp_servers.apify_ebay_scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-ebay-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify_ebay_scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

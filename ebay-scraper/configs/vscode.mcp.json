@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apify-token",
+      "description": "Apify API token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "apify-ebay-scraper": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/apify-ebay-scraper-mcp/src/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "${input:apify-token}"
+      }
+    }
+  }
+}

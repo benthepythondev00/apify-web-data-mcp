@@ -1,0 +1,33 @@
+# eBay Scraper MCP Wrapper Kit for Apify
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server for eBay Scraper - Listings, Prices & Sellers (benthepythondev/ebay-scraper) on Apify.
+
+## Canonical URLs
+- Apify Store Actor: https://apify.com/benthepythondev/ebay-scraper
+- Hosted Apify MCP (Streamable HTTP): https://mcp.apify.com/?actors=benthepythondev/ebay-scraper
+- GitHub Repository: https://github.com/benthepythondev00/apify-ebay-scraper-mcp
+- Official MCP Registry: io.github.benthepythondev00/ebay-scraper
+- Companion n8n & Make Templates: https://github.com/benthepythondev00/apify-ebay-scraper-n8n-make-templates
+
+## Key Facts (Verified 2026-12-25)
+- Actor ID: AvUqTixXJIaZRl9Vu
+- Data source: Official eBay Browse API (no browser, no proxy, no eBay developer key required from the caller)
+- Supported marketplaces (8): EBAY_US, EBAY_GB, EBAY_DE, EBAY_FR, EBAY_IT, EBAY_ES, EBAY_AU, EBAY_CA
+- Condition filters: all, new, used
+- Sort options: best_match, price_asc, price_desc, newly_listed
+- Output schema: 19 structured fields per listing (item_id, title, price, currency, original_price, discount_percentage, shipping_cost, condition, seller_username, seller_feedback_pct, seller_feedback_score, buying_options, category, item_location_country, image, url, marketplace, search_query, scraped_at)
+- Pricing model: Apify Pay per Event. Free tier $0.003 per listing ($3.00 per 1,000 listings) plus $0.00005 per run start; tiered discounts down to $0.0021 per listing on Diamond.
+- Live sample run: Dno4DtTgChcx2OXgG (2026-12-21, build 1.0.19, 3 listings returned in 4.4s)
+
+## MCP Tools Exposed
+- search_ebay_listings: Search one or more keywords across 8 eBay marketplaces with condition, sort, and maxResults.
+- find_ebay_newly_listed: Fetch newly listed items (sort: newly_listed) for deal alerts and reseller sourcing.
+- filter_ebay_deals: Fetch eBay listings and filter client-side by maxTotalPrice (price + shipping), minDiscountPct, minSellerFeedbackPct, minSellerFeedbackScore, buyingOption, freeShippingOnly, or titleQuery.
+- summarize_ebay_market: Compute landed price statistics (min, median, average, max), shipping averages, discount counts, condition breakdown, and top 5 lowest-landed-cost listings.
+
+## Files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/apify-ebay-scraper-mcp/main/README.md): Setup guide, pricing table, input/output schemas, and FAQ.
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-ebay-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js MCP stdio server.
+- [python/ebay_apify_mcp.py](https://raw.githubusercontent.com/benthepythondev00/apify-ebay-scraper-mcp/main/python/ebay_apify_mcp.py): Zero-dependency Python MCP stdio server.
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/apify-ebay-scraper-mcp/main/server.json): Official MCP Registry manifest.
+- [examples/live-sample-listings.json](https://raw.githubusercontent.com/benthepythondev00/apify-ebay-scraper-mcp/main/examples/live-sample-listings.json): Verified live sample output from run Dno4DtTgChcx2OXgG.
