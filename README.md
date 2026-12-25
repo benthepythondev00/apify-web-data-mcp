@@ -946,6 +946,18 @@ https://mcp.apify.com/?tools=benthepythondev/open-food-facts-product-intelligenc
 
 Reads the public Open Food Facts product API by barcode (`barcodes`) or keyword (`searchQuery`) with no Open Food Facts login or API key. Each row carries 22 fields including `barcode`, `product_name`, `brands`, `categories`, `countries`, `ingredients_text`, `allergens`, `nutrition_grade` (A to E), `nova_group` (1 to 4), `ecoscore_grade`, `additives_count`, eight per-100 g nutrients (`energy_kcal_100g`, `fat_100g`, `saturated_fat_100g`, `carbohydrates_100g`, `sugars_100g`, `proteins_100g`, `salt_100g`, `fiber_100g`), `image_url`, `image_nutrition_url` and `health_score` (0 to 100 from Nutri-Score, NOVA, Eco-Score, allergens and additives). Filters: `minNutritionGrade`, `maxNovaGroup`, `excludeAllergens`; `maxResults` 1 to 1000 (default 100); `includeHealthScore` default true. A live MCP barcode lookup on 2026-12-25 returned 1 row (Nutella, EAN 3017620422003) with 22 fields in 3.8 s (run `mzbBRXQyQWkp8C5ue`). From $16.00 per 1,000 results on Gold ($20.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 per run on Free). Open Food Facts data is ODbL 1.0, contents DbCL 1.0 and images CC BY-SA; attribution is required. Independent tool, not affiliated with Open Food Facts.
 
+### Dice.com Jobs Scraper: US Tech Jobs with Salary
+
+US Dice.com tech jobs as JSON: title, company, salary range, remote flag, ISO post date.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/dice-jobs-scraper
+```
+
+- [💻 Dice.com Jobs Scraper - Tech Jobs with Salary](https://apify.com/benthepythondev/dice-jobs-scraper)
+
+Reads Dice.com job search results and each job detail page's JSON-LD for a search query and location, saving one row per job with 14 fields: `job_id`, `job_title`, `company_name`, `job_description` (listing summary text), `location`, `remote_flag`, `employment_type`, `salary_min`, `salary_max`, `posted_date` (ISO 8601 from the job page's JSON-LD when present), `posted_date_text`, `job_url`, `source` (`Dice`) and `scraped_at`. Inputs: `searchQuery` (default `devops engineer`), `location` (default `United States`), `postedDate` enum `ONE`, `THREE`, `SEVEN` (default `SEVEN`), `maxPages` 1 to 20 (default 5), `maxResults` 1 to 1000 (default 100) and `remoteOnly` default false; no required fields. A live MCP call on 2026-12-25 returned 3 jobs with 14 fields in 40.6 seconds (run `e6yhyox1VgofmWv3W`). From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 per run on Free). Independent tool, not affiliated with Dice or DHI Group; Dice's Terms and Conditions of Service prohibit robots, spiders, data mining, resale and commercial use of Site content without prior written authorization.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
