@@ -934,6 +934,18 @@ https://mcp.apify.com/?tools=benthepythondev/hacker-news-topstories-scraper
 
 Reads the official public Hacker News API endpoint `https://hacker-news.firebaseio.com/v0/topstories.json` once per run with no login, cookies or API key and saves one flat row per topstory ID in front-page rank order: `value` (the integer item ID), `source` (`HN topstories`) and `scraped_at` (ISO 8601 UTC). The feed held 500 IDs on 2026-12-25, so one run saves at most 500; `maxResults` is 1 to 1000 (default 3). Rows carry IDs only, not titles, URLs or scores; resolve each ID with `https://hacker-news.firebaseio.com/v0/item/<id>.json` or open `https://news.ycombinator.com/item?id=<id>`. A live MCP call on 2026-12-25 returned 3 rows in 2.8 seconds (run `dqaoknAnWmR6LeijY`). From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Y Combinator, Hacker News or Firebase; Hacker News content belongs to Y Combinator and the Hacker News community, and Y Combinator's Terms of Use restrict scraping and commercial use of Site Content without express authorization.
 
+### Open Food Facts Product Intelligence: Nutrition & Health Scores
+
+Open Food Facts nutrition, ingredients, allergens, Nutri-Score, NOVA and health score as JSON.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/open-food-facts-product-intelligence
+```
+
+- [🥫 Open Food Facts Intelligence - Nutrition + AI](https://apify.com/benthepythondev/open-food-facts-product-intelligence)
+
+Reads the public Open Food Facts product API by barcode (`barcodes`) or keyword (`searchQuery`) with no Open Food Facts login or API key. Each row carries 22 fields including `barcode`, `product_name`, `brands`, `categories`, `countries`, `ingredients_text`, `allergens`, `nutrition_grade` (A to E), `nova_group` (1 to 4), `ecoscore_grade`, `additives_count`, eight per-100 g nutrients (`energy_kcal_100g`, `fat_100g`, `saturated_fat_100g`, `carbohydrates_100g`, `sugars_100g`, `proteins_100g`, `salt_100g`, `fiber_100g`), `image_url`, `image_nutrition_url` and `health_score` (0 to 100 from Nutri-Score, NOVA, Eco-Score, allergens and additives). Filters: `minNutritionGrade`, `maxNovaGroup`, `excludeAllergens`; `maxResults` 1 to 1000 (default 100); `includeHealthScore` default true. A live MCP barcode lookup on 2026-12-25 returned 1 row (Nutella, EAN 3017620422003) with 22 fields in 3.8 s (run `mzbBRXQyQWkp8C5ue`). From $16.00 per 1,000 results on Gold ($20.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 per run on Free). Open Food Facts data is ODbL 1.0, contents DbCL 1.0 and images CC BY-SA; attribution is required. Independent tool, not affiliated with Open Food Facts.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
