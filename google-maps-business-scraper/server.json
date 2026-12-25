@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/google-maps-business-scraper",
+  "title": "Google Maps Scraper - Business Leads by City: Phone & Website",
+  "description": "Extract local business leads from Google Maps by city and niche with phone, website, address, rating, review count, lead score, and optional website emails via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-google-maps-business-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/google-maps-business-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/google-maps-business-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

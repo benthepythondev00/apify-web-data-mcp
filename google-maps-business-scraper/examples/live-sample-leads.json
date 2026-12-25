@@ -1,0 +1,278 @@
+[
+  {
+    "name": "Fastline Truck Insurance | Los Angeles",
+    "rating": 5,
+    "review_count": 23,
+    "address": "1439 Highland Ave, Los Angeles, CA 90028",
+    "phone": "(818) 322-3287",
+    "website": "https://fastlineinsurance.com/",
+    "categories": [
+      "Insurance agency",
+      "Auto insurance agency",
+      "Commercial agent",
+      "Insurance broker",
+      "Insurance company",
+      "Trucking company"
+    ],
+    "has_hours": true,
+    "plus_code": "3MW6+WC Los Angeles, CA",
+    "url": "https://www.google.com/maps/place/Fastline+Truck+Insurance+%7C+Los+Angeles/data=!4m7!3m6!1s0x80c2bf20aa6f353f:0x2af701597798c1ba!8m2!3d34.0973103!4d-118.3388952!16s%2Fg%2F11kxlnk_dv!19sChIJPzVvqiC_woARusGYd1kB9yo",
+    "lead_score": 75,
+    "place_id": "ChIJPzVvqiC_woARusGYd1kB9yo",
+    "cid": "3095944752610722234",
+    "feature_id": "0x80c2bf20aa6f353f:0x2af701597798c1ba",
+    "kgmid": "/g/11kxlnk_dv",
+    "category": "Insurance agency",
+    "description": null,
+    "price": null,
+    "latitude": 34.0973103,
+    "longitude": -118.3388952,
+    "neighborhood": "Hollywood",
+    "street": "1439 Highland Ave",
+    "city": "Los Angeles",
+    "state": "California",
+    "postal_code": "90028",
+    "country_code": "US",
+    "phone_international": "+1 818-322-3287",
+    "domain": "fastlineinsurance.com",
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "8 AM–7 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8 AM–7 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8 AM–7 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8 AM–7 PM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8 AM–7 PM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8 AM–7 PM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "11 AM–3 PM"
+      }
+    ],
+    "timezone": "America/Los_Angeles",
+    "permanently_closed": false,
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQvPaonyU8XtptNqXYp7lZ4ztwZdhepdGhRCScfhqEbDvDtedLd718x8ouxB5jiSRxKw78x-kvwJJBBms1WpY5QJANGGC9qM_L9hbqVFrpx-fbYEw8-A-lfmBphP05WTUPt1C4=w1200-h900-k-no",
+    "photo_count": 7,
+    "attributes": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot"
+      ]
+    },
+    "query": "commercial truck insurance agency Los Angeles, CA",
+    "rank": 1,
+    "primary_email": "info@fastlineinsurance.com",
+    "emails": [
+      {
+        "email": "info@fastlineinsurance.com",
+        "confidence": 90,
+        "source": "website",
+        "verified": null
+      }
+    ],
+    "socials": {
+      "facebook": "https://www.facebook.com/Fastline-Insurance-106631660704376/",
+      "instagram": "https://www.instagram.com/fastline_insurance_/"
+    },
+    "has_contact_form": true,
+    "website_pages_read": 3,
+    "scraped_at": "2026-12-25T00:17:04.863707+00:00"
+  },
+  {
+    "name": "L.A. West Insurance Services, Inc.",
+    "rating": 4.9,
+    "review_count": 889,
+    "address": "5177 Sunset Blvd, Los Angeles, CA 90027",
+    "phone": "(877) 527-2378",
+    "website": "https://lawestinsurance.com/",
+    "categories": [
+      "Insurance agency",
+      "Auto insurance agency",
+      "Insurance broker"
+    ],
+    "has_hours": true,
+    "plus_code": "3MXW+9V Los Angeles, CA",
+    "url": "https://www.google.com/maps/place/L.A.+West+Insurance+Services%2C+Inc./data=!4m7!3m6!1s0x80c2bf5437aa3ad5:0x224f621385edbe2b!8m2!3d34.0984974!4d-118.3028557!16s%2Fg%2F1tdlb_3s!19sChIJ1TqqN1S_woARK77thRNiTyI",
+    "lead_score": 90,
+    "place_id": "ChIJ1TqqN1S_woARK77thRNiTyI",
+    "cid": "2472302556440542763",
+    "feature_id": "0x80c2bf5437aa3ad5:0x224f621385edbe2b",
+    "kgmid": "/g/1tdlb_3s",
+    "category": "Insurance agency",
+    "description": null,
+    "price": null,
+    "latitude": 34.0984974,
+    "longitude": -118.3028557,
+    "neighborhood": "Little Armenia",
+    "street": "5177 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postal_code": "90027",
+    "country_code": "US",
+    "phone_international": "+1 877-527-2378",
+    "domain": "lawestinsurance.com",
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "9 AM–5 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "9 AM–5 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "9 AM–5 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "9 AM–5 PM"
+      },
+      {
+        "day": "Friday",
+        "hours": "9 AM–5 PM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "timezone": "America/Los_Angeles",
+    "permanently_closed": false,
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1mUV16_28p_9tV26eR9s3dFzBfy1IKhZlI8MxgPOGuNidoBJ41EBr-GEgiGWJVJztv67p936xJEyQzZCPcSAGrZ9LYha8cJX4U_1h5ZJWxGGOp9shvbPsNFFEk8rnMz6m81dC=w1200-h900-k-no",
+    "photo_count": 17,
+    "attributes": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot"
+      ]
+    },
+    "query": "commercial truck insurance agency Los Angeles, CA",
+    "rank": 4,
+    "primary_email": "info@lawestinsurance.com",
+    "emails": [
+      {
+        "email": "info@lawestinsurance.com",
+        "confidence": 90,
+        "source": "website",
+        "verified": null
+      },
+      {
+        "email": "claims@lawestinsurance.com",
+        "confidence": 90,
+        "source": "website",
+        "verified": null
+      }
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/la-west-insurance-services/",
+      "facebook": "https://www.facebook.com/LAWestInsuranceServicesInc",
+      "instagram": "https://www.instagram.com/lawestins/"
+    },
+    "has_contact_form": true,
+    "website_pages_read": 4,
+    "scraped_at": "2026-12-25T00:17:04.863707+00:00"
+  },
+  {
+    "name": "Commercial Insurance Company",
+    "rating": 4.8,
+    "review_count": 6,
+    "address": "11151 Avalon Blvd, Los Angeles, CA 90061",
+    "phone": "(877) 970-4646",
+    "website": "http://www.cheapbusinessinsurance.biz/",
+    "categories": [
+      "Insurance broker",
+      "Insurance agency",
+      "Insurance company"
+    ],
+    "has_hours": true,
+    "plus_code": "WPMM+GR Los Angeles, CA",
+    "url": "https://www.google.com/maps/place/Commercial+Insurance+Company/data=!4m7!3m6!1s0x80c2ca25e53c3fef:0x57c49f984468db05!8m2!3d33.9337741!4d-118.26542909999999!16s%2Fg%2F11xlqtrx9!19sChIJ7z885SXKwoARBdtoRJifxFc",
+    "lead_score": 64,
+    "place_id": "ChIJ7z885SXKwoARBdtoRJifxFc",
+    "cid": "6324355253066586885",
+    "feature_id": "0x80c2ca25e53c3fef:0x57c49f984468db05",
+    "kgmid": "/g/11xlqtrx9",
+    "category": "Insurance broker",
+    "description": null,
+    "price": null,
+    "latitude": 33.9337741,
+    "longitude": -118.26542909999999,
+    "neighborhood": "South Los Angeles",
+    "street": "11151 Avalon Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postal_code": "90061",
+    "country_code": "US",
+    "phone_international": "+1 877-970-4646",
+    "domain": "cheapbusinessinsurance.biz",
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "8 AM–7:30 PM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8 AM–7:30 PM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8 AM–6 PM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8 AM–6 PM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8 AM–6 PM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8 AM–5:30 PM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "8 AM–5:30 PM"
+      }
+    ],
+    "timezone": "America/Los_Angeles",
+    "permanently_closed": false,
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1UusIxQ4lnh6EJPmwl_Y1jYvrnz0XTlcHzCPF6LZZn7WkdGYclRc1zhf4rmcd2FxSfqUaVvukGuooW3_k1EsfFCFmyU7cLPfUaIAmJNNwiHRbvOje73nrzlA-COEUKXSQGeDtPQ=w1200-h900-k-no",
+    "photo_count": 4,
+    "attributes": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot"
+      ]
+    },
+    "query": "commercial truck insurance agency Los Angeles, CA",
+    "rank": 6,
+    "primary_email": null,
+    "emails": [],
+    "socials": {},
+    "has_contact_form": true,
+    "website_pages_read": 3,
+    "scraped_at": "2026-12-25T00:17:04.863707+00:00"
+  }
+]

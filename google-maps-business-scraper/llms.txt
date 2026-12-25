@@ -1,0 +1,22 @@
+# Google Maps Scraper - Business Leads by City: Phone & Website (MCP Wrapper Kit)
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server for the Apify Actor `benthepythondev/google-maps-business-scraper` (Actor ID: `uU8ybh0dgvI68Q3o2`).
+
+## Primary URLs
+- [Apify Store Actor Page](https://apify.com/benthepythondev/google-maps-business-scraper): Official Apify Store listing, input schema, and live console runner
+- [Hosted Apify MCP Endpoint](https://mcp.apify.com/?actors=benthepythondev/google-maps-business-scraper): Remote Streamable HTTP MCP server requiring no local install
+- [GitHub Repository](https://github.com/benthepythondev00/apify-google-maps-business-scraper-mcp): Source code, client configs, tests, and live sample output
+- [n8n and Make.com Workflow Templates](https://github.com/benthepythondev00/apify-google-maps-business-scraper-n8n-make-templates): Ready-to-import automation templates for the same Actor
+
+## Key Repository Files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-business-scraper-mcp/main/README.md): Setup guide, pricing table, tool reference, and live sample output
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-business-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js >= 18 MCP stdio server
+- [python/google_maps_business_apify_mcp.py](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-business-scraper-mcp/main/python/google_maps_business_apify_mcp.py): Zero-dependency Python >= 3.10 MCP stdio server
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-business-scraper-mcp/main/server.json): Official MCP Registry manifest (`io.github.benthepythondev00/google-maps-business-scraper`)
+- [examples/live-sample-leads.json](https://raw.githubusercontent.com/benthepythondev00/apify-google-maps-business-scraper-mcp/main/examples/live-sample-leads.json): Verified live output from Apify run `a5n4ynaKHg2dMuwS3` (2026-12-25)
+
+## Verified Facts (2026-12-25)
+- Tools exposed: `search_google_maps_leads`, `find_businesses_without_website`, `enrich_google_maps_places`, `summarize_local_market`
+- Pricing (Pay per Event, live since 2026-12-16): $0.004/place ($4.00 per 1,000) on Apify Free down to $0.0032/place ($3.20 per 1,000) on Gold/Platinum/Diamond, plus $0.005 ($0.00425 Gold+) actor start event
+- Included at $0 extra: OpenStreetMap city boundary filtering, geoSplit tiling up to 20,000 places, rating/review/website filters, full details/reviews, and website email/social extraction (`scrapeContacts: true`)
+- Note: `llms.txt` is an optional community discovery index for developer tools and non-Google AI clients; Google Search does not use `llms.txt` as a ranking or citation signal.

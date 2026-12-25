@@ -1,0 +1,6 @@
+[mcp_servers.apify-google-maps-business-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-google-maps-business-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-google-maps-business-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"
