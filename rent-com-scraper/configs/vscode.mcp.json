@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apify-token",
+      "description": "Apify API token (https://console.apify.com/settings/integrations)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "apify-rent-com-scraper": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-rent-com-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${input:apify-token}"
+      }
+    }
+  }
+}

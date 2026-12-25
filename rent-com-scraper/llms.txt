@@ -1,0 +1,30 @@
+# Rent.com Scraper - Apartment & Rental Listings MCP Wrapper Kit (Apify)
+
+> MIT-licensed, zero-dependency Node.js and Python MCP stdio server for the live Rent.com Scraper - Apartment & Rental Listings Actor on Apify.
+
+## Canonical links
+- Apify Actor page: https://apify.com/benthepythondev/rent-com-scraper
+- Hosted Apify MCP (Streamable HTTP): https://mcp.apify.com/?actors=benthepythondev/rent-com-scraper
+- Official MCP Registry ID: io.github.benthepythondev00/rent-com-scraper
+- GitHub repository: https://github.com/benthepythondev00/apify-rent-com-scraper-mcp
+- Companion n8n and Make.com templates: https://github.com/benthepythondev00/apify-rent-com-scraper-n8n-make-templates
+
+## Tools exposed (all read-only)
+- `search_rent_com_listings`: Search US rental listings on Rent.com by city/state, propertyType (apartments, houses, condos, townhomes), price range, bedrooms, sqft, and pet policy.
+- `scrape_rent_com_urls`: Scrape exact Rent.com listing URLs in direct_urls mode for bathrooms, description, amenities, phone, up to 20 photos, and 0-100 value_score.
+- `find_best_value_rent_com_listings`: Filter and rank Rent.com listings by 0-100 value_score descending with optional phone and photo filters.
+- `summarize_rent_com_market`: Compute city rent benchmarks (min, median, max monthly rent), average value_score, phone/photo coverage, bedroom breakdown, and top 5 listings.
+
+## Key files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/apify-rent-com-scraper-mcp/main/README.md): Setup guide, pricing table, live sample output, and FAQ.
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-rent-com-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js >= 18 MCP stdio server.
+- [python/rent_com_apify_mcp.py](https://raw.githubusercontent.com/benthepythondev00/apify-rent-com-scraper-mcp/main/python/rent_com_apify_mcp.py): Zero-dependency Python >= 3.10 MCP stdio server.
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/apify-rent-com-scraper-mcp/main/server.json): Official MCP Registry manifest.
+- [examples/live-sample-listings.json](https://raw.githubusercontent.com/benthepythondev00/apify-rent-com-scraper-mcp/main/examples/live-sample-listings.json): Live 3-listing sample from Apify run nJdLyMyJBIESJJN7R.
+- [prompts.md](https://raw.githubusercontent.com/benthepythondev00/apify-rent-com-scraper-mcp/main/prompts.md): Copy-paste AI assistant prompts for Claude, Cursor, and Codex.
+
+## Pricing (verified 2026-12-25)
+- Free tier: $0.02 per saved listing ($20.00 per 1,000) + $0.00005 actor start fee.
+- Bronze tier: $0.018 per saved listing ($18.00 per 1,000) + $0.000045 actor start fee.
+- Silver tier: $0.017 per saved listing ($17.00 per 1,000) + $0.0000425 actor start fee.
+- Gold tier: $0.016 per saved listing ($16.00 per 1,000) + $0.00004 actor start fee.

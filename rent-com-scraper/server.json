@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/rent-com-scraper",
+  "title": "Rent.com Scraper - Apartment & Rental Listings",
+  "description": "Scrape US rental listings from Rent.com (apartments, houses, condos, townhomes) with price, bedroom, sqft, and pet policy filters, direct listing URLs, photos, contact phone numbers, and 0-100 value scoring.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-rent-com-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/rent-com-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/rent-com-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

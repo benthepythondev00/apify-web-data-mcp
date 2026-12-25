@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-rent-com-scraper": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-rent-com-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

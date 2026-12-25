@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://www.rent.com/apartment/480-potrero-ave-san-francisco-ca-lc5908010",
+    "source": "rent.com",
+    "scraped_at": "2026-12-11T23:17:21.993508",
+    "price": 3620,
+    "price_text": "$3,620",
+    "bedrooms": null,
+    "address": "480 Potrero Ave, San Francisco, CA 94110",
+    "property_name": "Elevator access  •  Laundry facilities  •  Pet park",
+    "availability": "",
+    "phone": "(510) 877-3236",
+    "photos": [
+      "https://i.rent.com/t_3x2_fixed_webp_lg/37cbc760222bbe458d3e1e279ca0e691"
+    ],
+    "value_score": 56
+  },
+  {
+    "url": "https://www.rent.com/apartment/555-ofarrell-street-san-francisco-ca-lc6830231",
+    "source": "rent.com",
+    "scraped_at": "2026-12-11T23:17:22.074465",
+    "price": 1895,
+    "price_text": "$1,895",
+    "bedrooms": 0,
+    "address": "555 Ofarrell St, San Francisco, CA 94102",
+    "property_name": "Elevator  •  Laundry  •  Smoke Free",
+    "availability": "",
+    "phone": "(628) 276-1238",
+    "photos": [
+      "https://i.rent.com/t_3x2_fixed_webp_lg/ea3f38118bd95a435ad5a6062dc4744c"
+    ],
+    "value_score": 68
+  },
+  {
+    "url": "https://www.rent.com/apartment/665-pine-apartments-san-francisco-ca-lc7005292",
+    "source": "rent.com",
+    "scraped_at": "2026-12-11T23:17:22.109350",
+    "price": 2895,
+    "price_text": "$2,895",
+    "bedrooms": null,
+    "address": "665 Pine St, San Francisco, CA 94108",
+    "property_name": "Pet Friendly  •  Laundry  •  Rooftop bar",
+    "availability": "",
+    "phone": "(628) 997-1873",
+    "photos": [
+      "https://i.rent.com/t_3x2_fixed_webp_lg/827f35c959cc5d23bcef08cf8603c1e8"
+    ],
+    "value_score": 56
+  }
+]
