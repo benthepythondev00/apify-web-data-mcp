@@ -1,0 +1,6 @@
+[mcp_servers.kleinanzeigen-immobilien-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/kleinanzeigen-immobilien-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.kleinanzeigen-immobilien-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

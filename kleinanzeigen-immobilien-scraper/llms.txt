@@ -1,0 +1,30 @@
+# Kleinanzeigen Immobilien Scraper MCP Server (MIT)
+
+> Zero-dependency Node.js and Python Model Context Protocol (MCP) stdio wrapper and Hosted Apify MCP setup kit for Kleinanzeigen Immobilien Scraper - German Real Estate on Apify (`benthepythondev/kleinanzeigen-immobilien-scraper`, Actor ID `CLqZYBSXxsj0qpdw4`).
+
+## Primary endpoints
+
+- Apify Actor Store page: https://apify.com/benthepythondev/kleinanzeigen-immobilien-scraper
+- Hosted Apify MCP (Streamable HTTP): https://mcp.apify.com/?actors=benthepythondev/kleinanzeigen-immobilien-scraper
+- Apify Sync Dataset API: https://api.apify.com/v2/acts/benthepythondev~kleinanzeigen-immobilien-scraper/run-sync-get-dataset-items
+- GitHub MIT MCP Repository: https://github.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp
+- Companion n8n & Make.com Templates: https://github.com/benthepythondev00/kleinanzeigen-immobilien-scraper-n8n-make-templates
+- Official MCP Registry ID: io.github.benthepythondev00/kleinanzeigen-immobilien-scraper
+
+## Key files
+
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/README.md): Quickstart, 4 MCP tools, live sample output, and verified Apify Pay per Event pricing
+- [src/server.mjs](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/src/server.mjs): Zero-dependency Node.js >= 18 MCP stdio server
+- [python/kleinanzeigen_immobilien_mcp.py](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/python/kleinanzeigen_immobilien_mcp.py): Zero-dependency Python >= 3.10 MCP stdio server
+- [server.json](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/server.json): Official MCP Registry manifest
+- [glama.json](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/glama.json): Glama directory maintainer manifest
+- [schema.jsonld](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/schema.jsonld): Schema.org SoftwareSourceCode and SoftwareApplication JSON-LD
+- [prompts.md](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/prompts.md): Copy-paste agent prompts for German real estate search, private-landlord filtering, and rent-per-sqm analysis
+- [examples/live-sample-properties.json](https://raw.githubusercontent.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp/main/examples/live-sample-properties.json): Unmodified live output rows from Apify run 1aaHofnsBtjQmrd1q (2026-12-23)
+
+## Key facts (verified 2026-12-25)
+
+- Extracts structured German real estate fields from kleinanzeigen.de without login: ad_id, title, offer_type, rooms, living_space_sqm, cold_rent_eur, warm_rent_eur, deposit_eur, extra_costs_eur, purchase_price_eur, property_type, floor, year_built, available_from, heating, energy_class, plz, city, seller_name, badges (including Von Privat), all_images, and url.
+- Uses German residential proxies by default (apifyProxyGroups: ["RESIDENTIAL"], apifyProxyCountry: "DE").
+- Pricing (Pay per Event): $0.01 per property ($10.00 per 1,000) on Apify Free down to $0.007 per property ($7.00 per 1,000) on Diamond, plus $0.00005 per GB actor start on Free.
+- Note: llms.txt is a community discovery map; it does not affect Google Search rankings.

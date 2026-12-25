@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/kleinanzeigen-immobilien-scraper",
+  "title": "Kleinanzeigen Immobilien Scraper - German Real Estate",
+  "description": "Scrape German rental and for-sale property listings from kleinanzeigen.de without login: rooms (Zimmer), living space (m2), Kaltmiete, Warmmiete, deposit, purchase price, property type, PLZ, city, private-landlord badge, and URL.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/kleinanzeigen-immobilien-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/kleinanzeigen-immobilien-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/kleinanzeigen-immobilien-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
