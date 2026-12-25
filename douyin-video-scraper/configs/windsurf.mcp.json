@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-douyin-video-scraper": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-douyin-video-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

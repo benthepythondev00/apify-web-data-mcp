@@ -1,0 +1,412 @@
+[
+  {
+    "status": "ok",
+    "statusReason": null,
+    "inputUrl": "7721926200691641626",
+    "id": "7721926200691641626",
+    "url": "https://www.douyin.com/video/7721926200691641626",
+    "shareUrl": "https://www.iesdouyin.com/share/video/7721926200691641626/",
+    "type": "video",
+    "text": "耐克终止杜兰特终身合同 因投资竞争联赛 耐克约谈詹姆斯要求撤资#耐克 #杜兰特 #主播说新闻",
+    "createTime": 1797901054,
+    "createDate": "2026-12-22T00:57:34+00:00",
+    "durationSeconds": 36.851,
+    "videoUrl": "https://aweme.snssdk.com/aweme/v1/play/?video_id=v0200fg10000dcksllnog65tf6sgea6g&ratio=1080p&line=0",
+    "videoQuality": "1080p",
+    "videoUrlWatermark": "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0200fg10000dcksllnog65tf6sgea6g&ratio=720p&line=0",
+    "audioUrl": "https://sf3-cdn-tos.douyinstatic.com/obj/ies-music/7721926257352493865.mp3",
+    "coverUrl": "https://p11-sign.douyinpic.com/tos-cn-i-dy/256aee08c9b24ce3a53c1e70e600283e~c5_300x400.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=a%2Bv7xup6n77prfA1VWxTYoaAVYk%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+    "statistics": {
+      "diggCount": 755,
+      "commentCount": 131,
+      "shareCount": 462,
+      "collectCount": 88,
+      "downloadCount": 5
+    },
+    "authorMeta": {
+      "id": "2770419726952008",
+      "secUid": "MS4wLjABAAAAk3h0HcucOd0EELXF6cnyRc8FZBhOXwzQBJ1gV2pSLnbpMCSsLfitq3g7UfmAtvn9",
+      "name": "起点新闻",
+      "username": "3720085129",
+      "customUsername": "qidianxinwen_",
+      "verified": true,
+      "verificationReason": "陕西广电融媒体集团起点新闻官方抖音账号",
+      "signature": "陕西广电融媒体集团起点中心官方抖音账号\n投稿邮箱：qdxw336@163.com（时间+地点+人物+事件+联系电话）",
+      "avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oQGAiAAiEEA7CeAgkPAW0zI8qLmBBfCCCYl033.jpeg?from=327834062",
+      "awemeCount": 42848,
+      "totalLikesReceived": 182347066,
+      "followingCount": 80,
+      "mplatformFollowersCount": 6711000,
+      "region": "CN",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAAk3h0HcucOd0EELXF6cnyRc8FZBhOXwzQBJ1gV2pSLnbpMCSsLfitq3g7UfmAtvn9"
+    },
+    "musicMeta": {
+      "id": "7721926206350068522",
+      "title": "@起点新闻创作的原声",
+      "author": "起点新闻",
+      "album": null,
+      "isOriginal": true,
+      "duration": 36,
+      "playUrl": "https://sf3-cdn-tos.douyinstatic.com/obj/ies-music/7721926257352493865.mp3"
+    },
+    "videoMeta": {
+      "width": 1080,
+      "height": 1920,
+      "ratio": "540p",
+      "format": "mp4",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-dy/256aee08c9b24ce3a53c1e70e600283e~c5_300x400.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=a%2Bv7xup6n77prfA1VWxTYoaAVYk%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "originCover": "https://p3-sign.douyinpic.com/tos-cn-p-0015/okIwprHAsBcaKg9b6kIAUFEAryD7KKBDefNWwC~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=V8INSFJl6BEnPlH6NQu8Af%2BMmFo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "dynamicCover": "https://p11-sign.douyinpic.com/obj/tos-cn-i-dy/256aee08c9b24ce3a53c1e70e600283e?lk3s=138a59ce&x-expires=1799114400&x-signature=XJZonjzAx733uHInWxOrdmjMEZk%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "qualities": [
+        {
+          "label": "720_1_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1280,
+          "bitrate": 292652,
+          "fps": 30,
+          "bytes": 1348066,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0200fg10000dcksllnog65tf6sgea6g&line=0&file_id=87439b8094f2421ab22878b7bb57b840&sign=b11e77a69b623fce039848e50f5c9e9c&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "540_1_1",
+          "codec": "h265",
+          "width": 576,
+          "height": 1024,
+          "bitrate": 254507,
+          "fps": 30,
+          "bytes": 1172356,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0200fg10000dcksllnog65tf6sgea6g&line=0&file_id=1766f7de32ef498480e2095b5db16191&sign=3e956d538541d42030c983d6a5fbfe13&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "540_2_1",
+          "codec": "h265",
+          "width": 576,
+          "height": 1024,
+          "bitrate": 155408,
+          "fps": 30,
+          "bytes": 715869,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0200fg10000dcksllnog65tf6sgea6g&line=0&file_id=4e05bed5f63a44578ffcb03ce264d629&sign=8151949a94ea89bb1d15b00912fcb17e&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        }
+      ]
+    },
+    "hashtags": [
+      {
+        "id": "1605874334206990",
+        "name": "耐克"
+      },
+      {
+        "id": "1600118731249671",
+        "name": "杜兰特"
+      },
+      {
+        "id": "1642028357646350",
+        "name": "主播说新闻"
+      }
+    ],
+    "mentions": [],
+    "videoTags": [
+      {
+        "name": "时政社会",
+        "level": 1
+      },
+      {
+        "name": "社会新闻",
+        "level": 2
+      },
+      {
+        "name": "民生",
+        "level": 3
+      }
+    ],
+    "images": [],
+    "series": null,
+    "cityCode": "610400",
+    "isAd": false,
+    "canDownload": true,
+    "topComments": null,
+    "scrapedAt": "2026-12-22T02:55:45.388604+00:00"
+  },
+  {
+    "status": "ok",
+    "statusReason": null,
+    "inputUrl": "7721933563012173083",
+    "id": "7721933563012173083",
+    "url": "https://www.douyin.com/video/7721933563012173083",
+    "shareUrl": "https://www.iesdouyin.com/share/video/7721933563012173083/",
+    "type": "video",
+    "text": "北京时间12月22日，耐克公司已与休斯敦火箭队球星凯文·杜兰特终止合作，且即刻生效。耐克放弃凯文·杜兰特的原因是，杜兰特投资并参与了未来联盟（Futures League）的合作，违反了合同。未来联盟是一个青少年篮球联赛，与耐克的青少年项目（包括 EYBL）直接竞争。 \n耐克官方发布声明：“耐克已正式终止与凯文·杜兰特的合作关系，即刻起，他将不再是耐克旗下的签约运动员，对于双方携手取得的各项成就，我们深表感激，同时也祝愿凯文未来一切顺利！” \n杜兰特和耐克的合作始于2007年，他以榜眼秀身份进入联盟时就签下耐克代言合同，漫长的合作周期里推出多代KD签名球鞋，这条产品线也在球鞋市场拥有稳定受众。 \n2023年双方官宣达成终身合同，杜兰特由此成为继乔丹、詹姆斯之后，耐克第三位拿到该级别合约的NBA球员，当时被视作品牌长期核心资产，计划覆盖他退役之后的产品复刻、商业开发等项目。（来源：钱江视频）",
+    "createTime": 1797902765,
+    "createDate": "2026-12-22T01:26:05+00:00",
+    "durationSeconds": 4.552,
+    "videoUrl": "https://aweme.snssdk.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&ratio=1080p&line=0",
+    "videoQuality": "1080p",
+    "videoUrlWatermark": "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&ratio=720p&line=0",
+    "audioUrl": "https://sf3-cdn-tos.douyinstatic.com/obj/ies-music/7721933591739124489.mp3",
+    "coverUrl": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/89259f5216d1428bb9bf8e615c2347cb~c5_300x400.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=NOpdlIbbk9lFa8QPreMAxAHrdLQ%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+    "statistics": {
+      "diggCount": 171,
+      "commentCount": 13,
+      "shareCount": 109,
+      "collectCount": 25,
+      "downloadCount": 1
+    },
+    "authorMeta": {
+      "id": "97291909734",
+      "secUid": "MS4wLjABAAAAA7s_PXnCPdc5_t4p7NkHeomoz7TuXOIKkKt0XkYj6XA",
+      "name": "陕视新闻",
+      "username": "854419241",
+      "customUsername": "shanshixinwen",
+      "verified": true,
+      "verificationReason": "陕西广电融媒体集团（陕西广播电视台）新闻中心官方账号",
+      "signature": "陕西广电融媒体集团（陕西广播电视台）新闻中心官方信息平台",
+      "avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/douyin-user-private-image_6c0d8e4eac7f563af5114afd3a594cb8_97291909734.jpeg?from=327834062",
+      "awemeCount": 57552,
+      "totalLikesReceived": 493233116,
+      "followingCount": 900,
+      "mplatformFollowersCount": 11876000,
+      "region": "CN",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAAA7s_PXnCPdc5_t4p7NkHeomoz7TuXOIKkKt0XkYj6XA"
+    },
+    "musicMeta": {
+      "id": "7721933530820873010",
+      "title": "@陕视新闻创作的原声",
+      "author": "陕视新闻",
+      "album": null,
+      "isOriginal": true,
+      "duration": 4,
+      "playUrl": "https://sf3-cdn-tos.douyinstatic.com/obj/ies-music/7721933591739124489.mp3"
+    },
+    "videoMeta": {
+      "width": 1080,
+      "height": 1918,
+      "ratio": "540p",
+      "format": "mp4",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/89259f5216d1428bb9bf8e615c2347cb~c5_300x400.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=NOpdlIbbk9lFa8QPreMAxAHrdLQ%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "originCover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0pnqIiaOQnn4RBAiTyyR0ahPAAAFI5v9IPVk~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=Pvx8WiV033uJ%2FhdEKV4qbPOlm6M%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "dynamicCover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/tos-cn-i-dy/89259f5216d1428bb9bf8e615c2347cb?lk3s=138a59ce&x-expires=1799114400&x-signature=hpVDxmEj3pB4ilA2NcnLLUyczds%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "qualities": [
+        {
+          "label": "720_1_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1278,
+          "bitrate": 580318,
+          "fps": 30,
+          "bytes": 330201,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&line=0&file_id=358649b48917486d9f5351849135b355&sign=a5176a04fbe93773cfc9c0481e20a2f6&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "720_2_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1278,
+          "bitrate": 490284,
+          "fps": 30,
+          "bytes": 278972,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&line=0&file_id=b7fd9f52de03480dbdf09edc3e6c2caf&sign=10254527853f7021e8c567fb56f6057a&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "540_1_1",
+          "codec": "h265",
+          "width": 576,
+          "height": 1022,
+          "bitrate": 432105,
+          "fps": 30,
+          "bytes": 245868,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&line=0&file_id=f0db48de33d44542810bb290a6aa8b39&sign=6aa012ca87026d940ba86287f0afdefb&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "720_3_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1278,
+          "bitrate": 402699,
+          "fps": 30,
+          "bytes": 229136,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&line=0&file_id=a2dbb3f39fa14e72935c505f9b1f0943&sign=abf76ea3fc55914dfaf80aa4244e3c7e&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "720_4_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1278,
+          "bitrate": 328179,
+          "fps": 30,
+          "bytes": 186734,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&line=0&file_id=8e9e3819b09842c28f6d1557433f581b&sign=602cefc78132310c170dee776d8a198d&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "540_2_1",
+          "codec": "h265",
+          "width": 576,
+          "height": 1022,
+          "bitrate": 285898,
+          "fps": 30,
+          "bytes": 162676,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v0d00fg10000dckt31nog65oi3v5a5jg&line=0&file_id=21ddcab557a44affb568f74feb800ae2&sign=a6e3580a37bd92fc4bd7d6631b667e1b&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        }
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "videoTags": [
+      {
+        "name": "明星八卦",
+        "level": 1
+      },
+      {
+        "name": "明星随拍资讯",
+        "level": 2
+      }
+    ],
+    "images": [],
+    "series": null,
+    "cityCode": "610100",
+    "isAd": false,
+    "canDownload": true,
+    "topComments": null,
+    "scrapedAt": "2026-12-22T02:55:45.388604+00:00"
+  },
+  {
+    "status": "ok",
+    "statusReason": null,
+    "inputUrl": "7721933696190434021",
+    "id": "7721933696190434021",
+    "url": "https://www.douyin.com/video/7721933696190434021",
+    "shareUrl": "https://www.iesdouyin.com/share/video/7721933696190434021/",
+    "type": "video",
+    "text": "据钱江视频，北京时间12月22日，耐克公司已与休斯敦火箭队球星凯文·杜兰特终止合作，且即刻生效。耐克放弃凯文·杜兰特的原因是，杜兰特投资并参与了未来联盟（Futures Leagu……版本过低，升级后可展示全部信息",
+    "createTime": 1797902795,
+    "createDate": "2026-12-22T01:26:35+00:00",
+    "durationSeconds": 7.477,
+    "videoUrl": "https://aweme.snssdk.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&ratio=1080p&line=0",
+    "videoQuality": "1080p",
+    "videoUrlWatermark": "https://aweme.snssdk.com/aweme/v1/playwm/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&ratio=720p&line=0",
+    "audioUrl": "https://lf26-music-east.douyinstatic.com/obj/ies-music-hj/7721933685037075259.mp3",
+    "coverUrl": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQEh9AD0KAdfHAEBpxIeejIEAPpFEArGEIwAcM~c5_300x400.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=1rljHe9Rmq5oGJ5LO2AE3F4%2FVvg%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+    "statistics": {
+      "diggCount": 80,
+      "commentCount": 11,
+      "shareCount": 175,
+      "collectCount": 6,
+      "downloadCount": 0
+    },
+    "authorMeta": {
+      "id": "79901759380",
+      "secUid": "MS4wLjABAAAABDxQFX8d__WAqu4qoLw7AmYIKArRe_8NeHnpwLJl1A4",
+      "name": "纵览新闻",
+      "username": "2933596022",
+      "customUsername": "hebnews24h",
+      "verified": true,
+      "verificationReason": "河北日报纵览新闻客户端官方账号",
+      "signature": "纵览新闻客户端官方账号",
+      "avatar": "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/douyin-user-private-image_26b3f42629c6311df2a5655f4de48be5_79901759380.jpeg?from=327834062",
+      "awemeCount": 65146,
+      "totalLikesReceived": 1712323593,
+      "followingCount": 700,
+      "mplatformFollowersCount": 25746000,
+      "region": "CN",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAABDxQFX8d__WAqu4qoLw7AmYIKArRe_8NeHnpwLJl1A4"
+    },
+    "musicMeta": {
+      "id": "7721933651849055017",
+      "title": "@纵览新闻创作的原声",
+      "author": "纵览新闻",
+      "album": null,
+      "isOriginal": true,
+      "duration": 7,
+      "playUrl": "https://lf26-music-east.douyinstatic.com/obj/ies-music-hj/7721933685037075259.mp3"
+    },
+    "videoMeta": {
+      "width": 2160,
+      "height": 3840,
+      "ratio": "540p",
+      "format": "mp4",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQEh9AD0KAdfHAEBpxIeejIEAPpFEArGEIwAcM~c5_300x400.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=1rljHe9Rmq5oGJ5LO2AE3F4%2FVvg%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "originCover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oo1GLCec6BKejMOpQCFcIeOR80U8WQACQJE7gr~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1799114400&x-signature=ThxIr1lu8E9qEPl77Db%2Bbg0iLzU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "dynamicCover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/tos-cn-i-0813c000-ce/oQEh9AD0KAdfHAEBpxIeejIEAPpFEArGEIwAcM?lk3s=138a59ce&x-expires=1799114400&x-signature=n3RC6mHU3yN%2FSvBmXxQBjhwrdHA%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=aweme_video&l=20261222105542230A9FC6001E7D2AB764",
+      "qualities": [
+        {
+          "label": "720_1_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1280,
+          "bitrate": 579437,
+          "fps": 30,
+          "bytes": 541557,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&line=0&file_id=c2559f73aef6459e91382b38ef6f5e33&sign=d6716c51a6e1bc241c493d59642461d1&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "540_1_1",
+          "codec": "h265",
+          "width": 576,
+          "height": 1024,
+          "bitrate": 481456,
+          "fps": 30,
+          "bytes": 449981,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&line=0&file_id=6af62b2762154a0fbe4fa81d18263d51&sign=8ee7526a06d74790d0cb965dcac623f8&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "720_2_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1280,
+          "bitrate": 473628,
+          "fps": 30,
+          "bytes": 442665,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&line=0&file_id=eca9d395592d41f98e21737ef076b7ec&sign=fb318c73f11601cf4670719b8ad1f5cd&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "720_3_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1280,
+          "bitrate": 394596,
+          "fps": 30,
+          "bytes": 368800,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&line=0&file_id=447b29eec2234aea8a40c18e1f43983f&sign=a57364f29c8ccc669c45ed2c538a9be9&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "720_4_1",
+          "codec": "h265",
+          "width": 720,
+          "height": 1280,
+          "bitrate": 316113,
+          "fps": 30,
+          "bytes": 295448,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&line=0&file_id=5848b37ef47e41fead0a86eabdbe0508&sign=8d91eb18c58b52dc8352548f66872ec8&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        },
+        {
+          "label": "540_2_1",
+          "codec": "h265",
+          "width": 576,
+          "height": 1024,
+          "bitrate": 295850,
+          "fps": 30,
+          "bytes": 276509,
+          "url": "https://api-play.amemv.com/aweme/v1/play/?video_id=v1e00fgi0000dckt3i7og65ijg5s4hjg&line=0&file_id=5caca4a6b3df4e78bc6863ef375a5023&sign=19b27db302d5ba3821cdc85a57ddb917&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+        }
+      ]
+    },
+    "hashtags": [],
+    "mentions": [],
+    "videoTags": [
+      {
+        "name": "明星八卦",
+        "level": 1
+      },
+      {
+        "name": "明星随拍资讯",
+        "level": 2
+      }
+    ],
+    "images": [],
+    "series": null,
+    "cityCode": "130100",
+    "isAd": false,
+    "canDownload": true,
+    "topComments": null,
+    "scrapedAt": "2026-12-22T02:55:45.388604+00:00"
+  }
+]

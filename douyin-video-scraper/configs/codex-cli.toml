@@ -1,0 +1,6 @@
+[mcp_servers.apify-douyin-video-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-douyin-video-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-douyin-video-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

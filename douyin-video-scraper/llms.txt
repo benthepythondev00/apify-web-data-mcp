@@ -1,0 +1,27 @@
+# Douyin Video Scraper & Downloader MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Douyin Video Scraper & Downloader 抖音 - No Watermark, No Login on Apify. Reads public Douyin videos and photo posts by browser URL, v.douyin.com short share link, full app share message, or numeric aweme ID without login, cookies, or a browser, returning non-expiring no-watermark MP4 links up to 1080p, MP3 audio, captions, hashtags, engagement counts, creator profiles, music metadata, and optional top comments.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp/blob/main/python/douyin_video_scraper_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp/blob/main/examples/live-sample-videos.json): Verified live Apify dataset output from run 8WaqIRXdUt01CdcII (dataset 5RuDuvutISt5NfFct, 3 live 1080p Douyin videos).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/douyin-video-scraper): Actor documentation, input schema, Standby HTTP API, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-douyin-video-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `download_douyin_videos`: Download 1 to 20 public Douyin video URLs, v.douyin.com share links, copied share messages, photo /note/ posts, or bare numeric IDs with non-expiring no-watermark MP4 links up to 1080p, MP3 audio, caption, hashtags, counts, creator profile, and all renditions.
+- `extract_douyin_audio`: Extract standalone MP3 audioUrl links and musicMeta (title, author, isOriginal, duration) alongside captions and hashtags for transcription or trend pipelines.
+- `fetch_douyin_comments_and_creator`: Enrich 1 to 20 Douyin posts with 10 to 20 top share-page comments (topComments) and cross-platform creator follower counts (mplatformFollowersCount, followingCount) at $0 extra charge.
+- `summarize_douyin_videos`: Scrape 1 to 20 Douyin links or IDs and aggregate status counts, videoQuality distribution (1080p/720p/540p), total duration, likes, comments, shares, saves, top hashtags, and per-creator totals.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/douyin-video-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/douyin-video-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~douyin-video-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Standby Mode: Supported (https://benthepythondev--douyin-video-scraper.apify.actor/)
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

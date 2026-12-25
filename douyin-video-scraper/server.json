@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/douyin-video-scraper",
+  "title": "Douyin Video Scraper & Downloader 抖音 - No Watermark, No Login",
+  "description": "Scrape and download public Douyin videos and photo posts without watermark or login: non-expiring 1080p MP4 redirects, MP3 audio, captions, hashtags, counts, creator info, and top comments via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/douyin-video-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/douyin-video-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
