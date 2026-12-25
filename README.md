@@ -958,6 +958,18 @@ https://mcp.apify.com/?tools=benthepythondev/dice-jobs-scraper
 
 Reads Dice.com job search results and each job detail page's JSON-LD for a search query and location, saving one row per job with 14 fields: `job_id`, `job_title`, `company_name`, `job_description` (listing summary text), `location`, `remote_flag`, `employment_type`, `salary_min`, `salary_max`, `posted_date` (ISO 8601 from the job page's JSON-LD when present), `posted_date_text`, `job_url`, `source` (`Dice`) and `scraped_at`. Inputs: `searchQuery` (default `devops engineer`), `location` (default `United States`), `postedDate` enum `ONE`, `THREE`, `SEVEN` (default `SEVEN`), `maxPages` 1 to 20 (default 5), `maxResults` 1 to 1000 (default 100) and `remoteOnly` default false; no required fields. A live MCP call on 2026-12-25 returned 3 jobs with 14 fields in 40.6 seconds (run `e6yhyox1VgofmWv3W`). From $2.40 per 1,000 results on Gold ($3.00 on Free) plus a $0.00005 per GB run start (the 4 GB default run charges 4 start events, $0.0002 per run on Free). Independent tool, not affiliated with Dice or DHI Group; Dice's Terms and Conditions of Service prohibit robots, spiders, data mining, resale and commercial use of Site content without prior written authorization.
 
+### Open Tree Taxonomy Scraper: Taxonomic Name Matching
+
+Match scientific names to Open Tree of Life OTT IDs, rank, tax sources and synonym flags.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/opentree-taxonomy-scraper
+```
+
+- [Open Tree Taxonomy Scraper - Name Matching](https://apify.com/benthepythondev/opentree-taxonomy-scraper)
+
+Reads the public Open Tree of Life TNRS `match_names` API with no login, cookie, API key or proxy. Each row carries 11 keys: `search_name`, `matched_name`, `unique_name`, `ott_id`, `rank`, `taxonomic_sources`, `is_synonym`, `is_approximate_match`, `nomenclature_code`, `source` and `scraped_at`; `nomenclature_code` was null in live rows because TNRS returns that code on the match object and the Actor reads it from the taxon object. Inputs: `names` (array of up to 100 scientific names, default `["wolf","oak","human"]`) and `maxResults` 1 to 1000 (default 3); no required fields. Scientific names return matched OTT IDs, for example a live MCP call on 2026-12-25 returned Canis lupus OTT 247341, Quercus robur OTT 239659 and Homo sapiens OTT 770315 in 3.756 s (run `1CwwClUZ7VB1MRG3i`), while the common-name defaults returned null match fields in 3 rows (run `ojdRJztulMBJXIUZf`). From $1.20 per 1,000 results on Gold ($1.50 on Free) plus a $0.00005 per GB Actor start. Independent tool, not affiliated with Open Tree of Life; Open Tree of Life data is published under a CC0 public domain dedication where not limited by pre-existing terms of use.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
