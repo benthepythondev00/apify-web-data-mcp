@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_craigslist_real_estate",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/craigslist-real-estate-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch 5 apartments for rent in sfbay with lead_score >= 60 and list price, bedrooms, sqft, by_owner, and URL."
+}

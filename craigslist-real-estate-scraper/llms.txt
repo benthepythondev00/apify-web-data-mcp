@@ -1,0 +1,26 @@
+# Craigslist Real Estate Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Craigslist Real Estate Scraper - FSBO Listings & Rentals on Apify. Extracts Craigslist FSBO homes, apartments, rooms, sublets, and vacation rentals with opt-in stateful monitor mode (new listings and price drops), neighborhood rent/price-vs-median benchmarks, scam flags, by_owner flag, 0-100 lead scores, coordinates, photos, and public poster phones and emails.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-mcp/blob/main/README.md): Overview, tool catalog, 8 client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-mcp/blob/main/python/craigslist_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified live Apify dataset output from run jFS8sIsSTElYszYVc (dataset 0VpxRzcGl9YGAbStM, build 1.0.69, 5 SF Bay listings).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/craigslist-real-estate-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_craigslist_listings`: Search Craigslist listings by city code, category (apa, roo, rea, sub, vac), listingType, price/bedroom filters, postalCode/searchDistance, and optional stateful monitor mode (onlyNew, trackPriceDrops, monitorId).
+- `find_fsbo_and_underpriced_deals`: Filter and rank Craigslist deals by 0-100 lead_score, by_owner (FSBO), possibleScam exclusion, maxPriceVsMedianPct, and contact availability.
+- `check_craigslist_listing_urls`: Check up to 500 direct Craigslist URLs in direct_urls mode and detect removed postings (isDeleted, removedReason).
+- `summarize_craigslist_market`: Aggregate listing counts, min/median/max price, FSBO share, scam count, contact share, average lead_score, bedroom distribution, and top 5 leads.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/craigslist-real-estate-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/craigslist-real-estate-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~craigslist-real-estate-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

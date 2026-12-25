@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-craigslist-real-estate": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-craigslist-real-estate-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

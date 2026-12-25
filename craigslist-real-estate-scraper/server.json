@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/craigslist-real-estate-scraper",
+  "title": "Craigslist Real Estate Scraper - FSBO Listings & Rentals",
+  "description": "Scrape Craigslist FSBO homes and rentals for any city with stateful monitor mode (new listings and price drops), neighborhood price-vs-median benchmarks, scam flags, poster phones/emails, and 0-100 lead scores.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-craigslist-real-estate-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/craigslist-real-estate-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/craigslist-real-estate-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
