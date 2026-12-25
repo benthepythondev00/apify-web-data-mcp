@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/kleinanzeigen-jobs-scraper",
+  "title": "Kleinanzeigen Jobs Scraper - German Local Job Ads",
+  "description": "Scrape German local, SME, and mini-job ads (Stellenangebote) from kleinanzeigen.de without login: title, job category, employment type (Vollzeit/Teilzeit/Minijob), salary in EUR, experience, employer, PLZ, city, and URL.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/kleinanzeigen-jobs-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/kleinanzeigen-jobs-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/kleinanzeigen-jobs-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

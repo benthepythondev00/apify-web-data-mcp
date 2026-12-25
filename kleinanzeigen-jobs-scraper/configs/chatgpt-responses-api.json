@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "kleinanzeigen_jobs_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/kleinanzeigen-jobs-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Search Kleinanzeigen Jobs in Berlin (locationCode='berlin', keyword='fahrer', maxResults=10) and list each ad's title, employer, PLZ, city, employment_type, salary_eur if stated, and URL."
+}
