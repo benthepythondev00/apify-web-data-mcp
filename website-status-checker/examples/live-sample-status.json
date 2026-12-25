@@ -1,0 +1,62 @@
+[
+  {
+    "input": "https://apify.com",
+    "url": "https://apify.com",
+    "final_url": "https://apify.com",
+    "domain": "apify.com",
+    "status_code": 200,
+    "ok": true,
+    "response_time_ms": 305,
+    "redirect_count": 0,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": 586164,
+    "title": "Apify: Marketplace of ready-to-run tools for AI",
+    "server": null,
+    "error": null
+  },
+  {
+    "input": "https://example.com",
+    "url": "https://example.com",
+    "final_url": "https://example.com",
+    "domain": "example.com",
+    "status_code": 200,
+    "ok": true,
+    "response_time_ms": 21,
+    "redirect_count": 0,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": 577,
+    "title": "Example Domain",
+    "server": "cloudflare",
+    "error": null
+  },
+  {
+    "input": "http://github.com",
+    "url": "http://github.com",
+    "final_url": "https://github.com/",
+    "domain": "github.com",
+    "status_code": 200,
+    "ok": true,
+    "response_time_ms": 28,
+    "redirect_count": 1,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": 532519,
+    "title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead. \u00b7 GitHub \u00b7 GitHub",
+    "server": "github.com",
+    "error": null
+  },
+  {
+    "input": "https://example.com/status-check-404-probe",
+    "url": "https://example.com/status-check-404-probe",
+    "final_url": "https://example.com/status-check-404-probe",
+    "domain": "example.com",
+    "status_code": 404,
+    "ok": false,
+    "response_time_ms": 18,
+    "redirect_count": 0,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": 577,
+    "title": "Example Domain",
+    "server": "cloudflare",
+    "error": null
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/website-status-checker",
+  "title": "Website Status Checker - Uptime URL Monitor",
+  "description": "Check website HTTP status codes, response times, final URLs after redirects, redirect counts, page titles, and server headers via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-website-status-checker-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/website-status-checker",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/website-status-checker",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

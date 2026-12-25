@@ -1,0 +1,27 @@
+# Website Status Checker MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Website Status Checker - Uptime URL Monitor on Apify. Checks 1 to 20 URLs or domains concurrently in one synchronous call and returns HTTP status codes, response latency in milliseconds, final URLs after redirects, redirect counts, content types, content lengths, extracted HTML titles, server headers, and connection errors.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-website-status-checker-mcp/blob/main/README.md): Overview, tool catalog, client setup configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-website-status-checker-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-website-status-checker-mcp/blob/main/python/website_status_checker_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-website-status-checker-mcp/blob/main/examples/live-sample-status.json): Verified live Apify dataset rows from build 1.0.10 run LJcfVIdh2WjzcJb6h (dataset IQWEEYiJCOyOs9ddc).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-website-status-checker-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/website-status-checker): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-website-status-checker-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `check_website_status`: Check 1 to 20 URLs or bare domains concurrently and return all 13 structured HTTP status, latency, redirect, title, and server fields.
+- `monitor_uptime_sla`: Check 1 to 20 URLs against response-time, status-class, and redirect thresholds and classify each URL as ok, warning, or critical.
+- `audit_redirects_and_seo`: Audit 1 to 20 URLs for redirect chains, HTTP-to-HTTPS upgrades, cross-domain redirects, broken 4xx/5xx responses, and missing HTML titles.
+- `summarize_domain_portfolio`: Aggregate availability percentage, latency percentiles (min, average, p95, max), HTTP status breakdown, server hints, and slowest/failed URLs.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/website-status-checker
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/website-status-checker
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~website-status-checker/run-sync-get-dataset-items?clean=true&format=json
+- Standby Endpoint: https://benthepythondev--website-status-checker.apify.actor/
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
