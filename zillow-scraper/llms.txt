@@ -1,0 +1,26 @@
+# Zillow Search Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Zillow Search Scraper - Homes For Sale & Sold by City or ZIP on Apify. Extracts US Zillow for-sale and recently sold listings by city, ZIP code, or search URL with automatic map tiling (no 500-result cap), price, beds, baths, livingArea, lotSize, daysOnZillow, taxAssessedValue, brokerName, coordinates, and optional full property details (agent phone, priceHistory, taxHistory, schools, climateRisk).
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-zillow-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-zillow-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-zillow-scraper-mcp/blob/main/python/zillow_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-zillow-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified live Apify dataset output from run p5zYZPdMUfU5ZQbJS (dataset raP9zt24GkYXbM5NX, build 1.0.23, 3 Austin TX homes for sale).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-zillow-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/zillow-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-zillow-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_zillow_homes`: Search Zillow homes for sale or recently sold by city, 5-digit ZIP code, or Zillow search URL with minPrice, maxPrice, minBeds, minBaths, homeTypes, daysOnZillow, maxResults, includeDetails, and maxTotalChargeUsd.
+- `lookup_zillow_properties`: Fetch full property records for up to 50 Zillow homedetails URLs, ZPIDs, or street addresses.
+- `find_zillow_deals`: Filter and rank Zillow listings by price per sqft, days on Zillow, and discount below tax-assessed value or Zestimate.
+- `summarize_zillow_market`: Aggregate listing count, min/median/max price, median price per sqft, median days on Zillow, 3D tour share, home-type counts, ZIP counts, and top 5 lowest price-per-sqft listings.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/zillow-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/zillow-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~zillow-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
