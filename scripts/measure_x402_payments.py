@@ -54,11 +54,14 @@ def load_session(path: Path) -> dict[str, Any]:
     return data
 
 
-def fetch_x402_payments(server_id: str, session: dict[str, Any]) -> list[dict[str, Any]]:
-    url = (
-        "https://be.mcpize.com/rest/v1/x402_payments"
-        f"?server_id=eq.{urllib.parse.quote(server_id)}&select=*&order=settled_at.asc"
-    )
+def fetch_x402_payments(
+    server_id: str | None,
+    session: dict[str, Any],
+) -> list[dict[str, Any]]:
+    query = "select=*&order=settled_at.asc&limit=1000"
+    if server_id:
+        query = f"server_id=eq.{urllib.parse.quote(server_id)}&" + query
+    url = f"https://be.mcpize.com/rest/v1/x402_payments?{query}"
     req = urllib.request.Request(
         url,
         headers={
@@ -321,6 +324,11 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Measure MCPize x402 paid calls and verify Base USDC inflows.")
     parser.add_argument("--server-id", default=DEFAULT_SERVER_ID)
     parser.add_argument("--server-slug", default=DEFAULT_SERVER_SLUG)
+    parser.add_argument(
+        "--all-servers",
+        action="store_true",
+        help="Measure x402_payments across all servers owned by the session (no server_id filter).",
+    )
     parser.add_argument("--window-start", default="2026-11-22")
     parser.add_argument("--window-end", default="2026-12-22")
     parser.add_argument("--session", type=Path, default=DEFAULT_SESSION_PATH)
@@ -331,7 +339,9 @@ def main(argv: list[str] | None = None) -> int:
 
     recipient = args.wallet_file.read_text(encoding="utf-8").strip().splitlines()[0].strip()
     session = load_session(args.session)
-    rows = fetch_x402_payments(args.server_id, session)
+    target_server_id = None if args.all_servers else args.server_id
+    target_slug = "all-mcpize-servers" if args.all_servers else args.server_slug
+    rows = fetch_x402_payments(target_server_id, session)
 
     receipts_by_hash: dict[str, dict[str, Any] | None] = {}
     for row in rows:
@@ -347,8 +357,8 @@ def main(argv: list[str] | None = None) -> int:
         window_end=args.window_end,
         receipts_by_hash=receipts_by_hash,
         wallet_balance_atomic=balance_atomic,
-        server_id=args.server_id,
-        server_slug=args.server_slug,
+        server_id=target_server_id or "all",
+        server_slug=target_slug,
     )
 
     if args.output_json:
