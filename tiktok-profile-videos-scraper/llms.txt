@@ -1,0 +1,20 @@
+# TikTok Profile & User Videos Scraper MCP Wrapper Kit for Apify
+
+> MIT-licensed zero-dependency Node.js and Python MCP stdio server and hosted MCP setup kit for TikTok Profile & User Videos Scraper - All Videos, No Login (`benthepythondev/tiktok-profile-videos-scraper`, Actor ID `XjdTdhNmPhRDWfT8W`) on Apify.
+
+## Core Links
+- [Apify Store Actor Page](https://apify.com/benthepythondev/tiktok-profile-videos-scraper): Full Actor description, live input form, pricing, and API docs.
+- [Hosted Apify MCP Endpoint](https://mcp.apify.com/?actors=benthepythondev/tiktok-profile-videos-scraper): Streamable HTTP MCP endpoint exposing `benthepythondev--tiktok-profile-videos-scraper`.
+- [GitHub Repository](https://github.com/benthepythondev00/apify-tiktok-profile-videos-scraper-mcp): Source code, client configs, and offline tests.
+- [Companion n8n and Make.com Templates](https://github.com/benthepythondev00/apify-tiktok-profile-videos-scraper-n8n-make-templates): Ready-to-import automation templates.
+
+## Tools
+- `get_tiktok_profile_videos`: Export videos and photo posts from one or more public TikTok profiles (`profiles`, `maxResults`, `postedAfter`, `maxTotalChargeUsd`).
+- `find_top_profile_videos`: Filter and rank top-performing profile posts by `minPlays`, `minEngagementRate`, `postType`, `excludeAds`, `hasTranscript`, and `hashtag`.
+- `analyze_profile_sounds_and_hashtags`: Aggregate top sounds, hashtags, mentions, and content format mix across fetched posts.
+- `compare_tiktok_profiles`: Side-by-side comparison of 2 or more TikTok profiles with median/max plays, median engagement rate, and overlapping sounds/hashtags.
+
+## Key Facts
+- Last verified: 2026-12-25 (Apify run `FUw62moKi2jYRMJrk`, dataset `AaQhcZzQxzOzRFvGP`, 5 `@nasa` posts, 34 fields per row).
+- Pricing: Pay per event, $0.0015/video ($1.50 per 1,000 videos) on Apify Free plan down to $0.001275/video on Gold+, plus $0.00005 run start fee on Free.
+- License: MIT. Independent open-source wrapper, not affiliated with TikTok or ByteDance.

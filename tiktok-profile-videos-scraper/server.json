@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/tiktok-profile-videos-scraper",
+  "title": "TikTok Profile & User Videos Scraper - All Videos, No Login",
+  "description": "Export all videos and photo posts from any public TikTok profile with views, likes, comments, shares, saves, engagement rate, hashtags, music, and date filtering via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-tiktok-profile-videos-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/tiktok-profile-videos-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/tiktok-profile-videos-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

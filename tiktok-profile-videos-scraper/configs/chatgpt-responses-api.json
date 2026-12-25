@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_tiktok_profile_videos_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/tiktok-profile-videos-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch the latest 5 posts for @nasa and summarize plays, likes, comments, shares, saves, engagement_rate, and whether each post is a video or photo."
+}
