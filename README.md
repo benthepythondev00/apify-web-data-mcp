@@ -861,6 +861,18 @@ https://mcp.apify.com/?tools=benthepythondev/website-screenshot-scraper
 
 Headless Chromium capture of any public HTTP/HTTPS URL or raw HTML string to PNG, JPEG, WebP or PDF with direct Apify Key-Value Store URLs and 15-field JSON metadata per capture (`url`, `finalUrl`, `title`, `statusCode`, `format`, `device`, `viewportWidth`, `viewportHeight`, `fullPage`, `colorScheme`, `sizeBytes`, `durationMs`, `screenshotKey`, `screenshotUrl`, `capturedAt`). Supports custom viewport height, CSS `selector` and `clip` region capture, desktop/mobile/tablet/custom presets, light/dark mode, default ad and cookie-banner blocking, full-page sticky-header neutralization (`unstickHeaders`), color emoji fonts and SSRF protection (blocks loopback, RFC1918 and cloud metadata IPs). Up to 200 captures per run (`maxItems`, default 50). From $1.20 per 1,000 captures on Gold ($1.50 on Free) plus $0.00005 per GB run start; $0 charged on invalid or failed URLs. No target-site login required.
 
+### Bitfinex Tickers List Scraper: All Tickers as JSON
+
+Bitfinex tickers ALL as JSON rows: symbol, bid, ask, order sizes, last price and daily change.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/bitfinex-tickers-list-scraper
+```
+
+- [Bitfinex Tickers List Scraper](https://apify.com/benthepythondev/bitfinex-tickers-list-scraper)
+
+Reads the public Bitfinex `https://api-pub.bitfinex.com/v2/tickers?symbols=ALL` feed once per run and writes one flat row per ticker with `value` (pair symbol, e.g. `tBTCUSD`), `value_2` (bid), `value_3` (bid size), `value_4` (ask), `value_5` (ask size), `value_6` (daily change), `value_7` (daily change relative, a fraction), `value_8` (last price), `source` and `scraped_at`. No Bitfinex account or API key. `maxResults` is 1 to 1000 (default 3); the feed returned 334 tickers on 2026-12-25 (290 trading pairs and 44 funding tickers with a different 18-value layout), so a larger limit also includes funding rows mapped to those same positional fields. From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB run start. Independent tool, not affiliated with Bitfinex; Bitfinex Market Data Terms restrict redistribution without written consent.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
