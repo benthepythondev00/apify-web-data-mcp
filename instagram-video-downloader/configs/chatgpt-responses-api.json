@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_instagram_video_downloader",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/instagram-video-downloader",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Download https://www.instagram.com/reel/DeC12b5uha9/ with storeFiles true and return shortCode, ownerUsername, durationSeconds, savedUrl, savedThumbnailUrl, and highest video quality."
+}

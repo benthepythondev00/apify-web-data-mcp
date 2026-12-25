@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/instagram-video-downloader",
+  "title": "Instagram Video Downloader - Reels & Posts, No Login",
+  "description": "Download public Instagram reels, posts, /tv/ videos, and creator feeds as MP4 with sound up to 1080p, audio tracks, and stored links via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-instagram-video-downloader-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/instagram-video-downloader",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/instagram-video-downloader",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

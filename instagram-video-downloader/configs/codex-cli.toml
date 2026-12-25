@@ -1,0 +1,6 @@
+[mcp_servers.apify-instagram-video-downloader]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-instagram-video-downloader-mcp/src/server.mjs"]
+
+[mcp_servers.apify-instagram-video-downloader.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"
