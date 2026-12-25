@@ -982,6 +982,18 @@ https://mcp.apify.com/?tools=benthepythondev/colombia-datos-packages-scraper
 
 Reads the public datos.gov.co Socrata catalog endpoint `https://www.datos.gov.co/api/views.json` with no datos.gov.co login, cookie or API key and saves one flat row per catalog dataset with 16 fields: `id`, `owner_id`, `tableauthor_id`, `name`, `description`, `type`, `tableauthor_type`, `grants_type`, `category`, `oid`, `locked`, `tableid`, `source`, `scraped_at`, `flags` and `rights`. Inputs: `query` (optional case-insensitive filter on the fetched rows) and `maxResults` 1 to 1000 (default 3); the Actor requests `limit=maxResults` and filters those rows in memory, so a query only matches the first `maxResults` catalog entries. A live MCP call on 2026-12-25 returned 3 rows in 25.0 s (run `gWSTflYtlkWyaaeTG`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 Actor start (the 512 MB default charges one start event, $0.00005). datos.gov.co terms require the citation "Fuente: Portal de Datos Abiertos www.datos.gov.co" and the last update date when present; rows keep `source` and `scraped_at`. Independent tool, not affiliated with MinTIC or datos.gov.co.
 
+### Launch Library 2 Upcoming Launches Scraper: 16 Fields
+
+Upcoming space launches as JSON: 16 fields for rocket, pad, mission, orbit and status.
+
+```
+https://mcp.apify.com/?tools=benthepythondev/launchlibrary-upcoming-scraper
+```
+
+- [Launch Library 2 Upcoming Launches Scraper](https://apify.com/benthepythondev/launchlibrary-upcoming-scraper)
+
+Reads the public Launch Library 2 upcoming launch endpoint `https://ll.thespacedevs.com/2.2.0/launch/upcoming/` with no login, cookie, API key or proxy and saves one flat row per upcoming space launch with 16 fields: `id`, `pad_id`, `rocket_id`, `status_id`, `mission_id`, `net_precision_id`, `launch_service_provider_id`, `program_id`, `location_id`, `orbit_id`, `configuration_id`, `name`, `pad_name`, `status_name`, `source` and `scraped_at`. The only input is `maxResults` 1 to 1000 (default 3); one request is sent, and Launch Library 2 caps one page at 100 records, so values above 100 save up to 100 rows. Launch Library 2 reported 469 upcoming launches on 2026-12-25; a live MCP call on 2026-12-25 returned 3 rows (Long March 4B | Unknown Payload, Falcon 9 Block 5 | Starlink Group 15-21 and Smart Dragon 3 | Geely Constellation Group 07?) in 2.537 s (run `S5hOThqu9N4S3DwZt`, dataset `bAZlur660xRYJitW1`). From $2.00 per 1,000 results on Gold ($2.50 on Free) plus a $0.00005 per GB Actor start (the 512 MB default charges one start event, $0.00005). Independent tool, not affiliated with The Space Devs; Launch Library 2 data is free to access at 15 calls per hour per IP without a key and no separate license or terms page was found.
+
 Besides the scrapers, Apify's server adds four helpers to every set: read a run, read its dataset, read a stored record, stop a run.
 
 ### USDA FoodData Scraper: Nutrition & Branded Foods
