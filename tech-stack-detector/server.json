@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/tech-stack-detector",
   "title": "Tech Stack Detector - Wappalyzer & BuiltWith Alternative",
-  "description": "Detect each website's DNS-verified email provider (Google Workspace, Microsoft 365, Zoho), TXT SaaS verifications, CMS, frameworks, analytics, payments, and CDN with change monitoring.",
+  "description": "Detect website CMS, frameworks, analytics, payments, CDN, DNS email provider & SaaS verifications.",
   "repository": {
     "url": "https://github.com/benthepythondev00/tech-stack-detector-mcp",
     "source": "github"
