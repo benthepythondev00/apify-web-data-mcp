@@ -1,0 +1,26 @@
+# Upwork Jobs Scraper MCP Wrapper Kit
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for the Upwork Jobs Scraper - Job Alerts & Client Details, No Login Actor on Apify. Scrapes public Upwork job posts without login or cookies, returning full descriptions, hourly rates, fixed budgets, skills, proposals, and client spend, hires, rating, and payment verification.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/upwork-jobs-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/upwork-jobs-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/upwork-jobs-scraper-mcp/blob/main/python/upwork_jobs_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/upwork-jobs-scraper-mcp/blob/main/examples/live-sample-jobs.json): Verified live Apify dataset output from run 9Zq39LKqFahOb7ww3 (dataset BEgUU9sChdupOjGFd, 3 python developer jobs with client details).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/upwork-jobs-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/upwork-jobs-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/upwork-jobs-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_upwork_jobs`: Search public Upwork jobs by keyword(s) or pasted Upwork search URLs with postedWithinHours, jobType, experienceLevels, clientCountries, sortBy, includeClientDetails, and maxTotalChargeUsd.
+- `scrape_upwork_search_urls`: Read up to 20 pasted browser-filtered upwork.com job search URLs preserving budget, skill (ontology_skill_uid), category, and location filters.
+- `find_qualified_client_jobs`: Filter and rank Upwork jobs by client quality (clientPaymentVerified, minClientTotalSpent, minClientRating, maxProposals) for agency outbound and freelancer alerts.
+- `summarize_upwork_market`: Aggregate job-type split (hourly vs fixed), experience levels, median/min/max hourly rates and fixed budgets, average proposals, payment-verified share, top skills, and highest-spend client job.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/upwork-jobs-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/upwork-jobs-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~upwork-jobs-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

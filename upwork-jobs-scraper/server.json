@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/upwork-jobs-scraper",
+  "title": "Upwork Jobs Scraper - Job Alerts & Client Details, No Login",
+  "description": "Scrape public Upwork jobs without login or cookies: full descriptions, hourly rates, fixed budgets, skills, proposals, and client spend, hires, and ratings.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/upwork-jobs-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/upwork-jobs-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/upwork-jobs-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

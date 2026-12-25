@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "upwork_jobs_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/upwork-jobs-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Search Upwork for python developer jobs posted in the last 24 hours (maxJobsPerQuery=10, includeClientDetails=true) and list each job's title, hourly rate or fixed budget, proposals, client country, total spent, and rating."
+}
