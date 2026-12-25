@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/yahoo-finance-scraper",
+  "title": "Yahoo Finance Scraper: yfinance Alternative, Quotes",
+  "description": "Fetch live stock quotes, 43 valuation and company profile fields, OHLCV history, financial statements, holders, analyst targets, earnings, dividends, splits, and news via Apify with one charge per ticker.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-yahoo-finance-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/yahoo-finance-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/yahoo-finance-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

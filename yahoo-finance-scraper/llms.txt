@@ -1,0 +1,17 @@
+# Yahoo Finance Scraper MCP Wrapper Kit for Apify (MIT)
+
+> Zero-dependency Node.js and Python MCP stdio server plus Hosted Apify MCP configs for Yahoo Finance Scraper: yfinance Alternative, Quotes on Apify.
+
+## Primary Links
+- [Apify Actor](https://apify.com/benthepythondev/yahoo-finance-scraper): Live store page, input schema, and pay-per-event pricing
+- [Hosted Apify MCP](https://mcp.apify.com/?actors=benthepythondev/yahoo-finance-scraper): Streamable HTTP endpoint (tool `benthepythondev--yahoo-finance-scraper`)
+- [GitHub Repository](https://github.com/benthepythondev00/apify-yahoo-finance-scraper-mcp): MIT source code, client configs, and tests
+- [Companion n8n & Make Templates](https://github.com/benthepythondev00/apify-yahoo-finance-scraper-n8n-make-templates): Ready-to-import workflow templates
+
+## Key Facts
+- Actor ID: `a5VFe88jLw3tn4G2C` (`benthepythondev/yahoo-finance-scraper`)
+- Usage: 1,044 total users, 75 users in last 30 days, 21,219 total runs (checked 2026-12-25)
+- Billing model: One charge per ticker record regardless of how many of the 10 data blocks (`quote`, `info`, `history`, `financials`, `holders`, `recommendations`, `earnings`, `dividends`, `splits`, `news`) are requested
+- Pricing (checked 2026-12-25): $0.00375/ticker ($3.75 per 1,000 tickers) on Free, $0.003375 Bronze, $0.0031875 Silver, $0.003 Gold+; Actor Start $0.005 Free to $0.004 Gold+
+- Tools: `get_yahoo_finance_data`, `get_stock_quotes`, `get_stock_financials_and_history`, `screen_watchlist_valuation`
+- Live sample verification: Apify run `uQscxDdoiVaOudIV0` (dataset `C1F4FXOVpiNZMD5vC`, 2026-12-25, AAPL and MSFT)
