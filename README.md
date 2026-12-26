@@ -1128,7 +1128,7 @@ https://reviews-and-travel-data.mcpize.run/mcp
 
 ### [Leads & Company Data](https://mcpize.com/mcp/leads-company-data)
 
-20 lead tools: Google Maps CSV, tech stack, LinkedIn companies, geocoding. 50 free/mo.
+20 lead tools: Google Maps emails, website contacts, tech stack, LinkedIn. 50 free/mo.
 
 ```
 https://leads-company-data.mcpize.run/mcp

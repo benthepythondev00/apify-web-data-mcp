@@ -2,14 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.benthepythondev00/leads-company-data",
   "title": "Leads & Company Data",
-  "description": "20 lead tools: Google Maps CSV, tech stack, LinkedIn companies, geocoding. 50 free/mo.",
+  "description": "20 lead tools: Google Maps emails, website contacts, tech stack, LinkedIn. 50 free/mo.",
   "repository": {
     "url": "https://github.com/benthepythondev00/apify-web-data-mcp",
     "source": "github",
     "subfolder": "leads-company-data"
   },
   "websiteUrl": "https://mcpize.com/mcp/leads-company-data",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
@@ -17,7 +17,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "MCPize API key from https://mcpize.com/mcp/leads-company-data, sent as 'Bearer <key>'. 20 tools. Plans: Free 50 calls/month ($0), Pro $9/2,000 calls, Business $29/6,444 calls.",
+          "description": "MCPize API key from https://mcpize.com/mcp/leads-company-data, sent as 'Bearer <key>'. 20 tools. Plans: Free 50 calls/month ($0), Pro $9/330 calls, Business $29/1,064 calls.",
           "placeholder": "Bearer <key>",
           "isRequired": true,
           "isSecret": true
@@ -44,11 +44,11 @@
         },
         {
           "name": "extract_google_maps_emails",
-          "description": "Find businesses on Google Maps and their website emails, phones and socials."
+          "description": "Find businesses on Google Maps and extract website emails, phones and social profiles."
         },
         {
           "name": "extract_website_contacts",
-          "description": "Read websites or domains for emails, phone numbers, socials and company name."
+          "description": "Read websites for emails, phone numbers, social profiles and company name."
         },
         {
           "name": "generate_random_users",
@@ -117,8 +117,8 @@
       ],
       "pricing": {
         "free": "50 calls/month ($0)",
-        "pro": "$9/month for 2,000 calls",
-        "business": "$29/month for 6,444 calls"
+        "pro": "$9/month for 330 calls",
+        "business": "$29/month for 1,064 calls"
       },
       "documentationUrl": "https://mcpize.com/mcp/leads-company-data",
       "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/leads-company-data"
